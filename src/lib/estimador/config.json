@@ -1,260 +1,260 @@
 {
   "generado": "2026-12-10",
-  "origen": "Plantilla precios estimador AVCI.xlsx",
+  "origen": "Precios estimador AVCI.xlsx",
   "iva": 0.21,
-  "importeMinimo": 0,
+  "importeMinimo": 600,
   "partidas": {
     "ELE-LUZ": {
       "nombre": "Punto de luz convencional",
       "area": "Electricidad",
       "unidad": "punto",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 55,
+      "max": 95,
+      "manoObra": 0.567153109738918
     },
     "ELE-ENCH": {
       "nombre": "Enchufe",
       "area": "Electricidad",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 55,
+      "max": 75,
+      "manoObra": 0.399951493238167
     },
     "ELE-USB": {
       "nombre": "Enchufe con USB",
       "area": "Electricidad",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 100,
+      "max": 125,
+      "manoObra": 0.27588266722624
     },
     "ELE-TV": {
       "nombre": "Toma de TV",
       "area": "Electricidad",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 75,
+      "max": 110,
+      "manoObra": 0.319774832128099
     },
     "ELE-PERS": {
       "nombre": "Control de persiana convencional",
       "area": "Electricidad",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 70,
+      "max": 95,
+      "manoObra": 0.422486385773318
     },
     "ELE-CUADRO": {
       "nombre": "Cuadro eléctrico",
       "area": "Electricidad",
       "unidad": "vivienda",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 850,
+      "max": 1700,
+      "manoObra": 0.394654206672338
     },
     "ELE-BOLETIN": {
       "nombre": "Certificado de instalación (boletín)",
       "area": "Electricidad",
       "unidad": "proyecto",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 245,
+      "max": 560,
+      "manoObra": 0.851925704165964
     },
     "PER-MOTOR": {
       "nombre": "Motor de persiana o estor",
       "area": "Persianas",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 175,
+      "max": 330,
+      "manoObra": 0.319481976829988
     },
     "KNX-BASE": {
       "nombre": "Base del sistema KNX",
       "area": "Domótica KNX",
       "unidad": "proyecto",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 1230,
+      "max": 2550,
+      "manoObra": 0.383906061026003
     },
     "KNX-LUZ": {
       "nombre": "Punto de luz KNX (encendido)",
       "area": "Domótica KNX",
       "unidad": "punto",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 80,
+      "max": 110,
+      "manoObra": 0.389917762945506
     },
     "KNX-REG": {
       "nombre": "Punto de luz KNX regulable",
       "area": "Domótica KNX",
       "unidad": "punto",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 145,
+      "max": 185,
+      "manoObra": 0.228822078049302
     },
     "KNX-PERS": {
       "nombre": "Control de persiana KNX",
       "area": "Domótica KNX",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 105,
+      "max": 140,
+      "manoObra": 0.297080200339433
     },
     "KNX-MANDO": {
       "nombre": "Pulsador KNX",
       "area": "Domótica KNX",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 110,
+      "max": 240,
+      "manoObra": 0.203306712528174
     },
     "KNX-PRES": {
       "nombre": "Sensor de presencia KNX",
       "area": "Domótica KNX",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 170,
+      "max": 280,
+      "manoObra": 0.154913523183034
     },
     "KNX-CLIMA": {
       "nombre": "Control de clima por estancia (KNX)",
       "area": "Domótica KNX",
       "unidad": "estancia",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 295,
+      "max": 435,
+      "manoObra": 0.196665960087197
     },
     "KNX-PANT": {
       "nombre": "Pantalla táctil",
       "area": "Domótica KNX",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 990,
+      "max": 1845,
+      "manoObra": 0.165590209298564
     },
     "KNX-APP": {
       "nombre": "Control desde el móvil",
       "area": "Domótica KNX",
       "unidad": "proyecto",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 790,
+      "max": 1745,
+      "manoObra": 0.314477725507375
     },
     "KNX-PROG": {
       "nombre": "Programación y puesta en marcha KNX",
       "area": "Domótica KNX",
       "unidad": "punto KNX",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 20,
+      "max": 30,
+      "manoObra": 0.913157864152893
     },
     "CLI-ZONA": {
       "nombre": "Zona de clima (Airzone u otro)",
       "area": "Climatización",
       "unidad": "zona",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 395,
+      "max": 660,
+      "manoObra": 0.147853961253792
     },
     "CLI-MAQ": {
       "nombre": "Equipo de aire acondicionado",
       "area": "Climatización",
       "unidad": "m² climatizado",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 70,
+      "max": 110,
+      "manoObra": 0.206008817886659
     },
     "RED-PUNTO": {
       "nombre": "Punto de red (RJ45)",
       "area": "Redes y seguridad",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 70,
+      "max": 100,
+      "manoObra": 0.394118096037485
     },
     "RED-WIFI": {
       "nombre": "Punto de acceso WiFi",
       "area": "Redes y seguridad",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 240,
+      "max": 435,
+      "manoObra": 0.271191602638602
     },
     "RED-RACK": {
       "nombre": "Rack de comunicaciones",
       "area": "Redes y seguridad",
       "unidad": "proyecto",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 1120,
+      "max": 2955,
+      "manoObra": 0.339445296358471
     },
     "SEG-CAM": {
       "nombre": "Cámara IP",
       "area": "Redes y seguridad",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 270,
+      "max": 495,
+      "manoObra": 0.306464259067952
     },
     "SEG-GRAB": {
       "nombre": "Grabador de vídeo",
       "area": "Redes y seguridad",
       "unidad": "proyecto",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 490,
+      "max": 1025,
+      "manoObra": 0.294033682429583
     },
     "SEG-ALARMA": {
       "nombre": "Alarma: central",
       "area": "Redes y seguridad",
       "unidad": "proyecto",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 580,
+      "max": 1135,
+      "manoObra": 0.237662211233614
     },
     "SEG-SENSOR": {
       "nombre": "Alarma: sensor",
       "area": "Redes y seguridad",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 55,
+      "max": 115,
+      "manoObra": 0.311504120492111
     },
     "GEN-DESPL": {
       "nombre": "Desplazamiento y gestión de obra",
       "area": "General",
       "unidad": "proyecto",
       "ofrecemos": true,
-      "min": null,
-      "max": null,
-      "manoObra": null
+      "min": 270,
+      "max": 705,
+      "manoObra": 0.819690034817876
     }
   },
   "estancias": {
@@ -502,14 +502,14 @@
   "factores": {
     "obra": {
       "nueva": 1,
-      "reforma": 1.25
+      "reforma": 1.3
     },
     "inmueble": {
       "piso": 1,
-      "casa": 1,
-      "villa": 1,
-      "hotel": 1,
-      "oficina": 1
+      "casa": 1.05,
+      "villa": 1.1,
+      "hotel": 0.92,
+      "oficina": 0.95
     },
     "nivel": {
       "basico": 0.85,
