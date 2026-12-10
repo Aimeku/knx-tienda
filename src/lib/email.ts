@@ -8,9 +8,11 @@ type EnviarEmailParams = {
   to: string | string[];
   subject: string;
   html: string;
+  // Archivos adjuntos: contenido en base64 (Resend admite hasta 40 MB por email).
+  attachments?: { filename: string; content: string }[];
 };
 
-export async function enviarEmail({ to, subject, html }: EnviarEmailParams) {
+export async function enviarEmail({ to, subject, html, attachments }: EnviarEmailParams) {
   const apiKey = import.meta.env.RESEND_API_KEY;
 
   if (!apiKey) {
@@ -25,7 +27,7 @@ export async function enviarEmail({ to, subject, html }: EnviarEmailParams) {
         Authorization: `Bearer ${apiKey}`,
         'Content-Type': 'application/json',
       },
-      body: JSON.stringify({ from: FROM_EMAIL, to, subject, html }),
+      body: JSON.stringify({ from: FROM_EMAIL, to, subject, html, ...(attachments?.length ? { attachments } : {}) }),
     });
     if (!res.ok) {
       console.error('[email] Error al enviar:', await res.text());
