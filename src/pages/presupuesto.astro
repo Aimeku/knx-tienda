@@ -1,0 +1,473 @@
+---
+export const prerender = true;
+import Base from '../layouts/Base.astro';
+import { ESTANCIAS } from '../lib/estimador/calculo';
+import { NOMBRE_ESTANCIA, NOMBRE_INMUEBLE, NOMBRE_NIVEL, NOMBRE_OBRA, NOMBRE_OPCION } from '../lib/estimador/textos';
+import { MAX_DESCRIPCION } from '../lib/estimador/ia';
+
+// Estancias que se enseñan primero; el resto, en «Más estancias».
+const PRINCIPALES = ['dormitorio_principal', 'dormitorio', 'salon', 'cocina', 'bano', 'aseo', 'pasillo', 'hall'];
+const estPrincipales = ESTANCIAS.filter((k) => PRINCIPALES.includes(k));
+const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
+---
+<Base title="Calcula tu presupuesto | AVCI Smart Homes" description="Describe tu casa, hotel u oficina y te damos al momento una estimación orientativa de la instalación eléctrica, domótica KNX, climatización, red y seguridad.">
+  <section class="estimador">
+    <header class="cabecera">
+      <p class="eyebrow">Estimación orientativa al momento</p>
+      <h1>¿Cuánto costaría tu instalación<span class="punto">?</span></h1>
+      <p class="subtitulo">Cuéntanos cómo es tu casa, hotel u oficina y qué te gustaría tener. Te damos una horquilla de precio en un minuto: electricidad, domótica KNX, climatización, red y seguridad.</p>
+      <ol class="pasos" aria-label="Pasos">
+        <li data-paso-indicador="1" class="activo"><span>1</span> Tu proyecto</li>
+        <li data-paso-indicador="2"><span>2</span> Revisa los datos</li>
+        <li data-paso-indicador="3"><span>3</span> Tu estimación</li>
+      </ol>
+    </header>
+
+    <!-- Paso 1: descripción libre (la analiza la IA) -->
+    <div class="paso" data-paso="1">
+      <label class="etiqueta" for="descripcion">Describe tu proyecto con tus palabras</label>
+      <textarea id="descripcion" rows="7" maxlength={MAX_DESCRIPCION}
+        placeholder="Ejemplo: Villa de obra nueva de 2 plantas y 350 m², con 4 dormitorios, salón, cocina, 3 baños, garaje y jardín. Quiero domótica KNX para luces y persianas, controlar el clima por habitaciones y manejarlo todo desde el móvil y una pantalla en el salón."></textarea>
+      <p class="ayuda">Cuantos más detalles (plantas, estancias, persianas, clima, cámaras…), más ajustada será la estimación. <span class="contador"><span id="contador">0</span>/{MAX_DESCRIPCION}</span></p>
+      <p class="error" id="error-1" role="alert" hidden></p>
+      <div class="acciones">
+        <button type="button" class="boton" id="analizar">Analizar mi proyecto</button>
+        <button type="button" class="enlace" id="saltar">Prefiero rellenar un formulario</button>
+      </div>
+      <p class="analizando" id="analizando" hidden><span class="spinner" aria-hidden="true"></span> Analizando tu proyecto… puede tardar unos segundos.</p>
+    </div>
+
+    <!-- Paso 2: formulario (relleno por la IA o a mano) + contacto -->
+    <form class="paso" data-paso="2" id="formulario" hidden novalidate>
+      <div class="aviso-ia" id="aviso-ia" hidden>
+        <p><strong>Esto es lo que hemos entendido.</strong> Revísalo y corrige lo que haga falta.</p>
+        <ul id="supuestos"></ul>
+        <div id="bloque-preguntas" hidden>
+          <p><strong>Para afinar más:</strong></p>
+          <ul id="preguntas"></ul>
+        </div>
+      </div>
+
+      <fieldset>
+        <legend>El inmueble</legend>
+        <div class="rejilla-3">
+          <label>Tipo
+            <select name="inmueble">{Object.entries(NOMBRE_INMUEBLE).map(([k, v]) => <option value={k} selected={k === 'casa'}>{v}</option>)}</select>
+          </label>
+          <label>Obra
+            <select name="obra">{Object.entries(NOMBRE_OBRA).map(([k, v]) => <option value={k}>{v}</option>)}</select>
+          </label>
+          <label>Nivel de acabado
+            <select name="nivel">{Object.entries(NOMBRE_NIVEL).map(([k, v]) => <option value={k} selected={k === 'medio'}>{v}</option>)}</select>
+          </label>
+          <label>Plantas <small>(opcional)</small>
+            <input type="number" name="plantas" min="0" max="50" inputmode="numeric" />
+          </label>
+          <label>Superficie m² <small>(opcional)</small>
+            <input type="number" name="superficie" min="0" max="100000" inputmode="numeric" />
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Estancias <small>¿cuántas hay de cada una?</small></legend>
+        <div class="estancias">
+          {estPrincipales.map((k) => (
+            <label class="estancia"><span>{NOMBRE_ESTANCIA[k]}</span>
+              <span class="contador-num">
+                <button type="button" class="menos" aria-label={`Menos ${NOMBRE_ESTANCIA[k]}`}>−</button>
+                <input type="number" name={`est-${k}`} value="0" min="0" max="500" inputmode="numeric" />
+                <button type="button" class="mas" aria-label={`Más ${NOMBRE_ESTANCIA[k]}`}>+</button>
+              </span>
+            </label>
+          ))}
+        </div>
+        <details class="mas-estancias" id="mas-estancias">
+          <summary>Más estancias (comedor, despacho, garaje, terraza, hotel, zonas comunes…)</summary>
+          <div class="estancias">
+            {estOtras.map((k) => (
+              <label class="estancia"><span>{NOMBRE_ESTANCIA[k]}</span>
+                <span class="contador-num">
+                  <button type="button" class="menos" aria-label={`Menos ${NOMBRE_ESTANCIA[k]}`}>−</button>
+                  <input type="number" name={`est-${k}`} value="0" min="0" max="500" inputmode="numeric" />
+                  <button type="button" class="mas" aria-label={`Más ${NOMBRE_ESTANCIA[k]}`}>+</button>
+                </span>
+              </label>
+            ))}
+          </div>
+        </details>
+      </fieldset>
+
+      <fieldset>
+        <legend>¿Qué quieres incluir?</legend>
+        <div class="opciones">
+          {Object.entries(NOMBRE_OPCION).map(([k, v]) => (
+            <label class="opcion" data-opcion={k}>
+              <input type="checkbox" name={k} checked={['electricidad', 'knx', 'movil'].includes(k)} />
+              <span>{v}</span>
+            </label>
+          ))}
+        </div>
+        <div class="rejilla-3 solo-knx">
+          <label>Luces regulables
+            <select name="regulables">
+              <option value="0">Ninguna</option>
+              <option value="0.3" selected>Algunas</option>
+              <option value="0.6">Bastantes</option>
+              <option value="1">Todas</option>
+            </select>
+          </label>
+          <label>Pantallas táctiles
+            <input type="number" name="pantallas" value="0" min="0" max="20" inputmode="numeric" />
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Tus datos <small>te enviamos la estimación por email</small></legend>
+        <div class="rejilla-2">
+          <input type="text" name="nombre" placeholder="Nombre" aria-label="Nombre" maxlength="80" autocomplete="name" required />
+          <input type="tel" name="telefono" placeholder="Teléfono" aria-label="Teléfono" maxlength="20" autocomplete="tel" required />
+          <input type="email" name="email" placeholder="Correo electrónico" aria-label="Correo electrónico" maxlength="254" autocomplete="email" required />
+          <input type="text" name="localidad" placeholder="Localidad de la obra (opcional)" aria-label="Localidad de la obra" maxlength="120" />
+        </div>
+        <!-- Campo trampa para bots: las personas no lo ven -->
+        <div class="trampa" aria-hidden="true"><label>Web <input type="text" name="web" tabindex="-1" autocomplete="off" /></label></div>
+        <label class="privacidad">
+          <input type="checkbox" name="privacidad" required />
+          <span>He leído y acepto la <a href="/privacidad" target="_blank">política de privacidad</a> y que AVCI me contacte sobre este proyecto.</span>
+        </label>
+      </fieldset>
+
+      <p class="error" id="error-2" role="alert" hidden></p>
+      <div class="acciones">
+        <button type="submit" class="boton" id="calcular">Ver mi estimación</button>
+        <button type="button" class="enlace" id="volver">← Volver a la descripción</button>
+      </div>
+    </form>
+
+    <!-- Paso 3: resultado -->
+    <div class="paso" data-paso="3" id="resultado" hidden>
+      <div class="resultado-cifra" id="cifra">
+        <p class="eyebrow">Tu estimación orientativa</p>
+        <p class="rango">Entre <strong id="r-min"></strong> y <strong id="r-max"></strong> <span class="iva">+ IVA</span></p>
+        <p class="con-iva" id="r-con-iva"></p>
+      </div>
+      <div class="resultado-sin-cifra" id="sin-cifra" hidden>
+        <h2>¡Gracias! Hemos recibido tu proyecto</h2>
+        <p>Lo estamos revisando y te enviaremos la estimación por email en breve.</p>
+      </div>
+      <div class="desglose" id="desglose">
+        <h3>Por apartados</h3>
+        <ul id="areas"></ul>
+      </div>
+      <div class="desglose">
+        <h3>Lo que hemos tenido en cuenta</h3>
+        <ul id="resumen"></ul>
+      </div>
+      <p class="nota" id="nota-extra" hidden></p>
+      <p class="nota">Es una estimación orientativa calculada a partir de lo que nos has contado, no un presupuesto cerrado. El precio final depende de la visita técnica y de las calidades que elijas. Te hemos enviado una copia por email y nos pondremos en contacto contigo.</p>
+      <div class="acciones">
+        <a class="boton" href="/contacto">Hablar con AVCI</a>
+        <button type="button" class="enlace" id="otra">Calcular otro proyecto</button>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    import { ESTANCIAS, type DatosProyecto } from '../lib/estimador/calculo';
+    import { euros } from '../lib/estimador/textos';
+
+    const abierto = Date.now();
+    const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+    const form = $<HTMLFormElement>('formulario');
+    const descripcion = $<HTMLTextAreaElement>('descripcion');
+    let usadoIa = false;
+    let supuestos: string[] = [];
+
+    function irAPaso(n: 1 | 2 | 3) {
+      document.querySelectorAll<HTMLElement>('[data-paso]').forEach((p) => (p.hidden = p.dataset.paso !== String(n)));
+      document.querySelectorAll<HTMLElement>('[data-paso-indicador]').forEach((li) => {
+        li.classList.toggle('activo', li.dataset.pasoIndicador === String(n));
+        li.classList.toggle('hecho', Number(li.dataset.pasoIndicador) < n);
+      });
+      document.querySelector('.cabecera')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    function mostrarError(id: string, mensaje: string | null) {
+      const p = $(id);
+      p.textContent = mensaje ?? '';
+      p.hidden = !mensaje;
+    }
+    const campo = (nombre: string) => form.elements.namedItem(nombre) as HTMLInputElement | HTMLSelectElement;
+
+    // ── Paso 1 ──
+    descripcion.addEventListener('input', () => ($('contador').textContent = String(descripcion.value.length)));
+    $('saltar').addEventListener('click', () => {
+      usadoIa = false;
+      supuestos = [];
+      $('aviso-ia').hidden = true;
+      irAPaso(2);
+    });
+    $<HTMLButtonElement>('analizar').addEventListener('click', async () => {
+      const texto = descripcion.value.trim();
+      if (texto.length < 15) return mostrarError('error-1', 'Cuéntanos un poco más sobre tu proyecto (tipo de inmueble, estancias, qué quieres instalar…).');
+      mostrarError('error-1', null);
+      const boton = $<HTMLButtonElement>('analizar');
+      boton.disabled = true;
+      $('analizando').hidden = false;
+      try {
+        const res = await fetch('/api/estimador/interpretar', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ descripcion: texto, web: campo('web').value }),
+        });
+        const r = await res.json().catch(() => ({}));
+        if (!res.ok || !r.ok) {
+          mostrarError('error-1', r.error ?? 'No se ha podido analizar. Puedes rellenar el formulario.');
+          if (r.usarFormulario) $('saltar').textContent = 'Rellenar el formulario';
+          return;
+        }
+        if (!r.esProyecto) {
+          mostrarError('error-1', r.preguntas?.[0] ?? 'No hemos entendido el proyecto. Cuéntanos qué tipo de inmueble es y qué quieres instalar.');
+          return;
+        }
+        usadoIa = true;
+        supuestos = r.supuestos ?? [];
+        rellenar(r.datos);
+        pintarLista('supuestos', supuestos);
+        pintarLista('preguntas', r.preguntas ?? []);
+        $('bloque-preguntas').hidden = !(r.preguntas?.length);
+        $('aviso-ia').hidden = false;
+        irAPaso(2);
+      } catch {
+        mostrarError('error-1', 'No se ha podido conectar. Revisa tu conexión o rellena el formulario.');
+      } finally {
+        boton.disabled = false;
+        $('analizando').hidden = true;
+      }
+    });
+
+    function pintarLista(id: string, items: string[]) {
+      const ul = $(id);
+      ul.replaceChildren(...items.map((t) => Object.assign(document.createElement('li'), { textContent: t })));
+    }
+
+    // ── Paso 2: formulario ──
+    function rellenar(d: DatosProyecto) {
+      campo('inmueble').value = d.inmueble;
+      campo('obra').value = d.obra;
+      campo('nivel').value = d.nivel;
+      campo('plantas').value = d.plantas ? String(d.plantas) : '';
+      campo('superficie').value = d.superficie ? String(d.superficie) : '';
+      for (const k of ESTANCIAS) campo(`est-${k}`).value = String(d.estancias[k] ?? 0);
+      // Si hay algo en «Más estancias», se abre para que se vea.
+      const otras = form.querySelectorAll<HTMLInputElement>('#mas-estancias input[type=number]');
+      ($('mas-estancias') as HTMLDetailsElement).open = [...otras].some((i) => Number(i.value) > 0);
+      for (const k of ['electricidad', 'knx', 'persianas', 'climaZonas', 'climaMaquinas', 'red', 'camaras', 'alarma', 'movil'] as const) {
+        (campo(k) as HTMLInputElement).checked = d[k];
+      }
+      const reg = [0, 0.3, 0.6, 1].reduce((a, b) => (Math.abs(b - d.regulables) < Math.abs(a - d.regulables) ? b : a));
+      campo('regulables').value = String(reg);
+      campo('pantallas').value = String(d.pantallas);
+      actualizarKnx();
+    }
+    function leer() {
+      const num = (n: string) => Number(campo(n).value) || 0;
+      const marcado = (n: string) => (campo(n) as HTMLInputElement).checked;
+      return {
+        inmueble: campo('inmueble').value,
+        obra: campo('obra').value,
+        nivel: campo('nivel').value,
+        electricidad: marcado('electricidad'),
+        knx: marcado('knx'),
+        regulables: Number(campo('regulables').value),
+        persianas: marcado('persianas'),
+        climaZonas: marcado('climaZonas'),
+        climaMaquinas: marcado('climaMaquinas'),
+        red: marcado('red'),
+        camaras: marcado('camaras'),
+        alarma: marcado('alarma'),
+        movil: marcado('movil'),
+        pantallas: num('pantallas'),
+        plantas: num('plantas'),
+        superficie: num('superficie'),
+        estancias: Object.fromEntries(ESTANCIAS.map((k) => [k, num(`est-${k}`)])),
+      };
+    }
+    // Pantallas, luces regulables y control desde el móvil solo tienen sentido con domótica.
+    function actualizarKnx() {
+      const knx = (campo('knx') as HTMLInputElement).checked;
+      form.querySelectorAll<HTMLElement>('.solo-knx, [data-opcion="movil"]').forEach((el) => (el.hidden = !knx));
+    }
+    campo('knx').addEventListener('change', actualizarKnx);
+    form.querySelectorAll<HTMLButtonElement>('.contador-num button').forEach((b) =>
+      b.addEventListener('click', () => {
+        const input = b.parentElement!.querySelector('input')!;
+        input.value = String(Math.max(0, (Number(input.value) || 0) + (b.classList.contains('mas') ? 1 : -1)));
+      }),
+    );
+    $('volver').addEventListener('click', () => irAPaso(1));
+
+    form.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const datos = leer();
+      const nombre = campo('nombre').value.trim(), email = campo('email').value.trim(), telefono = campo('telefono').value.trim();
+      if (Object.values(datos.estancias).every((n) => n === 0)) return mostrarError('error-2', 'Indica al menos una estancia.');
+      if (!nombre || !email || !telefono) return mostrarError('error-2', 'Rellena tu nombre, email y teléfono para ver la estimación.');
+      if (!(campo('privacidad') as HTMLInputElement).checked) return mostrarError('error-2', 'Tienes que aceptar la política de privacidad.');
+      mostrarError('error-2', null);
+      const boton = $<HTMLButtonElement>('calcular');
+      boton.disabled = true;
+      boton.textContent = 'Calculando…';
+      try {
+        const res = await fetch('/api/estimador/estimar', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            datos,
+            contacto: { nombre, email, telefono, localidad: campo('localidad').value.trim() },
+            privacidad: true,
+            descripcion: usadoIa ? descripcion.value.trim() : '',
+            usadoIa,
+            supuestos,
+            web: campo('web').value,
+            abierto,
+          }),
+        });
+        const r = await res.json().catch(() => ({}));
+        if (!res.ok || !r.ok) return mostrarError('error-2', r.error ?? 'No se ha podido calcular. Inténtalo de nuevo.');
+        pintarResultado(r);
+        irAPaso(3);
+      } catch {
+        mostrarError('error-2', 'No se ha podido conectar. Revisa tu conexión e inténtalo de nuevo.');
+      } finally {
+        boton.disabled = false;
+        boton.textContent = 'Ver mi estimación';
+      }
+    });
+
+    // ── Paso 3: resultado ──
+    type Respuesta = {
+      mostrar: boolean;
+      sinIva: { min: number; max: number };
+      conIva: { min: number; max: number };
+      ivaPorcentaje: number;
+      areas: { area: string; min: number; max: number }[];
+      aplicadoMinimo: boolean;
+      noOfrecidas: string[];
+      resumen: string[];
+    };
+    function pintarResultado(r: Respuesta) {
+      $('cifra').hidden = !r.mostrar;
+      $('desglose').hidden = !r.mostrar || r.aplicadoMinimo;
+      $('sin-cifra').hidden = r.mostrar;
+      if (r.mostrar) {
+        $('r-min').textContent = euros(r.sinIva.min);
+        $('r-max').textContent = euros(r.sinIva.max);
+        $('r-con-iva').textContent = `${euros(r.conIva.min)} – ${euros(r.conIva.max)} con IVA (${r.ivaPorcentaje} %)`;
+        pintarLista('areas', r.areas.filter((a) => a.max > 0).map((a) => `${a.area}: ${euros(a.min)} – ${euros(a.max)}`));
+      }
+      pintarLista('resumen', r.resumen);
+      const notas = [];
+      if (r.mostrar && r.aplicadoMinimo) notas.push('Para proyectos pequeños aplicamos un importe mínimo.');
+      if (r.noOfrecidas.length) notas.push(`No incluye: ${r.noOfrecidas.join(', ').toLowerCase()}.`);
+      $('nota-extra').textContent = notas.join(' ');
+      $('nota-extra').hidden = notas.length === 0;
+    }
+    $('otra').addEventListener('click', () => {
+      descripcion.value = '';
+      $('contador').textContent = '0';
+      irAPaso(1);
+    });
+    actualizarKnx();
+  </script>
+
+  <style>
+    .estimador { max-width: 920px; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+    .cabecera { margin-bottom: 2rem; scroll-margin-top: 100px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: 0.15em; font-size: 0.8rem; color: var(--color-muted); margin: 0 0 0.75rem; }
+    h1 { font-size: clamp(1.9rem, 4.5vw, 3rem); font-weight: 800; line-height: 1.1; margin: 0 0 1rem; }
+    .subtitulo { color: var(--color-muted); font-size: 1.05rem; line-height: 1.6; max-width: 680px; margin: 0 0 2rem; }
+    .pasos { display: flex; gap: 0.5rem; list-style: none; padding: 0; margin: 0; flex-wrap: wrap; }
+    .pasos li { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--color-muted); padding: 0.4rem 0.9rem 0.4rem 0.4rem; border: 1px solid var(--color-border); border-radius: 999px; }
+    .pasos li span { display: grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: #f2f2f2; font-weight: 700; font-size: 0.8rem; }
+    .pasos li.activo { color: var(--color-text); border-color: var(--color-text); font-weight: 600; }
+    .pasos li.activo span, .pasos li.hecho span { background: var(--color-primary); color: var(--color-primary-text); }
+
+    .etiqueta { display: block; font-weight: 700; margin-bottom: 0.6rem; }
+    textarea, input[type='text'], input[type='tel'], input[type='email'], input[type='number'], select {
+      width: 100%; border: 1px solid var(--color-border); border-radius: 8px; padding: 0.85rem 1rem; font: inherit; color: var(--color-text); background: #fff;
+    }
+    textarea { resize: vertical; line-height: 1.5; }
+    textarea:focus, input:focus, select:focus { outline: none; border-color: var(--color-primary); }
+    .ayuda { font-size: 0.85rem; color: var(--color-muted); display: flex; justify-content: space-between; gap: 1rem; margin: 0.5rem 0 0; }
+    .contador { white-space: nowrap; }
+    .rango strong, .rango .iva { white-space: nowrap; }
+
+    .acciones { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; margin-top: 1.75rem; }
+    .boton {
+      display: inline-flex; align-items: center; justify-content: center; background: var(--color-primary); color: var(--color-primary-text);
+      border: none; cursor: pointer; padding: 0.95rem 2.2rem; border-radius: 999px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.05em; font-size: 0.85rem; text-decoration: none; transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .boton:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(10, 10, 10, 0.25); }
+    .boton:disabled { opacity: 0.6; cursor: wait; }
+    .enlace { background: none; border: none; padding: 0; font: inherit; color: var(--color-text); text-decoration: underline; cursor: pointer; font-size: 0.95rem; }
+    .error { background: #fff1f1; border: 1px solid #e5a5a5; color: #8a1f1f; border-radius: 8px; padding: 0.8rem 1rem; margin: 1rem 0 0; font-size: 0.92rem; }
+    .analizando { display: flex; align-items: center; gap: 0.6rem; color: var(--color-muted); margin-top: 1rem; }
+    .spinner { width: 1rem; height: 1rem; border: 2px solid var(--color-border); border-top-color: var(--color-primary); border-radius: 50%; animation: girar 0.8s linear infinite; }
+    @keyframes girar { to { transform: rotate(360deg); } }
+
+    .aviso-ia { background: #f6f8fb; border: 1px solid #dbe3ee; border-radius: 10px; padding: 1rem 1.25rem; margin-bottom: 1.5rem; font-size: 0.93rem; line-height: 1.5; }
+    .aviso-ia p { margin: 0 0 0.4rem; }
+    .aviso-ia ul { margin: 0 0 0.6rem; padding-left: 1.2rem; }
+
+    fieldset { border: none; border-top: 1px solid var(--color-border); padding: 1.5rem 0 0.5rem; margin: 0 0 1rem; min-width: 0; }
+    legend { font-weight: 800; font-size: 1.15rem; padding: 0 0.5rem 0 0; }
+    legend small, label small { font-weight: 400; color: var(--color-muted); font-size: 0.85rem; margin-left: 0.3rem; }
+    .rejilla-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1rem; }
+    .rejilla-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; }
+    .rejilla-3 label { display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.85rem; font-weight: 600; color: var(--color-muted); }
+    .rejilla-3 label[hidden], .rejilla-3[hidden], .opcion[hidden] { display: none; }
+
+    .estancias { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem 1.5rem; margin-top: 1rem; }
+    .estancia { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.4rem 0; border-bottom: 1px solid #f0f0f0; }
+    .contador-num { display: inline-flex; align-items: center; border: 1px solid var(--color-border); border-radius: 999px; overflow: hidden; flex-shrink: 0; }
+    .contador-num button { width: 2.2rem; height: 2.2rem; border: none; background: #f7f7f7; cursor: pointer; font-size: 1.1rem; color: var(--color-text); }
+    .contador-num button:hover { background: #ececec; }
+    .contador-num input { width: 3.2rem; border: none; border-radius: 0; text-align: center; padding: 0.4rem 0; -moz-appearance: textfield; appearance: textfield; }
+    .contador-num input::-webkit-outer-spin-button, .contador-num input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+    .mas-estancias { margin-top: 1rem; }
+    .mas-estancias summary { cursor: pointer; font-weight: 600; font-size: 0.92rem; }
+
+    .opciones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; margin-top: 1rem; }
+    .opcion { display: flex; align-items: center; gap: 0.6rem; border: 1px solid var(--color-border); border-radius: 8px; padding: 0.75rem 0.9rem; cursor: pointer; font-size: 0.92rem; }
+    .opcion:has(input:checked) { border-color: var(--color-text); background: #fafafa; }
+    .opcion input, .privacidad input { accent-color: var(--color-primary); width: 1.05rem; height: 1.05rem; flex-shrink: 0; }
+    .privacidad { display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.85rem; color: var(--color-muted); margin-top: 1rem; line-height: 1.5; }
+    .privacidad a { color: var(--color-text); }
+    .trampa { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+    .resultado-cifra { background: #0a0a0a; color: #fff; border-radius: 14px; padding: 2rem; margin-bottom: 1.5rem; }
+    .resultado-cifra .eyebrow { color: #aaa; }
+    .rango { font-size: clamp(1.5rem, 4vw, 2.3rem); margin: 0 0 0.5rem; line-height: 1.25; }
+    .rango strong { font-weight: 800; }
+    .rango .iva { font-size: 0.55em; color: #bbb; }
+    .con-iva { color: #bbb; margin: 0; }
+    .resultado-sin-cifra { border: 1px solid var(--color-border); border-radius: 14px; padding: 1.5rem; margin-bottom: 1.5rem; }
+    .resultado-sin-cifra h2 { margin: 0 0 0.5rem; }
+    .desglose h3 { font-size: 1rem; margin: 1.5rem 0 0.5rem; }
+    .desglose ul { margin: 0; padding-left: 1.2rem; line-height: 1.7; }
+    .nota { color: var(--color-muted); font-size: 0.88rem; line-height: 1.6; margin: 1.25rem 0 0; }
+
+    @media (max-width: 720px) {
+      .estimador { padding: 2rem 1rem 4rem; }
+      .rejilla-3, .opciones { grid-template-columns: 1fr 1fr; }
+      .estancias, .rejilla-2 { grid-template-columns: 1fr; }
+      .pasos li { font-size: 0.78rem; }
+    }
+    @media (max-width: 420px) {
+      .rejilla-3, .opciones { grid-template-columns: 1fr; }
+    }
+  </style>
+</Base>

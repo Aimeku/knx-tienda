@@ -120,6 +120,7 @@ const hrefProyecto = (slug: string) => (lang === 'en' ? `/en/proyectos/${slug}` 
           </div>
         </div>
       </div>}
+      {lang === 'es' && <a href="/presupuesto" class="nav-item">{t('nav.presupuesto')}</a>}
       <a href={lang === 'en' ? '/en/contacto' : '/contacto'} class="nav-item">{t('nav.contacto')}</a>
     </nav>
     <div class="header-icons">
@@ -188,6 +189,7 @@ const hrefProyecto = (slug: string) => (lang === 'en' ? `/en/proyectos/${slug}` 
           </div>
         </div>
       </div>}
+      {lang === 'es' && <a href="/presupuesto" class="mobile-menu-link mobile-menu-link--top">{t('nav.presupuesto')}</a>}
       <a href={lang === 'en' ? '/en/contacto' : '/contacto'} class="mobile-menu-link mobile-menu-link--top">{t('nav.contacto')}</a>
       <a href="/cuenta" class="mobile-menu-link mobile-menu-link--top">{t('nav.cuenta')}</a>
     </nav>
