@@ -25,7 +25,7 @@ export const ui = {
   es: {
     'nav.proyectos': 'Proyectos',
     'nav.tienda': 'Tienda',
-    'nav.configurador': 'Configurador AiA',
+    'nav.configurador': 'Configurador AVCI',
     'nav.contacto': 'Contacto',
     'nav.cuenta': 'Mi cuenta',
     'nav.carrito': 'Carrito',
@@ -73,7 +73,7 @@ export const ui = {
   en: {
     'nav.proyectos': 'Projects',
     'nav.tienda': 'Shop',
-    'nav.configurador': 'AiA Configurator',
+    'nav.configurador': 'AVCI Configurator',
     'nav.contacto': 'Contact',
     'nav.cuenta': 'My account',
     'nav.carrito': 'Cart',

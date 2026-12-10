@@ -1,5 +1,5 @@
 ---
-// Configurador AiA: estimador de presupuestos (ES: /configurador, EN: /en/configurador).
+// Configurador AVCI: estimador de presupuestos (ES: /configurador, EN: /en/configurador).
 // Paso 1: el cliente describe su proyecto y la IA rellena el formulario.
 // Paso 2: revisa los datos y deja su contacto. Paso 3: ve la horquilla de precio.
 import Base from '../layouts/Base.astro';
@@ -16,9 +16,9 @@ const n = TEXTOS[lang];
 
 const textos = {
   es: {
-    title: 'Configurador AiA: calcula tu instalación | AVCI Smart Homes',
+    title: 'Configurador AVCI: calcula el precio de tu instalación',
     description: 'Describe tu casa, hotel u oficina y te damos al momento una estimación orientativa de la instalación eléctrica, domótica KNX, climatización, red y seguridad.',
-    marca: 'Configurador AiA',
+    marca: 'Configurador AVCI',
     eyebrow: 'Estimación al momento',
     h1: '¿Cuánto costaría tu instalación',
     subtitulo: 'Cuéntanos cómo es tu casa, hotel u oficina y qué te gustaría tener. Te damos una horquilla de precio en un minuto: electricidad, domótica KNX, climatización, red y seguridad.',
@@ -74,9 +74,9 @@ const textos = {
     otra: 'Calcular otro proyecto',
   },
   en: {
-    title: 'AiA Configurator: estimate your installation | AVCI Smart Homes',
+    title: 'AVCI Configurator: estimate the cost of your installation',
     description: 'Describe your home, hotel or office and get an instant approximate estimate for the electrical installation, KNX home automation, climate control, network and security.',
-    marca: 'AiA Configurator',
+    marca: 'AVCI Configurator',
     eyebrow: 'Instant estimate',
     h1: 'How much would your installation cost',
     subtitulo: 'Tell us about your home, hotel or office and what you would like to have. We will give you a price range in a minute: electrical, KNX home automation, climate control, network and security.',
@@ -151,7 +151,7 @@ const cliente = {
     conIva: 'con IVA',
     minimo: 'Para proyectos pequeños aplicamos un importe mínimo.',
     noIncluye: 'No incluye:',
-    waHola: 'Hola, he usado el Configurador AiA de avci.es:',
+    waHola: 'Hola, he usado el Configurador AVCI de la web:',
     waRango: 'Me ha salido entre {min} y {max} + IVA.',
     waFin: 'Me gustaría hablar del proyecto.',
   },
@@ -171,7 +171,7 @@ const cliente = {
     conIva: 'including VAT',
     minimo: 'A minimum amount applies to small projects.',
     noIncluye: 'Some items are not included in this estimate; we will go over them when we contact you.',
-    waHola: 'Hello, I have used the AiA Configurator on avci.es:',
+    waHola: 'Hello, I have used the AVCI Configurator on your website:',
     waRango: 'The estimate was between {min} and {max} + VAT.',
     waFin: 'I would like to talk about the project.',
   },

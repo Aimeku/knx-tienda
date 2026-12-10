@@ -173,7 +173,7 @@ function emailAvci(
   extra: { descripcion: string; usadoIa: boolean; supuestos: string[]; mostrar: boolean; guardada: boolean; idioma: Idioma },
 ) {
   return `
-    <h2>Nueva estimación desde el Configurador AiA (avci.es/${extra.idioma === 'en' ? 'en/' : ''}configurador)</h2>
+    <h2>Nueva estimación desde el Configurador AVCI (avci.es/${extra.idioma === 'en' ? 'en/' : ''}configurador)</h2>
     ${tablaHtml([
       ['Nombre', e(contacto.nombre)],
       ['Email', e(contacto.email)],
