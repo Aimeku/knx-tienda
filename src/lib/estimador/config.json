@@ -9,18 +9,18 @@
       "area": "Electricidad",
       "unidad": "punto",
       "ofrecemos": true,
-      "min": 55,
-      "max": 95,
-      "manoObra": 0.567153109738918
+      "min": 70,
+      "max": 85,
+      "manoObra": 0.561014629194046
     },
     "ELE-ENCH": {
       "nombre": "Enchufe",
       "area": "Electricidad",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": 55,
-      "max": 75,
-      "manoObra": 0.399951493238167
+      "min": 60,
+      "max": 70,
+      "manoObra": 0.452632033532735
     },
     "ELE-USB": {
       "nombre": "Enchufe con USB",
@@ -29,133 +29,133 @@
       "ofrecemos": true,
       "min": 100,
       "max": 125,
-      "manoObra": 0.27588266722624
+      "manoObra": 0.311212468393581
     },
     "ELE-TV": {
       "nombre": "Toma de TV",
       "area": "Electricidad",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": 75,
-      "max": 110,
-      "manoObra": 0.319774832128099
+      "min": 80,
+      "max": 100,
+      "manoObra": 0.352135507903802
     },
     "ELE-PERS": {
       "nombre": "Control de persiana convencional",
       "area": "Electricidad",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": 70,
-      "max": 95,
-      "manoObra": 0.422486385773318
+      "min": 75,
+      "max": 90,
+      "manoObra": 0.456422724672631
     },
     "ELE-CUADRO": {
       "nombre": "Cuadro eléctrico",
       "area": "Electricidad",
       "unidad": "vivienda",
       "ofrecemos": true,
-      "min": 850,
-      "max": 1700,
-      "manoObra": 0.394654206672338
+      "min": 1150,
+      "max": 1405,
+      "manoObra": 0.434793022648077
     },
     "ELE-BOLETIN": {
       "nombre": "Certificado de instalación (boletín)",
       "area": "Electricidad",
       "unidad": "proyecto",
       "ofrecemos": true,
-      "min": 245,
-      "max": 560,
-      "manoObra": 0.851925704165964
+      "min": 360,
+      "max": 440,
+      "manoObra": 0.858277257848453
     },
     "PER-MOTOR": {
       "nombre": "Motor de persiana o estor",
       "area": "Persianas",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": 175,
-      "max": 330,
-      "manoObra": 0.319481976829988
+      "min": 230,
+      "max": 280,
+      "manoObra": 0.301268540224173
     },
     "KNX-BASE": {
       "nombre": "Base del sistema KNX",
       "area": "Domótica KNX",
       "unidad": "proyecto",
       "ofrecemos": true,
-      "min": 1230,
-      "max": 2550,
-      "manoObra": 0.383906061026003
+      "min": 1700,
+      "max": 2080,
+      "manoObra": 0.413283802374835
     },
     "KNX-LUZ": {
       "nombre": "Punto de luz KNX (encendido)",
       "area": "Domótica KNX",
       "unidad": "punto",
       "ofrecemos": true,
-      "min": 80,
-      "max": 110,
-      "manoObra": 0.389917762945506
+      "min": 85,
+      "max": 105,
+      "manoObra": 0.439084370283967
     },
     "KNX-REG": {
       "nombre": "Punto de luz KNX regulable",
       "area": "Domótica KNX",
       "unidad": "punto",
       "ofrecemos": true,
-      "min": 145,
-      "max": 185,
-      "manoObra": 0.228822078049302
+      "min": 150,
+      "max": 180,
+      "manoObra": 0.268322687317025
     },
     "KNX-PERS": {
       "nombre": "Control de persiana KNX",
       "area": "Domótica KNX",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": 105,
-      "max": 140,
-      "manoObra": 0.297080200339433
+      "min": 110,
+      "max": 135,
+      "manoObra": 0.33425232230614
     },
     "KNX-MANDO": {
       "nombre": "Pulsador KNX",
       "area": "Domótica KNX",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": 110,
-      "max": 240,
-      "manoObra": 0.203306712528174
+      "min": 155,
+      "max": 190,
+      "manoObra": 0.175694481734684
     },
     "KNX-PRES": {
       "nombre": "Sensor de presencia KNX",
       "area": "Domótica KNX",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": 170,
-      "max": 280,
-      "manoObra": 0.154913523183034
+      "min": 205,
+      "max": 250,
+      "manoObra": 0.15968984751693
     },
     "KNX-CLIMA": {
       "nombre": "Control de clima por estancia (KNX)",
       "area": "Domótica KNX",
       "unidad": "estancia",
       "ofrecemos": true,
-      "min": 295,
-      "max": 435,
-      "manoObra": 0.196665960087197
+      "min": 330,
+      "max": 400,
+      "manoObra": 0.245187068486984
     },
     "KNX-PANT": {
       "nombre": "Pantalla táctil",
       "area": "Domótica KNX",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": 990,
-      "max": 1845,
-      "manoObra": 0.165590209298564
+      "min": 1275,
+      "max": 1560,
+      "manoObra": 0.183175249904671
     },
     "KNX-APP": {
       "nombre": "Control desde el móvil",
       "area": "Domótica KNX",
       "unidad": "proyecto",
       "ofrecemos": true,
-      "min": 790,
-      "max": 1745,
-      "manoObra": 0.314477725507375
+      "min": 1140,
+      "max": 1390,
+      "manoObra": 0.324579058298337
     },
     "KNX-PROG": {
       "nombre": "Programación y puesta en marcha KNX",
@@ -163,98 +163,98 @@
       "unidad": "punto KNX",
       "ofrecemos": true,
       "min": 20,
-      "max": 30,
-      "manoObra": 0.913157864152893
+      "max": 25,
+      "manoObra": 1
     },
     "CLI-ZONA": {
       "nombre": "Zona de clima (Airzone u otro)",
       "area": "Climatización",
       "unidad": "zona",
       "ofrecemos": true,
-      "min": 395,
-      "max": 660,
-      "manoObra": 0.147853961253792
+      "min": 475,
+      "max": 580,
+      "manoObra": 0.158660137106487
     },
     "CLI-MAQ": {
       "nombre": "Equipo de aire acondicionado",
       "area": "Climatización",
       "unidad": "m² climatizado",
       "ofrecemos": true,
-      "min": 70,
-      "max": 110,
-      "manoObra": 0.206008817886659
+      "min": 80,
+      "max": 100,
+      "manoObra": 0.219899009850753
     },
     "RED-PUNTO": {
       "nombre": "Punto de red (RJ45)",
       "area": "Redes y seguridad",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": 70,
-      "max": 100,
-      "manoObra": 0.394118096037485
+      "min": 75,
+      "max": 95,
+      "manoObra": 0.407987406834269
     },
     "RED-WIFI": {
       "nombre": "Punto de acceso WiFi",
       "area": "Redes y seguridad",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": 240,
-      "max": 435,
-      "manoObra": 0.271191602638602
+      "min": 305,
+      "max": 370,
+      "manoObra": 0.270443203192483
     },
     "RED-RACK": {
       "nombre": "Rack de comunicaciones",
       "area": "Redes y seguridad",
       "unidad": "proyecto",
       "ofrecemos": true,
-      "min": 1120,
-      "max": 2955,
-      "manoObra": 0.339445296358471
+      "min": 1835,
+      "max": 2240,
+      "manoObra": 0.308553518575224
     },
     "SEG-CAM": {
       "nombre": "Cámara IP",
       "area": "Redes y seguridad",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": 270,
-      "max": 495,
-      "manoObra": 0.306464259067952
+      "min": 345,
+      "max": 420,
+      "manoObra": 0.315984975761591
     },
     "SEG-GRAB": {
       "nombre": "Grabador de vídeo",
       "area": "Redes y seguridad",
       "unidad": "proyecto",
       "ofrecemos": true,
-      "min": 490,
-      "max": 1025,
-      "manoObra": 0.294033682429583
+      "min": 685,
+      "max": 835,
+      "manoObra": 0.274213349677815
     },
     "SEG-ALARMA": {
       "nombre": "Alarma: central",
       "area": "Redes y seguridad",
       "unidad": "proyecto",
       "ofrecemos": true,
-      "min": 580,
-      "max": 1135,
-      "manoObra": 0.237662211233614
+      "min": 770,
+      "max": 945,
+      "manoObra": 0.248327122264023
     },
     "SEG-SENSOR": {
       "nombre": "Alarma: sensor",
       "area": "Redes y seguridad",
       "unidad": "ud",
       "ofrecemos": true,
-      "min": 55,
-      "max": 115,
-      "manoObra": 0.311504120492111
+      "min": 75,
+      "max": 95,
+      "manoObra": 0.285368755952948
     },
     "GEN-DESPL": {
       "nombre": "Desplazamiento y gestión de obra",
       "area": "General",
       "unidad": "proyecto",
       "ofrecemos": true,
-      "min": 270,
-      "max": 705,
-      "manoObra": 0.819690034817876
+      "min": 440,
+      "max": 535,
+      "manoObra": 0.790428849418317
     }
   },
   "estancias": {

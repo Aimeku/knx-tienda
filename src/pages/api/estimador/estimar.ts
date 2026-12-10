@@ -4,7 +4,7 @@ export const prerender = false;
 // cliente) y sus datos de contacto, calcula la estimación con los precios del
 // Excel, la guarda, avisa a AVCI por email, le manda una copia al cliente y
 // devuelve el resultado para enseñarlo en pantalla.
-// La página existe en español (/presupuesto) y en inglés (/en/presupuesto): lo
+// La página existe en español (/configurador) y en inglés (/en/configurador): lo
 // que ve el cliente va en su idioma; el email interno a AVCI, siempre en español.
 
 import type { APIRoute } from 'astro';
@@ -173,7 +173,7 @@ function emailAvci(
   extra: { descripcion: string; usadoIa: boolean; supuestos: string[]; mostrar: boolean; guardada: boolean; idioma: Idioma },
 ) {
   return `
-    <h2>Nueva estimación desde avci.es/${extra.idioma === 'en' ? 'en/' : ''}presupuesto</h2>
+    <h2>Nueva estimación desde el Configurador AiA (avci.es/${extra.idioma === 'en' ? 'en/' : ''}configurador)</h2>
     ${tablaHtml([
       ['Nombre', e(contacto.nombre)],
       ['Email', e(contacto.email)],
