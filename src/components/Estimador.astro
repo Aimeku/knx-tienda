@@ -20,7 +20,6 @@ const textos = {
     title: 'Configurador AVCI: calcula el precio de tu instalación',
     description: 'Describe tu casa, hotel u oficina y te damos al momento una estimación orientativa de la instalación eléctrica, domótica KNX, climatización, red y seguridad.',
     marca: 'Configurador AVCI',
-    eyebrow: 'Estimación al momento',
     h1: '¿Cuánto costaría tu instalación',
     subtitulo: 'Cuéntanos cómo es tu casa, hotel u oficina y qué te gustaría tener. Te damos una horquilla de precio en un minuto: electricidad, domótica KNX, climatización, red y seguridad.',
     pasos: ['Tu proyecto', 'Revisa los datos', 'Tu estimación'],
@@ -82,7 +81,6 @@ const textos = {
     title: 'AVCI Configurator: estimate the cost of your installation',
     description: 'Describe your home, hotel or office and get an instant approximate estimate for the electrical installation, KNX home automation, climate control, network and security.',
     marca: 'AVCI Configurator',
-    eyebrow: 'Instant estimate',
     h1: 'How much would your installation cost',
     subtitulo: 'Tell us about your home, hotel or office and what you would like to have. We will give you a price range in a minute: electrical, KNX home automation, climate control, network and security.',
     pasos: ['Your project', 'Check the details', 'Your estimate'],
@@ -210,7 +208,7 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
 <Base title={textos.title} description={textos.description}>
   <section class="estimador" data-idioma={lang} data-textos={JSON.stringify(cliente)} data-whatsapp={WHATSAPP}>
     <header class="cabecera">
-      <p class="eyebrow"><span class="marca">{textos.marca}</span> · {textos.eyebrow}</p>
+      <p class="eyebrow"><span class="marca">{textos.marca}</span></p>
       <h1>{textos.h1}<span class="punto">?</span></h1>
       <p class="subtitulo">{textos.subtitulo}</p>
       <ol class="pasos" aria-label={textos.pasosAria}>
