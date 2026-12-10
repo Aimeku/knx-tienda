@@ -223,6 +223,17 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
       <label class="etiqueta" for="descripcion">{textos.describe}</label>
       <textarea id="descripcion" rows="7" maxlength={MAX_DESCRIPCION} placeholder={textos.placeholder}></textarea>
       <p class="ayuda">{textos.ayuda} <span class="contador"><span id="contador">0</span>/{MAX_DESCRIPCION}</span></p>
+      <div class="planos-paso1">
+        <p class="etiqueta">{textos.planosLegend} <small>{textos.planosAyuda}</small></p>
+        <div class="subir-planos">
+          <label class="boton-secundario">
+            <input type="file" class="input-planos" data-error="error-1" multiple accept={ACEPTA_PLANOS} />
+            {textos.planosBoton}
+          </label>
+          <span class="planos-nota">{textos.planosNota}</span>
+        </div>
+        <ul class="lista-planos"></ul>
+      </div>
       <p class="error" id="error-1" role="alert" hidden></p>
       <div class="acciones">
         <button type="button" class="boton" id="analizar">{textos.analizar}</button>
@@ -318,12 +329,12 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
         <legend>{textos.planosLegend} <small>{textos.planosAyuda}</small></legend>
         <div class="subir-planos">
           <label class="boton-secundario">
-            <input type="file" id="planos" multiple accept={ACEPTA_PLANOS} />
+            <input type="file" id="planos" class="input-planos" data-error="error-2" multiple accept={ACEPTA_PLANOS} />
             {textos.planosBoton}
           </label>
           <span class="planos-nota">{textos.planosNota}</span>
         </div>
-        <ul class="lista-planos" id="lista-planos"></ul>
+        <ul class="lista-planos"></ul>
       </fieldset>
 
       <fieldset>
@@ -519,30 +530,35 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
     );
     $('volver').addEventListener('click', () => irAPaso(1));
 
-    // ── Planos: se eligen aquí y se suben al pulsar «Ver mi estimación» ──
+    // ── Planos: se pueden añadir en el paso 1 o en el 2 (es la misma lista)
+    // y se suben al pulsar «Ver mi estimación» ──
     const archivos: File[] = [];
     const subidos = new Map<File, { ruta: string; nombre: string }>();
-    const inputPlanos = $<HTMLInputElement>('planos');
-    inputPlanos.addEventListener('change', () => {
-      mostrarError('error-2', null);
-      for (const f of Array.from(inputPlanos.files ?? [])) {
-        if (archivos.length >= MAX_PLANOS) { mostrarError('error-2', T.maxPlanos); break; }
-        if (!tipoPlano(f.name, f.type)) { mostrarError('error-2', T.tipoPlano.replace('{n}', f.name)); continue; }
-        if (f.size > MAX_BYTES_PLANO) { mostrarError('error-2', T.planoGrande.replace('{n}', f.name)); continue; }
-        archivos.push(f);
-      }
-      inputPlanos.value = '';
-      pintarPlanos();
-    });
+    document.querySelectorAll<HTMLInputElement>('.input-planos').forEach((input) =>
+      input.addEventListener('change', () => {
+        const idError = input.dataset.error!;
+        mostrarError(idError, null);
+        for (const f of Array.from(input.files ?? [])) {
+          if (archivos.length >= MAX_PLANOS) { mostrarError(idError, T.maxPlanos); break; }
+          if (!tipoPlano(f.name, f.type)) { mostrarError(idError, T.tipoPlano.replace('{n}', f.name)); continue; }
+          if (f.size > MAX_BYTES_PLANO) { mostrarError(idError, T.planoGrande.replace('{n}', f.name)); continue; }
+          archivos.push(f);
+        }
+        input.value = '';
+        pintarPlanos();
+      }),
+    );
     function pintarPlanos() {
-      $('lista-planos').replaceChildren(...archivos.map((f, i) => {
-        const li = document.createElement('li');
-        const nombre = Object.assign(document.createElement('span'), { textContent: `${f.name} · ${megas(f.size)}` });
-        const quitar = Object.assign(document.createElement('button'), { type: 'button', className: 'enlace', textContent: T.quitar });
-        quitar.addEventListener('click', () => { archivos.splice(i, 1); pintarPlanos(); });
-        li.append(nombre, quitar);
-        return li;
-      }));
+      document.querySelectorAll<HTMLElement>('.lista-planos').forEach((ul) =>
+        ul.replaceChildren(...archivos.map((f, i) => {
+          const li = document.createElement('li');
+          const nombre = Object.assign(document.createElement('span'), { textContent: `${f.name} · ${megas(f.size)}` });
+          const quitar = Object.assign(document.createElement('button'), { type: 'button', className: 'enlace', textContent: T.quitar });
+          quitar.addEventListener('click', () => { archivos.splice(i, 1); pintarPlanos(); });
+          li.append(nombre, quitar);
+          return li;
+        })),
+      );
     }
     // Cada plano se sube directamente al almacén privado de AVCI con un permiso
     // de un solo uso que da el servidor. Si se reintenta, no se vuelve a subir.
@@ -750,9 +766,13 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
     .boton-secundario:hover, .boton-secundario:focus-within { background: #f5f5f5; }
     .boton-secundario input { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }
     .planos-nota { color: var(--color-muted); font-size: 0.85rem; }
+    .planos-paso1 { margin-top: 1.5rem; }
+    .planos-paso1 .etiqueta small { font-weight: 400; color: var(--color-muted); }
+    .planos-paso1 .subir-planos { margin-top: 0; }
     .lista-planos { list-style: none; padding: 0; margin: 0.75rem 0 0; }
-    .lista-planos li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0; font-size: 0.92rem; word-break: break-all; }
-    .lista-planos .enlace { font-size: 0.85rem; white-space: nowrap; }
+    /* La lista la crea el script, así que sus elementos no llevan el sello de estilos de Astro: van con :global. */
+    .lista-planos :global(li) { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0; font-size: 0.92rem; word-break: break-all; }
+    .lista-planos :global(.enlace) { background: none; border: none; padding: 0; font: inherit; color: var(--color-text); text-decoration: underline; cursor: pointer; font-size: 0.85rem; white-space: nowrap; }
     .trampa { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
     .resultado-cifra { background: #0a0a0a; color: #fff; border-radius: 14px; padding: 2rem; margin-bottom: 1.5rem; }
