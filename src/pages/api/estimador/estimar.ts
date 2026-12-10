@@ -19,6 +19,36 @@ import { supabaseAdmin } from '../../../lib/supabase';
 import { enviarEmail } from '../../../lib/email';
 import { ADMIN_EMAILS } from '../../../lib/admin';
 import { escaparHtml as e } from '../../../lib/pedidos';
+import { BUCKET_PLANOS, MAX_BYTES_ADJUNTOS, MAX_PLANOS, megas, RUTA_PLANO } from '../../../lib/estimador/planos';
+
+type PlanoRecibido = { ruta: string; nombre: string; bytes: number; enlace: string | null; adjunto: boolean };
+const DIAS_ENLACE = 30;
+
+// ArrayBuffer -> base64 (sin Buffer de Node, por trozos para no desbordar la pila).
+function aBase64(datos: ArrayBuffer) {
+  const bytes = new Uint8Array(datos);
+  let binario = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) binario += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return btoa(binario);
+}
+
+// Descarga los planos que subió el cliente: los que caben van adjuntos al email
+// de AVCI; todos llevan además un enlace de descarga que dura DIAS_ENLACE días.
+async function prepararPlanos(planos: { ruta: string; nombre: string }[]) {
+  const recibidos: PlanoRecibido[] = [];
+  const adjuntos: { filename: string; content: string }[] = [];
+  let total = 0;
+  for (const p of planos) {
+    const { data, error } = await supabaseAdmin.storage.from(BUCKET_PLANOS).download(p.ruta);
+    if (error || !data) { console.error('[estimador] Plano no encontrado:', p.ruta, error?.message); continue; }
+    const buffer = await data.arrayBuffer();
+    const { data: firmado } = await supabaseAdmin.storage.from(BUCKET_PLANOS).createSignedUrl(p.ruta, DIAS_ENLACE * 86400, { download: p.nombre });
+    const adjunto = total + buffer.byteLength <= MAX_BYTES_ADJUNTOS;
+    if (adjunto) { adjuntos.push({ filename: p.nombre, content: aBase64(buffer) }); total += buffer.byteLength; }
+    recibidos.push({ ruta: p.ruta, nombre: p.nombre, bytes: buffer.byteLength, enlace: firmado?.signedUrl ?? null, adjunto });
+  }
+  return { recibidos, adjuntos };
+}
 
 const config = configJson as ConfigEstimador;
 const json = (cuerpo: unknown, status: number) =>
@@ -75,6 +105,12 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
   const descripcion = texto(body.descripcion).slice(0, MAX_DESCRIPCION);
   const usadoIa = body.usadoIa === true && descripcion !== '';
   const supuestos = (Array.isArray(body.supuestos) ? body.supuestos : []).filter((s: unknown): s is string => typeof s === 'string').slice(0, 8).map((s: string) => s.slice(0, 240));
+  // Planos ya subidos al almacén (solo rutas con la forma que genera /api/estimador/subir-plano).
+  const planosPedidos = (Array.isArray(body.planos) ? body.planos : [])
+    .filter((p: unknown): p is { ruta: string; nombre: string } =>
+      !!p && typeof (p as { ruta?: unknown }).ruta === 'string' && RUTA_PLANO.test((p as { ruta: string }).ruta) && typeof (p as { nombre?: unknown }).nombre === 'string')
+    .slice(0, MAX_PLANOS)
+    .map((p: { ruta: string; nombre: string }) => ({ ruta: p.ruta, nombre: p.nombre.replace(/[\r\n\\/]+/g, ' ').trim().slice(0, 120) || 'plano' }));
 
   const ipHash = await resumenIp(clientAddress ?? 'desconocida');
   const limite = await comprobarLimite(ipHash, 'estimacion', idioma);
@@ -84,6 +120,7 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
   const r = calcular(datos, config);
   // Solo se enseña una cifra si todas las partidas necesarias tienen precio.
   const mostrar = r.sinPrecio.length === 0 && r.sinIva.max > 0;
+  const { recibidos: planos, adjuntos } = await prepararPlanos(planosPedidos);
 
   const { error: errorGuardar } = await supabaseAdmin.from('estimaciones').insert({
     ...contacto,
@@ -91,7 +128,7 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
     descripcion: descripcion || null,
     usado_ia: usadoIa,
     datos,
-    resultado: { ...r, supuestos, idioma, precios: config.generado },
+    resultado: { ...r, supuestos, idioma, precios: config.generado, planos: planos.map((p) => ({ ruta: p.ruta, nombre: p.nombre, bytes: p.bytes })) },
     importe_min: r.sinIva.min,
     importe_max: r.sinIva.max,
     mostrada: mostrar,
@@ -102,12 +139,13 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
   await enviarEmail({
     to: ADMIN_EMAILS,
     subject: `${idioma === 'en' ? '[EN] ' : ''}Nueva estimación: ${contacto.nombre} · ${titulo} · ${mostrar ? `${euros(r.sinIva.min)} – ${euros(r.sinIva.max)}` : 'sin cifra'}`.replace(/[\r\n]+/g, ' ').slice(0, 150),
-    html: emailAvci(contacto, datos, r, { descripcion, usadoIa, supuestos, mostrar, guardada: !errorGuardar, idioma }),
+    html: emailAvci(contacto, datos, r, { descripcion, usadoIa, supuestos, mostrar, guardada: !errorGuardar, idioma, planos }),
+    attachments: adjuntos,
   });
   await enviarEmail({
     to: contacto.email,
     subject: idioma === 'en' ? 'Your AVCI Smart Homes estimate' : 'Tu estimación de AVCI Smart Homes',
-    html: emailCliente(contacto.nombre, datos, r, mostrar, idioma),
+    html: emailCliente(contacto.nombre, datos, r, mostrar, idioma, planos.length),
   });
 
   return json({
@@ -120,6 +158,7 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
     aplicadoMinimo: r.aplicadoMinimo,
     noOfrecidas: r.noOfrecidas,
     resumen: resumenProyecto(datos, r, idioma),
+    planos: planos.length,
   }, 200);
 };
 
@@ -170,7 +209,7 @@ function emailAvci(
   contacto: { nombre: string; email: string; telefono: string; localidad: string },
   d: DatosProyecto,
   r: Resultado,
-  extra: { descripcion: string; usadoIa: boolean; supuestos: string[]; mostrar: boolean; guardada: boolean; idioma: Idioma },
+  extra: { descripcion: string; usadoIa: boolean; supuestos: string[]; mostrar: boolean; guardada: boolean; idioma: Idioma; planos: PlanoRecibido[] },
 ) {
   return `
     <h2>Nueva estimación desde el Configurador AVCI (avci.es/${extra.idioma === 'en' ? 'en/' : ''}configurador)</h2>
@@ -202,6 +241,9 @@ function emailAvci(
       ['Pantallas táctiles', d.knx ? d.pantallas : '—'],
       ['Luces regulables', d.knx ? `${Math.round(d.regulables * 100)} %` : '—'],
     ])}
+    ${extra.planos.length ? `<h3>Planos del cliente (${extra.planos.length})</h3>
+      <ul>${extra.planos.map((p) => `<li>${e(p.nombre)} (${megas(p.bytes)})${p.adjunto ? ' — adjunto en este email' : ''}${p.enlace ? ` — <a href="${e(p.enlace)}">descargar</a>` : ''}</li>`).join('')}</ul>
+      <p style="color:#888;font-size:12px">Los enlaces de descarga duran ${DIAS_ENLACE} días. Los planos quedan guardados en Supabase &gt; Storage &gt; ${BUCKET_PLANOS}.</p>` : ''}
     ${extra.descripcion ? `<h3>Lo que escribió el cliente</h3><p style="white-space:pre-wrap">${e(extra.descripcion)}</p>` : ''}
     ${extra.supuestos.length ? `<h3>Lo que supuso la IA</h3><ul>${extra.supuestos.map((s) => `<li>${e(s)}</li>`).join('')}</ul>` : ''}
     <h3>Desglose (interno)</h3>
@@ -213,9 +255,12 @@ function emailAvci(
   `;
 }
 
-function emailCliente(nombre: string, d: DatosProyecto, r: Resultado, mostrar: boolean, idioma: Idioma) {
+function emailCliente(nombre: string, d: DatosProyecto, r: Resultado, mostrar: boolean, idioma: Idioma, nPlanos: number) {
   const resumen = resumenProyecto(d, r, idioma);
   const lista = `<ul>${resumen.map((l) => `<li>${e(l)}</li>`).join('')}</ul>`;
+  const planos = nPlanos
+    ? `<p>${idioma === 'en' ? `We have also received your plans (${nPlanos}).` : `También hemos recibido tus planos (${nPlanos}).`}</p>`
+    : '';
   if (idioma === 'en') {
     return `
     <p>Hello ${e(nombre)},</p>
@@ -223,6 +268,7 @@ function emailCliente(nombre: string, d: DatosProyecto, r: Resultado, mostrar: b
     ${mostrar ? `<p style="font-size:20px"><strong>Between ${euros(r.sinIva.min, 'en')} and ${euros(r.sinIva.max, 'en')} + VAT</strong><br><span style="color:#666;font-size:14px">(${euros(r.conIva.min, 'en')} – ${euros(r.conIva.max, 'en')} including VAT)</span></p>` : ''}
     <p><strong>What we have taken into account:</strong></p>
     ${lista}
+    ${planos}
     <p style="color:#666;font-size:13px">This is an approximate estimate based on your description, not a fixed quote. The final price depends on the site visit and the finishes you choose.</p>
     <p>We will get in touch with you to go over the details. If you prefer, you can reply to this email.</p>
     <p>Kind regards,<br>AVCI Smart Homes</p>
@@ -234,6 +280,7 @@ function emailCliente(nombre: string, d: DatosProyecto, r: Resultado, mostrar: b
     ${mostrar ? `<p style="font-size:20px"><strong>Entre ${euros(r.sinIva.min)} y ${euros(r.sinIva.max)} + IVA</strong><br><span style="color:#666;font-size:14px">(${euros(r.conIva.min)} – ${euros(r.conIva.max)} con IVA)</span></p>` : ''}
     <p><strong>Lo que hemos tenido en cuenta:</strong></p>
     ${lista}
+    ${planos}
     <p style="color:#666;font-size:13px">Es una estimación orientativa calculada a partir de tu descripción, no un presupuesto cerrado. El precio final depende de la visita técnica y de las calidades que elijas.</p>
     <p>Nos pondremos en contacto contigo para concretar los detalles. Si lo prefieres, puedes escribirnos respondiendo a este email.</p>
     <p>Un saludo,<br>AVCI Smart Homes</p>

@@ -7,6 +7,7 @@ import type { Lang } from '../i18n/ui';
 import { ESTANCIAS } from '../lib/estimador/calculo';
 import { OPCIONES, TEXTOS } from '../lib/estimador/textos';
 import { MAX_DESCRIPCION } from '../lib/estimador/ia';
+import { ACEPTA_PLANOS, MAX_MB_PLANO, MAX_PLANOS } from '../lib/estimador/planos';
 
 interface Props {
   lang: Lang;
@@ -49,6 +50,10 @@ const textos = {
     regulables: 'Luces regulables',
     regulablesOpciones: ['Ninguna', 'Algunas', 'Bastantes', 'Todas'],
     pantallas: 'Pantallas táctiles',
+    planosLegend: 'Planos',
+    planosAyuda: '(opcional) si los tienes, nos ayudan a afinar el precio',
+    planosBoton: '+ Añadir planos',
+    planosNota: `PDF o imagen · hasta ${MAX_PLANOS} archivos de ${MAX_MB_PLANO} MB`,
     datosLegend: 'Tus datos',
     datosAyuda: 'te enviamos la estimación por email',
     nombre: 'Nombre',
@@ -107,6 +112,10 @@ const textos = {
     regulables: 'Dimmable lights',
     regulablesOpciones: ['None', 'Some', 'Many', 'All'],
     pantallas: 'Touch screens',
+    planosLegend: 'Plans',
+    planosAyuda: '(optional) if you have them, they help us refine the price',
+    planosBoton: '+ Add plans',
+    planosNota: `PDF or image · up to ${MAX_PLANOS} files of ${MAX_MB_PLANO} MB`,
     datosLegend: 'Your details',
     datosAyuda: 'we will email you the estimate',
     nombre: 'Name',
@@ -151,6 +160,12 @@ const cliente = {
     conIva: 'con IVA',
     minimo: 'Para proyectos pequeños aplicamos un importe mínimo.',
     noIncluye: 'No incluye:',
+    quitar: 'Quitar',
+    subiendo: 'Subiendo planos…',
+    maxPlanos: `Puedes añadir como mucho ${MAX_PLANOS} planos.`,
+    tipoPlano: '«{n}» no es un PDF ni una imagen.',
+    planoGrande: `«{n}» ocupa más de ${MAX_MB_PLANO} MB.`,
+    errorSubida: 'No se ha podido subir «{n}». Quítalo o inténtalo de nuevo.',
     waHola: 'Hola, he usado el Configurador AVCI de la web:',
     waRango: 'Me ha salido entre {min} y {max} + IVA.',
     waFin: 'Me gustaría hablar del proyecto.',
@@ -171,6 +186,12 @@ const cliente = {
     conIva: 'including VAT',
     minimo: 'A minimum amount applies to small projects.',
     noIncluye: 'Some items are not included in this estimate; we will go over them when we contact you.',
+    quitar: 'Remove',
+    subiendo: 'Uploading plans…',
+    maxPlanos: `You can add up to ${MAX_PLANOS} plans.`,
+    tipoPlano: '“{n}” is not a PDF or image file.',
+    planoGrande: `“{n}” is larger than ${MAX_MB_PLANO} MB.`,
+    errorSubida: 'We could not upload “{n}”. Remove it or try again.',
     waHola: 'Hello, I have used the AVCI Configurator on your website:',
     waRango: 'The estimate was between {min} and {max} + VAT.',
     waFin: 'I would like to talk about the project.',
@@ -294,6 +315,18 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
       </fieldset>
 
       <fieldset>
+        <legend>{textos.planosLegend} <small>{textos.planosAyuda}</small></legend>
+        <div class="subir-planos">
+          <label class="boton-secundario">
+            <input type="file" id="planos" multiple accept={ACEPTA_PLANOS} />
+            {textos.planosBoton}
+          </label>
+          <span class="planos-nota">{textos.planosNota}</span>
+        </div>
+        <ul class="lista-planos" id="lista-planos"></ul>
+      </fieldset>
+
+      <fieldset>
         <legend>{textos.datosLegend} <small>{textos.datosAyuda}</small></legend>
         <div class="rejilla-2">
           <input type="text" name="nombre" placeholder={textos.nombre} aria-label={textos.nombre} maxlength="80" autocomplete="name" required />
@@ -350,6 +383,7 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
   <script>
     import { ESTANCIAS, type DatosProyecto } from '../lib/estimador/calculo';
     import { euros, idiomaDe } from '../lib/estimador/textos';
+    import { BUCKET_PLANOS, MAX_BYTES_PLANO, MAX_PLANOS, megas, tipoPlano } from '../lib/estimador/planos';
 
     const abierto = Date.now();
     const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -485,6 +519,58 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
     );
     $('volver').addEventListener('click', () => irAPaso(1));
 
+    // ── Planos: se eligen aquí y se suben al pulsar «Ver mi estimación» ──
+    const archivos: File[] = [];
+    const subidos = new Map<File, { ruta: string; nombre: string }>();
+    const inputPlanos = $<HTMLInputElement>('planos');
+    inputPlanos.addEventListener('change', () => {
+      mostrarError('error-2', null);
+      for (const f of Array.from(inputPlanos.files ?? [])) {
+        if (archivos.length >= MAX_PLANOS) { mostrarError('error-2', T.maxPlanos); break; }
+        if (!tipoPlano(f.name, f.type)) { mostrarError('error-2', T.tipoPlano.replace('{n}', f.name)); continue; }
+        if (f.size > MAX_BYTES_PLANO) { mostrarError('error-2', T.planoGrande.replace('{n}', f.name)); continue; }
+        archivos.push(f);
+      }
+      inputPlanos.value = '';
+      pintarPlanos();
+    });
+    function pintarPlanos() {
+      $('lista-planos').replaceChildren(...archivos.map((f, i) => {
+        const li = document.createElement('li');
+        const nombre = Object.assign(document.createElement('span'), { textContent: `${f.name} · ${megas(f.size)}` });
+        const quitar = Object.assign(document.createElement('button'), { type: 'button', className: 'enlace', textContent: T.quitar });
+        quitar.addEventListener('click', () => { archivos.splice(i, 1); pintarPlanos(); });
+        li.append(nombre, quitar);
+        return li;
+      }));
+    }
+    // Cada plano se sube directamente al almacén privado de AVCI con un permiso
+    // de un solo uso que da el servidor. Si se reintenta, no se vuelve a subir.
+    async function subirPlanos() {
+      if (!archivos.length) return [];
+      const { createClient } = await import('@supabase/supabase-js');
+      const sb = createClient(import.meta.env.PUBLIC_SUPABASE_URL, import.meta.env.PUBLIC_SUPABASE_ANON_KEY, {
+        auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+      });
+      for (const f of archivos) {
+        if (subidos.has(f)) continue;
+        const error = T.errorSubida.replace('{n}', f.name);
+        const res = await fetch('/api/estimador/subir-plano', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ nombre: f.name, tipo: f.type, tamano: f.size, idioma, web: campo('web').value }),
+        });
+        const r = await res.json().catch(() => ({}));
+        if (!res.ok || !r.ok) throw new Error(r.error ?? error);
+        // Fotos HEIC sin tipo: se les pone el que ha deducido el servidor.
+        const cuerpo = f.type ? f : new File([f], f.name, { type: r.tipo });
+        const { error: errorSubida } = await sb.storage.from(BUCKET_PLANOS).uploadToSignedUrl(r.ruta, r.token, cuerpo);
+        if (errorSubida) throw new Error(error);
+        subidos.set(f, { ruta: r.ruta, nombre: f.name });
+      }
+      return archivos.map((f) => subidos.get(f)!);
+    }
+
     form.addEventListener('submit', async (ev) => {
       ev.preventDefault();
       const datos = leer();
@@ -495,8 +581,17 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
       mostrarError('error-2', null);
       const boton = $<HTMLButtonElement>('calcular');
       boton.disabled = true;
-      boton.textContent = T.calculando;
+      let planos: { ruta: string; nombre: string }[] = [];
       try {
+        if (archivos.length) {
+          boton.textContent = T.subiendo;
+          try {
+            planos = await subirPlanos();
+          } catch (err) {
+            return mostrarError('error-2', err instanceof Error ? err.message : T.noCalculado);
+          }
+        }
+        boton.textContent = T.calculando;
         const res = await fetch('/api/estimador/estimar', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -510,6 +605,7 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
             web: campo('web').value,
             abierto,
             idioma,
+            planos,
           }),
         });
         const r = await res.json().catch(() => ({}));
@@ -560,6 +656,9 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
       $('nota-extra').hidden = notas.length === 0;
     }
     $('otra').addEventListener('click', () => {
+      archivos.length = 0;
+      subidos.clear();
+      pintarPlanos();
       descripcion.value = '';
       $('contador').textContent = '0';
       irAPaso(1);
@@ -634,6 +733,14 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
     .opcion input, .privacidad input { accent-color: var(--color-primary); width: 1.05rem; height: 1.05rem; flex-shrink: 0; }
     .privacidad { display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.85rem; color: var(--color-muted); margin-top: 1rem; line-height: 1.5; }
     .privacidad a { color: var(--color-text); }
+    .subir-planos { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-top: 1rem; }
+    .boton-secundario { position: relative; display: inline-flex; align-items: center; border: 1px solid var(--color-text); border-radius: 999px; padding: 0.7rem 1.4rem; font-weight: 700; font-size: 0.9rem; cursor: pointer; }
+    .boton-secundario:hover, .boton-secundario:focus-within { background: #f5f5f5; }
+    .boton-secundario input { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }
+    .planos-nota { color: var(--color-muted); font-size: 0.85rem; }
+    .lista-planos { list-style: none; padding: 0; margin: 0.75rem 0 0; }
+    .lista-planos li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0; font-size: 0.92rem; word-break: break-all; }
+    .lista-planos .enlace { font-size: 0.85rem; white-space: nowrap; }
     .trampa { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
     .resultado-cifra { background: #0a0a0a; color: #fff; border-radius: 14px; padding: 2rem; margin-bottom: 1.5rem; }

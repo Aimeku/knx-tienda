@@ -23,12 +23,13 @@ const MENSAJES = {
   },
 };
 
-export type TipoConsulta = 'ia' | 'estimacion';
+export type TipoConsulta = 'ia' | 'estimacion' | 'plano';
 
 // Cambia aquí los límites si hace falta.
 export const LIMITES: Record<TipoConsulta, { porHora: number; porDia: number; globalDia: number }> = {
   ia: { porHora: 5, porDia: 15, globalDia: 100 }, // 100 análisis al día en total ≈ unos pocos euros como mucho
   estimacion: { porHora: 5, porDia: 10, globalDia: 500 },
+  plano: { porHora: 15, porDia: 30, globalDia: 300 }, // cada archivo subido cuenta uno
 };
 
 export async function resumenIp(ip: string) {
@@ -58,7 +59,10 @@ export async function comprobarLimite(ipHash: string, tipo: TipoConsulta, idioma
     return null;
   } catch (err) {
     console.error('[estimador] No se pudo comprobar el límite:', err);
-    return tipo === 'ia' ? `${m.noDisponible} ${m.formulario}` : null;
+    if (tipo === 'ia') return `${m.noDisponible} ${m.formulario}`;
+    // Sin registro de uso no se dejan subir planos (para que nadie llene el almacén).
+    if (tipo === 'plano') return m.luego;
+    return null;
   }
 }
 
