@@ -9,6 +9,11 @@ export default defineConfig({
   output: 'server',
   // maxDuration: el estimador espera a la IA unos segundos (por defecto el límite es menor).
   adapter: vercel({ maxDuration: 60 }),
+  // El estimador se llamaba «Presupuesto»: las direcciones antiguas siguen funcionando.
+  redirects: {
+    '/presupuesto': '/configurador',
+    '/en/presupuesto': '/en/configurador',
+  },
   i18n: {
     defaultLocale: 'es',
     locales: ['es', 'en'],

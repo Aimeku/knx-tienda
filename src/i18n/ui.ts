@@ -12,7 +12,7 @@ export const defaultLang: Lang = 'es';
 const TRANSLATED_PATHS = new Set([
   '/',
   '/contacto',
-  '/presupuesto',
+  '/configurador',
   '/proximamente',
   '/proyectos/integradores-pro',
   '/proyectos/disenadores',
@@ -25,7 +25,7 @@ export const ui = {
   es: {
     'nav.proyectos': 'Proyectos',
     'nav.tienda': 'Tienda',
-    'nav.presupuesto': 'Presupuesto',
+    'nav.configurador': 'Configurador AiA',
     'nav.contacto': 'Contacto',
     'nav.cuenta': 'Mi cuenta',
     'nav.carrito': 'Carrito',
@@ -73,7 +73,7 @@ export const ui = {
   en: {
     'nav.proyectos': 'Projects',
     'nav.tienda': 'Shop',
-    'nav.presupuesto': 'Quote',
+    'nav.configurador': 'AiA Configurator',
     'nav.contacto': 'Contact',
     'nav.cuenta': 'My account',
     'nav.carrito': 'Cart',

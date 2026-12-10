@@ -1,5 +1,5 @@
 ---
-// Estimador de presupuestos (ES: /presupuesto, EN: /en/presupuesto).
+// Configurador AiA: estimador de presupuestos (ES: /configurador, EN: /en/configurador).
 // Paso 1: el cliente describe su proyecto y la IA rellena el formulario.
 // Paso 2: revisa los datos y deja su contacto. Paso 3: ve la horquilla de precio.
 import Base from '../layouts/Base.astro';
@@ -16,9 +16,10 @@ const n = TEXTOS[lang];
 
 const textos = {
   es: {
-    title: 'Calcula tu presupuesto | AVCI Smart Homes',
+    title: 'Configurador AiA: calcula tu instalación | AVCI Smart Homes',
     description: 'Describe tu casa, hotel u oficina y te damos al momento una estimación orientativa de la instalación eléctrica, domótica KNX, climatización, red y seguridad.',
-    eyebrow: 'Estimación orientativa al momento',
+    marca: 'Configurador AiA',
+    eyebrow: 'Estimación al momento',
     h1: '¿Cuánto costaría tu instalación',
     subtitulo: 'Cuéntanos cómo es tu casa, hotel u oficina y qué te gustaría tener. Te damos una horquilla de precio en un minuto: electricidad, domótica KNX, climatización, red y seguridad.',
     pasos: ['Tu proyecto', 'Revisa los datos', 'Tu estimación'],
@@ -69,14 +70,14 @@ const textos = {
     porApartados: 'Por apartados',
     tenidoEnCuenta: 'Lo que hemos tenido en cuenta',
     nota: 'Es una estimación orientativa calculada a partir de lo que nos has contado, no un presupuesto cerrado. El precio final depende de la visita técnica y de las calidades que elijas. Te hemos enviado una copia por email y nos pondremos en contacto contigo.',
-    hablar: 'Hablar con AVCI',
+    hablar: 'Hablar con AVCI por WhatsApp',
     otra: 'Calcular otro proyecto',
-    contacto: '/contacto',
   },
   en: {
-    title: 'Get an instant estimate | AVCI Smart Homes',
+    title: 'AiA Configurator: estimate your installation | AVCI Smart Homes',
     description: 'Describe your home, hotel or office and get an instant approximate estimate for the electrical installation, KNX home automation, climate control, network and security.',
-    eyebrow: 'Instant approximate estimate',
+    marca: 'AiA Configurator',
+    eyebrow: 'Instant estimate',
     h1: 'How much would your installation cost',
     subtitulo: 'Tell us about your home, hotel or office and what you would like to have. We will give you a price range in a minute: electrical, KNX home automation, climate control, network and security.',
     pasos: ['Your project', 'Check the details', 'Your estimate'],
@@ -127,9 +128,8 @@ const textos = {
     porApartados: 'By section',
     tenidoEnCuenta: 'What we have taken into account',
     nota: 'This is an approximate estimate based on what you have told us, not a fixed quote. The final price depends on the site visit and the finishes you choose. We have emailed you a copy and will be in touch.',
-    hablar: 'Talk to AVCI',
+    hablar: 'Talk to AVCI on WhatsApp',
     otra: 'Estimate another project',
-    contacto: '/en/contacto',
   },
 }[lang];
 
@@ -151,6 +151,9 @@ const cliente = {
     conIva: 'con IVA',
     minimo: 'Para proyectos pequeños aplicamos un importe mínimo.',
     noIncluye: 'No incluye:',
+    waHola: 'Hola, he usado el Configurador AiA de avci.es:',
+    waRango: 'Me ha salido entre {min} y {max} + IVA.',
+    waFin: 'Me gustaría hablar del proyecto.',
   },
   en: {
     corta: 'Tell us a bit more about your project (type of property, rooms, what you want to install…).',
@@ -168,8 +171,15 @@ const cliente = {
     conIva: 'including VAT',
     minimo: 'A minimum amount applies to small projects.',
     noIncluye: 'Some items are not included in this estimate; we will go over them when we contact you.',
+    waHola: 'Hello, I have used the AiA Configurator on avci.es:',
+    waRango: 'The estimate was between {min} and {max} + VAT.',
+    waFin: 'I would like to talk about the project.',
   },
 }[lang];
+
+// WhatsApp de AVCI (el mismo del botón flotante). Al terminar, el enlace lleva
+// ya escrito un resumen de la estimación.
+const WHATSAPP = 'https://wa.me/34639701521';
 
 // Estancias que se enseñan primero; el resto, en «Más estancias».
 const PRINCIPALES = ['dormitorio_principal', 'dormitorio', 'salon', 'cocina', 'bano', 'aseo', 'pasillo', 'hall'];
@@ -177,9 +187,9 @@ const estPrincipales = ESTANCIAS.filter((k) => PRINCIPALES.includes(k));
 const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
 ---
 <Base title={textos.title} description={textos.description}>
-  <section class="estimador" data-idioma={lang} data-textos={JSON.stringify(cliente)}>
+  <section class="estimador" data-idioma={lang} data-textos={JSON.stringify(cliente)} data-whatsapp={WHATSAPP}>
     <header class="cabecera">
-      <p class="eyebrow">{textos.eyebrow}</p>
+      <p class="eyebrow"><span class="marca">{textos.marca}</span> · {textos.eyebrow}</p>
       <h1>{textos.h1}<span class="punto">?</span></h1>
       <p class="subtitulo">{textos.subtitulo}</p>
       <ol class="pasos" aria-label={textos.pasosAria}>
@@ -328,7 +338,10 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
       <p class="nota" id="nota-extra" hidden></p>
       <p class="nota">{textos.nota}</p>
       <div class="acciones">
-        <a class="boton" href={textos.contacto}>{textos.hablar}</a>
+        <a class="boton boton-whatsapp" id="whatsapp" href={WHATSAPP} target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.64-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01a9.43 9.43 0 0 1-4.8-1.32l-.35-.2-3.57.93.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.37 9.37 0 0 1 2.76 6.68c0 5.21-4.24 9.44-9.44 9.44zm8.04-17.48A11.3 11.3 0 0 0 12.04.7C5.77.7.66 5.8.66 12.08c0 2 .52 3.96 1.52 5.69L.57 23.7l6.07-1.59a11.35 11.35 0 0 0 5.4 1.38h.01c6.27 0 11.38-5.1 11.38-11.38 0-3.04-1.18-5.9-3.33-8.05z"/></svg>
+          {textos.hablar}
+        </a>
         <button type="button" class="enlace" id="otra">{textos.otra}</button>
       </div>
     </div>
@@ -533,6 +546,13 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
         pintarLista('areas', r.areas.filter((a) => a.max > 0).map((a) => `${a.area}: ${eur(a.min)} – ${eur(a.max)}`));
       }
       pintarLista('resumen', r.resumen);
+      const mensaje = [
+        T.waHola,
+        r.resumen[0] ? `${r.resumen[0]}.` : '',
+        r.mostrar ? T.waRango.replace('{min}', eur(r.sinIva.min)).replace('{max}', eur(r.sinIva.max)) : '',
+        T.waFin,
+      ].filter(Boolean).join(' ');
+      $<HTMLAnchorElement>('whatsapp').href = `${seccion.dataset.whatsapp}?text=${encodeURIComponent(mensaje)}`;
       const notas = [];
       if (r.mostrar && r.aplicadoMinimo) notas.push(T.minimo);
       if (r.noOfrecidas.length) notas.push(idioma === 'en' ? T.noIncluye : `${T.noIncluye} ${r.noOfrecidas.join(', ').toLowerCase()}.`);
@@ -550,6 +570,7 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
   <style>
     .estimador { max-width: 920px; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
     .cabecera { margin-bottom: 2rem; scroll-margin-top: 100px; }
+    .marca { text-transform: none; letter-spacing: 0.04em; font-weight: 800; color: var(--color-text); font-size: 0.95rem; }
     .eyebrow { text-transform: uppercase; letter-spacing: 0.15em; font-size: 0.8rem; color: var(--color-muted); margin: 0 0 0.75rem; }
     h1 { font-size: clamp(1.9rem, 4.5vw, 3rem); font-weight: 800; line-height: 1.1; margin: 0 0 1rem; }
     .subtitulo { color: var(--color-muted); font-size: 1.05rem; line-height: 1.6; max-width: 680px; margin: 0 0 2rem; }
@@ -577,6 +598,8 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
     }
     .boton:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(10, 10, 10, 0.25); }
     .boton:disabled { opacity: 0.6; cursor: wait; }
+    .boton-whatsapp { gap: 0.6rem; background: #25d366; color: #fff; }
+    .boton-whatsapp:hover:not(:disabled) { box-shadow: 0 10px 20px rgba(37, 211, 102, 0.35); }
     .enlace { background: none; border: none; padding: 0; font: inherit; color: var(--color-text); text-decoration: underline; cursor: pointer; font-size: 0.95rem; }
     .error { background: #fff1f1; border: 1px solid #e5a5a5; color: #8a1f1f; border-radius: 8px; padding: 0.8rem 1rem; margin: 1rem 0 0; font-size: 0.92rem; }
     .analizando { display: flex; align-items: center; gap: 0.6rem; color: var(--color-muted); margin-top: 1rem; }
