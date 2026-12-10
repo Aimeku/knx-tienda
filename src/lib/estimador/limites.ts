@@ -4,6 +4,24 @@
 // (hash) que no permite saber cuál era.
 
 import { supabaseAdmin } from '../supabase';
+import type { Idioma } from './textos';
+
+const MENSAJES = {
+  es: {
+    muchas: 'Has hecho muchas consultas seguidas.',
+    global: 'Ahora mismo hay muchas consultas.',
+    formulario: 'Rellena el formulario y te calculamos la estimación igualmente.',
+    luego: 'Inténtalo más tarde.',
+    noDisponible: 'El análisis automático no está disponible ahora mismo.',
+  },
+  en: {
+    muchas: 'You have made a lot of requests in a short time.',
+    global: 'We are receiving a lot of requests right now.',
+    formulario: 'Fill in the form and we will still calculate your estimate.',
+    luego: 'Please try again later.',
+    noDisponible: 'The automatic analysis is not available right now.',
+  },
+};
 
 export type TipoConsulta = 'ia' | 'estimacion';
 
@@ -21,8 +39,10 @@ export async function resumenIp(ip: string) {
 // Devuelve un mensaje si se ha pasado del límite; null si puede seguir.
 // Si la tabla no existe todavía o falla la consulta, para la IA se bloquea
 // (mejor no gastar sin control) y para las estimaciones se deja pasar.
-export async function comprobarLimite(ipHash: string, tipo: TipoConsulta): Promise<string | null> {
+export async function comprobarLimite(ipHash: string, tipo: TipoConsulta, idioma: Idioma = 'es'): Promise<string | null> {
   const l = LIMITES[tipo];
+  const m = MENSAJES[idioma];
+  const despues = tipo === 'ia' ? m.formulario : m.luego;
   const hace = (horas: number) => new Date(Date.now() - horas * 3600_000).toISOString();
   const contar = async (desde: string, soloIp: boolean) => {
     let q = supabaseAdmin.from('estimador_consultas').select('id', { count: 'exact', head: true }).eq('tipo', tipo).gte('created_at', desde);
@@ -33,12 +53,12 @@ export async function comprobarLimite(ipHash: string, tipo: TipoConsulta): Promi
   };
   try {
     const [hora, dia, global] = await Promise.all([contar(hace(1), true), contar(hace(24), true), contar(hace(24), false)]);
-    if (hora >= l.porHora || dia >= l.porDia) return `Has hecho muchas consultas seguidas. ${tipo === 'ia' ? 'Rellena el formulario y te calculamos la estimación igualmente.' : 'Inténtalo más tarde.'}`;
-    if (global >= l.globalDia) return `Ahora mismo hay muchas consultas. ${tipo === 'ia' ? 'Rellena el formulario y te calculamos la estimación igualmente.' : 'Inténtalo más tarde.'}`;
+    if (hora >= l.porHora || dia >= l.porDia) return `${m.muchas} ${despues}`;
+    if (global >= l.globalDia) return `${m.global} ${despues}`;
     return null;
   } catch (err) {
     console.error('[estimador] No se pudo comprobar el límite:', err);
-    return tipo === 'ia' ? 'El análisis automático no está disponible ahora mismo. Rellena el formulario y te calculamos la estimación igualmente.' : null;
+    return tipo === 'ia' ? `${m.noDisponible} ${m.formulario}` : null;
   }
 }
 
