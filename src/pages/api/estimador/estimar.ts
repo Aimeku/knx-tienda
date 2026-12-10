@@ -4,13 +4,17 @@ export const prerender = false;
 // cliente) y sus datos de contacto, calcula la estimación con los precios del
 // Excel, la guarda, avisa a AVCI por email, le manda una copia al cliente y
 // devuelve el resultado para enseñarlo en pantalla.
+// La página existe en español (/presupuesto) y en inglés (/en/presupuesto): lo
+// que ve el cliente va en su idioma; el email interno a AVCI, siempre en español.
 
 import type { APIRoute } from 'astro';
 import { calcular, ESTANCIAS, normalizarDatos, totalEstancias, type ConfigEstimador, type DatosProyecto, type Resultado } from '../../../lib/estimador/calculo';
 import configJson from '../../../lib/estimador/config.json';
 import { MAX_DESCRIPCION } from '../../../lib/estimador/ia';
 import { comprobarLimite, registrarConsulta, resumenIp } from '../../../lib/estimador/limites';
-import { euros, NOMBRE_ESTANCIA, NOMBRE_INMUEBLE, NOMBRE_NIVEL, NOMBRE_OBRA, NOMBRE_OPCION } from '../../../lib/estimador/textos';
+import {
+  euros, idiomaDe, nombreArea, NOMBRE_ESTANCIA, NOMBRE_INMUEBLE, NOMBRE_NIVEL, NOMBRE_OBRA, NOMBRE_OPCION, OPCIONES, TEXTOS, type Idioma,
+} from '../../../lib/estimador/textos';
 import { supabaseAdmin } from '../../../lib/supabase';
 import { enviarEmail } from '../../../lib/email';
 import { ADMIN_EMAILS } from '../../../lib/admin';
@@ -21,34 +25,59 @@ const json = (cuerpo: unknown, status: number) =>
   new Response(JSON.stringify(cuerpo), { status, headers: { 'Content-Type': 'application/json' } });
 const MAXIMOS = { nombre: 80, email: 254, telefono: 20, localidad: 120 } as const;
 
+const MENSAJES = {
+  es: {
+    invalida: 'Petición inválida.',
+    espera: 'Espera un momento y vuelve a intentarlo.',
+    faltan: 'Rellena tu nombre, email y teléfono.',
+    largo: 'Alguno de los campos es demasiado largo.',
+    email: 'El correo electrónico no es válido.',
+    telefono: 'El teléfono no es válido.',
+    privacidad: 'Tienes que aceptar la política de privacidad.',
+    estancias: 'Indica al menos una estancia.',
+  },
+  en: {
+    invalida: 'Invalid request.',
+    espera: 'Please wait a moment and try again.',
+    faltan: 'Please fill in your name, email and phone number.',
+    largo: 'One of the fields is too long.',
+    email: 'The email address is not valid.',
+    telefono: 'The phone number is not valid.',
+    privacidad: 'You need to accept the privacy policy.',
+    estancias: 'Please add at least one room.',
+  },
+};
+
 export const POST: APIRoute = async ({ request, clientAddress }) => {
   const body = await request.json().catch(() => null);
-  if (!body || typeof body !== 'object') return json({ error: 'Petición inválida.' }, 400);
+  if (!body || typeof body !== 'object') return json({ error: MENSAJES.es.invalida }, 400);
+  const idioma = idiomaDe(body.idioma);
+  const m = MENSAJES[idioma];
 
   // Antispam: campo trampa (bots) y tiempo mínimo desde que se abrió la página.
-  if (typeof body.web === 'string' && body.web.trim() !== '') return json({ error: 'Petición inválida.' }, 400);
+  if (typeof body.web === 'string' && body.web.trim() !== '') return json({ error: m.invalida }, 400);
   const abierto = Number(body.abierto);
-  if (Number.isFinite(abierto) && Date.now() - abierto < 5000) return json({ error: 'Espera un momento y vuelve a intentarlo.' }, 429);
+  if (Number.isFinite(abierto) && Date.now() - abierto < 5000) return json({ error: m.espera }, 429);
 
   const texto = (v: unknown) => (typeof v === 'string' ? v.trim() : '');
   const c = (body.contacto && typeof body.contacto === 'object' ? body.contacto : {}) as Record<string, unknown>;
   const contacto = { nombre: texto(c.nombre), email: texto(c.email).toLowerCase(), telefono: texto(c.telefono), localidad: texto(c.localidad) };
-  if (!contacto.nombre || !contacto.email || !contacto.telefono) return json({ error: 'Rellena tu nombre, email y teléfono.' }, 400);
+  if (!contacto.nombre || !contacto.email || !contacto.telefono) return json({ error: m.faltan }, 400);
   for (const [campo, max] of Object.entries(MAXIMOS)) {
-    if (contacto[campo as keyof typeof contacto].length > max) return json({ error: 'Alguno de los campos es demasiado largo.' }, 400);
+    if (contacto[campo as keyof typeof contacto].length > max) return json({ error: m.largo }, 400);
   }
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(contacto.email)) return json({ error: 'El correo electrónico no es válido.' }, 400);
-  if (!/^\+?[\d\s().-]{6,20}$/.test(contacto.telefono)) return json({ error: 'El teléfono no es válido.' }, 400);
-  if (body.privacidad !== true) return json({ error: 'Tienes que aceptar la política de privacidad.' }, 400);
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(contacto.email)) return json({ error: m.email }, 400);
+  if (!/^\+?[\d\s().-]{6,20}$/.test(contacto.telefono)) return json({ error: m.telefono }, 400);
+  if (body.privacidad !== true) return json({ error: m.privacidad }, 400);
 
   const datos = normalizarDatos(body.datos);
-  if (totalEstancias(datos) === 0) return json({ error: 'Indica al menos una estancia.' }, 400);
+  if (totalEstancias(datos) === 0) return json({ error: m.estancias }, 400);
   const descripcion = texto(body.descripcion).slice(0, MAX_DESCRIPCION);
   const usadoIa = body.usadoIa === true && descripcion !== '';
   const supuestos = (Array.isArray(body.supuestos) ? body.supuestos : []).filter((s: unknown): s is string => typeof s === 'string').slice(0, 8).map((s: string) => s.slice(0, 240));
 
   const ipHash = await resumenIp(clientAddress ?? 'desconocida');
-  const limite = await comprobarLimite(ipHash, 'estimacion');
+  const limite = await comprobarLimite(ipHash, 'estimacion', idioma);
   if (limite) return json({ error: limite }, 429);
   await registrarConsulta(ipHash, 'estimacion');
 
@@ -62,7 +91,7 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
     descripcion: descripcion || null,
     usado_ia: usadoIa,
     datos,
-    resultado: { ...r, supuestos, precios: config.generado },
+    resultado: { ...r, supuestos, idioma, precios: config.generado },
     importe_min: r.sinIva.min,
     importe_max: r.sinIva.max,
     mostrada: mostrar,
@@ -72,13 +101,13 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
   const titulo = `${NOMBRE_INMUEBLE[datos.inmueble]}${contacto.localidad ? ` en ${contacto.localidad}` : ''}`;
   await enviarEmail({
     to: ADMIN_EMAILS,
-    subject: `Nueva estimación: ${contacto.nombre} · ${titulo} · ${mostrar ? `${euros(r.sinIva.min)} – ${euros(r.sinIva.max)}` : 'sin cifra'}`.replace(/[\r\n]+/g, ' ').slice(0, 150),
-    html: emailAvci(contacto, datos, r, { descripcion, usadoIa, supuestos, mostrar, guardada: !errorGuardar }),
+    subject: `${idioma === 'en' ? '[EN] ' : ''}Nueva estimación: ${contacto.nombre} · ${titulo} · ${mostrar ? `${euros(r.sinIva.min)} – ${euros(r.sinIva.max)}` : 'sin cifra'}`.replace(/[\r\n]+/g, ' ').slice(0, 150),
+    html: emailAvci(contacto, datos, r, { descripcion, usadoIa, supuestos, mostrar, guardada: !errorGuardar, idioma }),
   });
   await enviarEmail({
     to: contacto.email,
-    subject: 'Tu estimación de AVCI Smart Homes',
-    html: emailCliente(contacto.nombre, datos, r, mostrar),
+    subject: idioma === 'en' ? 'Your AVCI Smart Homes estimate' : 'Tu estimación de AVCI Smart Homes',
+    html: emailCliente(contacto.nombre, datos, r, mostrar, idioma),
   });
 
   return json({
@@ -87,32 +116,47 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
     sinIva: r.sinIva,
     conIva: r.conIva,
     ivaPorcentaje: Math.round(config.iva * 100),
-    areas: r.areas,
+    areas: r.areas.map((a) => ({ ...a, area: nombreArea(a.area, idioma) })),
     aplicadoMinimo: r.aplicadoMinimo,
     noOfrecidas: r.noOfrecidas,
-    resumen: resumenProyecto(datos, r),
+    resumen: resumenProyecto(datos, r, idioma),
   }, 200);
 };
 
 // Lo que se ha tenido en cuenta, en frases cortas (pantalla y email del cliente).
-function resumenProyecto(d: DatosProyecto, r: Resultado): string[] {
+function resumenProyecto(d: DatosProyecto, r: Resultado, idioma: Idioma): string[] {
+  const t = TEXTOS[idioma];
   const c = r.cantidades;
+  const en = idioma === 'en';
   const lineas = [
-    `${NOMBRE_INMUEBLE[d.inmueble]} · ${NOMBRE_OBRA[d.obra]} · acabado ${NOMBRE_NIVEL[d.nivel].toLowerCase()}`,
-    ESTANCIAS.filter((k) => d.estancias[k] > 0).map((k) => `${d.estancias[k]} × ${NOMBRE_ESTANCIA[k].toLowerCase()}`).join(', '),
+    en
+      ? `${t.inmueble[d.inmueble]} · ${t.obra[d.obra]} · ${t.nivel[d.nivel].toLowerCase()} finish`
+      : `${t.inmueble[d.inmueble]} · ${t.obra[d.obra]} · acabado ${t.nivel[d.nivel].toLowerCase()}`,
+    ESTANCIAS.filter((k) => d.estancias[k] > 0).map((k) => `${d.estancias[k]} × ${t.estancia[k].toLowerCase()}`).join(', '),
   ];
-  const puntos = [
-    c.luces && `${c.luces} puntos de luz`,
-    d.electricidad && c.enchufes && `${c.enchufes + c.usb} enchufes`,
-    d.persianas && c.persianas && `${c.persianas} persianas motorizadas`,
-    d.climaZonas && c.zonaClima && `${c.zonaClima} zonas de clima`,
-    d.red && c.wifi && `${c.wifi} puntos WiFi`,
-    d.camaras && c.camaras && `${c.camaras} cámaras`,
-    d.knx && d.pantallas && `${d.pantallas} pantalla${d.pantallas > 1 ? 's' : ''} táctil${d.pantallas > 1 ? 'es' : ''}`,
-  ].filter(Boolean);
-  if (puntos.length) lineas.push(`Aproximadamente: ${puntos.join(', ')}`);
-  const incluye = (Object.keys(NOMBRE_OPCION) as (keyof typeof NOMBRE_OPCION)[]).filter((k) => d[k]).map((k) => NOMBRE_OPCION[k]);
-  if (incluye.length) lineas.push(`Incluye: ${incluye.join(', ')}`);
+  const plural = (n: number, uno: string, varios: string) => `${n} ${n === 1 ? uno : varios}`;
+  const puntos = (en
+    ? [
+        c.luces && plural(c.luces, 'light point', 'light points'),
+        d.electricidad && c.enchufes && plural(c.enchufes + c.usb, 'socket', 'sockets'),
+        d.persianas && c.persianas && plural(c.persianas, 'motorised shutter', 'motorised shutters'),
+        d.climaZonas && c.zonaClima && plural(c.zonaClima, 'climate zone', 'climate zones'),
+        d.red && c.wifi && plural(c.wifi, 'WiFi access point', 'WiFi access points'),
+        d.camaras && c.camaras && plural(c.camaras, 'camera', 'cameras'),
+        d.knx && d.pantallas && plural(d.pantallas, 'touch screen', 'touch screens'),
+      ]
+    : [
+        c.luces && `${c.luces} puntos de luz`,
+        d.electricidad && c.enchufes && `${c.enchufes + c.usb} enchufes`,
+        d.persianas && c.persianas && `${c.persianas} persianas motorizadas`,
+        d.climaZonas && c.zonaClima && `${c.zonaClima} zonas de clima`,
+        d.red && c.wifi && `${c.wifi} puntos WiFi`,
+        d.camaras && c.camaras && `${c.camaras} cámaras`,
+        d.knx && d.pantallas && `${d.pantallas} pantalla${d.pantallas > 1 ? 's' : ''} táctil${d.pantallas > 1 ? 'es' : ''}`,
+      ]).filter(Boolean);
+  if (puntos.length) lineas.push(`${en ? 'Approximately' : 'Aproximadamente'}: ${puntos.join(', ')}`);
+  const incluye = OPCIONES.filter((k) => d[k]).map((k) => t.opcion[k]);
+  if (incluye.length) lineas.push(`${en ? 'Includes' : 'Incluye'}: ${incluye.join(', ')}`);
   return lineas;
 }
 
@@ -126,15 +170,16 @@ function emailAvci(
   contacto: { nombre: string; email: string; telefono: string; localidad: string },
   d: DatosProyecto,
   r: Resultado,
-  extra: { descripcion: string; usadoIa: boolean; supuestos: string[]; mostrar: boolean; guardada: boolean },
+  extra: { descripcion: string; usadoIa: boolean; supuestos: string[]; mostrar: boolean; guardada: boolean; idioma: Idioma },
 ) {
   return `
-    <h2>Nueva estimación desde avci.es/presupuesto</h2>
+    <h2>Nueva estimación desde avci.es/${extra.idioma === 'en' ? 'en/' : ''}presupuesto</h2>
     ${tablaHtml([
       ['Nombre', e(contacto.nombre)],
       ['Email', e(contacto.email)],
       ['Teléfono', e(contacto.telefono)],
       ['Localidad', e(contacto.localidad || '—')],
+      ['Idioma', extra.idioma === 'en' ? '<strong>Inglés</strong> (contestar en inglés)' : 'Español'],
     ])}
     <h3>Estimación ${extra.mostrar ? '' : '(NO se le ha enseñado cifra: faltan precios)'}</h3>
     ${tablaHtml([
@@ -153,7 +198,7 @@ function emailAvci(
       ['Acabado', NOMBRE_NIVEL[d.nivel]],
       ['Plantas / superficie', `${d.plantas || '—'} / ${d.superficie ? `${d.superficie} m²` : '—'}`],
       ['Estancias', ESTANCIAS.filter((k) => d.estancias[k] > 0).map((k) => `${d.estancias[k]} × ${NOMBRE_ESTANCIA[k]}`).join('<br>')],
-      ['Incluye', (Object.keys(NOMBRE_OPCION) as (keyof typeof NOMBRE_OPCION)[]).filter((k) => d[k]).map((k) => NOMBRE_OPCION[k]).join('<br>') || '—'],
+      ['Incluye', OPCIONES.filter((k) => d[k]).map((k) => NOMBRE_OPCION[k]).join('<br>') || '—'],
       ['Pantallas táctiles', d.knx ? d.pantallas : '—'],
       ['Luces regulables', d.knx ? `${Math.round(d.regulables * 100)} %` : '—'],
     ])}
@@ -168,14 +213,27 @@ function emailAvci(
   `;
 }
 
-function emailCliente(nombre: string, d: DatosProyecto, r: Resultado, mostrar: boolean) {
-  const resumen = resumenProyecto(d, r);
+function emailCliente(nombre: string, d: DatosProyecto, r: Resultado, mostrar: boolean, idioma: Idioma) {
+  const resumen = resumenProyecto(d, r, idioma);
+  const lista = `<ul>${resumen.map((l) => `<li>${e(l)}</li>`).join('')}</ul>`;
+  if (idioma === 'en') {
+    return `
+    <p>Hello ${e(nombre)},</p>
+    <p>Thank you for telling us about your project. ${mostrar ? 'This is the approximate estimate we have calculated:' : 'We are reviewing it and will send you the estimate shortly.'}</p>
+    ${mostrar ? `<p style="font-size:20px"><strong>Between ${euros(r.sinIva.min, 'en')} and ${euros(r.sinIva.max, 'en')} + VAT</strong><br><span style="color:#666;font-size:14px">(${euros(r.conIva.min, 'en')} – ${euros(r.conIva.max, 'en')} including VAT)</span></p>` : ''}
+    <p><strong>What we have taken into account:</strong></p>
+    ${lista}
+    <p style="color:#666;font-size:13px">This is an approximate estimate based on your description, not a fixed quote. The final price depends on the site visit and the finishes you choose.</p>
+    <p>We will get in touch with you to go over the details. If you prefer, you can reply to this email.</p>
+    <p>Kind regards,<br>AVCI Smart Homes</p>
+  `;
+  }
   return `
     <p>Hola ${e(nombre)},</p>
     <p>Gracias por contarnos tu proyecto. ${mostrar ? 'Esta es la estimación orientativa que hemos calculado:' : 'Lo estamos revisando y te enviaremos la estimación en breve.'}</p>
     ${mostrar ? `<p style="font-size:20px"><strong>Entre ${euros(r.sinIva.min)} y ${euros(r.sinIva.max)} + IVA</strong><br><span style="color:#666;font-size:14px">(${euros(r.conIva.min)} – ${euros(r.conIva.max)} con IVA)</span></p>` : ''}
     <p><strong>Lo que hemos tenido en cuenta:</strong></p>
-    <ul>${resumen.map((l) => `<li>${e(l)}</li>`).join('')}</ul>
+    ${lista}
     <p style="color:#666;font-size:13px">Es una estimación orientativa calculada a partir de tu descripción, no un presupuesto cerrado. El precio final depende de la visita técnica y de las calidades que elijas.</p>
     <p>Nos pondremos en contacto contigo para concretar los detalles. Si lo prefieres, puedes escribirnos respondiendo a este email.</p>
     <p>Un saludo,<br>AVCI Smart Homes</p>
