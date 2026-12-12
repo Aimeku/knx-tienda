@@ -37,6 +37,15 @@ export const tiendaCompleta: GrupoTienda[] = [
       { nombre: 'Teclas y botones', slug: 'vimar-linea-teclas', seccion: 'Vimar Linea' },
       { nombre: 'Tapas ciegas', slug: 'vimar-linea-tapas-ciegas', seccion: 'Vimar Linea' },
       { nombre: 'Accesorios y soportes', slug: 'vimar-linea-accesorios', seccion: 'Vimar Linea' },
+      { nombre: 'Interruptores y pulsadores', slug: 'vimar-arke-mecanismos', seccion: 'Vimar Arké' },
+      { nombre: 'Enchufes', slug: 'vimar-arke-enchufes', seccion: 'Vimar Arké' },
+      { nombre: 'USB y cargadores', slug: 'vimar-arke-usb', seccion: 'Vimar Arké' },
+      { nombre: 'Tomas TV, teléfono y HDMI', slug: 'vimar-arke-tomas-tv', seccion: 'Vimar Arké' },
+      { nombre: 'Reguladores, timbres y otros', slug: 'vimar-arke-otros', seccion: 'Vimar Arké' },
+      { nombre: 'Placas', slug: 'vimar-arke-placas', seccion: 'Vimar Arké' },
+      { nombre: 'Teclas y botones', slug: 'vimar-arke-teclas', seccion: 'Vimar Arké' },
+      { nombre: 'Tapas ciegas', slug: 'vimar-arke-tapas-ciegas', seccion: 'Vimar Arké' },
+      { nombre: 'Accesorios y soportes', slug: 'vimar-arke-accesorios', seccion: 'Vimar Arké' },
       { nombre: 'Pulsadores', slug: 'pulsadores', seccion: 'Otros', visible: false },
     ],
   },
@@ -120,6 +129,7 @@ export function seccionesDe(grupo: GrupoTienda): { seccion?: string; categorias:
 // que no estén aquí salen igual, con la lista de sus categorías como frase.
 export const destacadosSeccion: Record<string, { foto: string; texto: string }> = {
   'Vimar Linea': { foto: '/productos/vimar/30643-01-400.webp', texto: 'Mecanismos, placas y teclas de diseño' },
+  'Vimar Arké': { foto: '/productos/vimar/19642-08-400.webp', texto: 'Mecanismos en blanco, gris y Metal, y placas en muchos acabados' },
   'KNX · Linea': { foto: '/productos/vimar/30580-400.webp', texto: 'Mandos y teclas KNX para la serie Linea' },
   'KNX · Eikon': { foto: '/productos/vimar/22692-rn-82-400.webp', texto: 'Táctil, Vintage, Flat y Tondo' },
   'KNX · Componentes comunes': { foto: '/productos/vimar/01500-2-400.webp', texto: 'Aparatos DIN y módulos KNX' },

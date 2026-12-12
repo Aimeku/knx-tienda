@@ -5,6 +5,7 @@
 //   node scripts/vimar/generar-sql.mjs data/vimar/linea.json sql/seeds/vimar-linea            (Linea estándar)
 //   node scripts/vimar/generar-sql.mjs data/vimar/linea-knx.json sql/seeds/vimar-linea-knx knx (Smart Home KNX)
 //   node scripts/vimar/generar-sql.mjs data/vimar/linea-knx-mecanismos.json sql/seeds/vimar-knx-mecanismos knx-linea
+//   node scripts/vimar/generar-sql.mjs data/vimar/arke.json sql/seeds/vimar-arke arke                (Arké estándar)
 //
 // - Crea las categorías de la serie si no existen.
 // - Requiere la columna productos.orden (sql/006_orden_productos.sql).
@@ -45,6 +46,27 @@ const SERIES = {
       [/^(30292|30295|30298)\./, { slug: 'vimar-linea-usb', nombre: 'Linea · USB y cargadores', orden: 100 }],
       [/^(3030[023]|30313|3031[89]|30320|30346)\./, { slug: 'vimar-linea-tomas-tv', nombre: 'Linea · Tomas TV, teléfono y HDMI', orden: 100 }],
       [/^(30046|30134|30135|30181|30186|30370|30373|30389|30390|30397|30398|30403|30406|30433|30440)(\.|$)/, { slug: 'vimar-linea-otros', nombre: 'Linea · Reguladores, timbres y otros', orden: 100 }],
+    ],
+  },
+  // Arké: misma estructura que Linea (referencias 19xxx equivalentes a 30xxx).
+  arke: {
+    serie: 'Arké',
+    categorias: {
+      Dispositivos: { slug: 'vimar-arke-mecanismos', nombre: 'Arké · Interruptores y pulsadores', orden: 120 },
+      Placas: { slug: 'vimar-arke-placas', nombre: 'Arké · Placas', orden: 121 },
+      Botones: { slug: 'vimar-arke-teclas', nombre: 'Arké · Teclas y botones', orden: 122 },
+      'Tapa ciega': { slug: 'vimar-arke-tapas-ciegas', nombre: 'Arké · Tapas ciegas', orden: 124 },
+      Soportes: { slug: 'vimar-arke-accesorios', nombre: 'Arké · Accesorios y soportes', orden: 123 },
+      Accesorios: { slug: 'vimar-arke-accesorios', nombre: 'Arké · Accesorios y soportes', orden: 123 },
+    },
+    porCodigo: [
+      [/^(19208|19290)(\.|$)/, { slug: 'vimar-arke-enchufes', nombre: 'Arké · Enchufes', orden: 120 }],
+      [/^(19292|19295|19298)(\.|$)/, { slug: 'vimar-arke-usb', nombre: 'Arké · USB y cargadores', orden: 120 }],
+      [/^(1930[023]|19313|1931[89]|1932[02]|19335|19345|19346)(\.|$)/, { slug: 'vimar-arke-tomas-tv', nombre: 'Arké · Tomas TV, teléfono y HDMI', orden: 120 }],
+      [
+        /^(19046|19134|19135|19136|19150|19153|19181|19330|19331|19370|19373|19380|19381|19389|19397|19398|19405|19411|19416|19432|19433|19463|19465|19468|19469)(\.|$)/,
+        { slug: 'vimar-arke-otros', nombre: 'Arké · Reguladores, timbres y otros', orden: 120 },
+      ],
     ],
   },
   'knx-linea': {
@@ -189,6 +211,10 @@ const excluir = new Set(
     .flatMap(([, codigos]) => codigos)
 );
 
+// PVP de la tarifa de Vimar: se pone al crear el producto (si ya existe, no se toca).
+const TARIFA = 'data/vimar/precios-pvp-2026-07.json';
+const pvp = new Map(Object.entries(JSON.parse(fs.readFileSync(TARIFA, 'utf8'))));
+
 const todos = JSON.parse(fs.readFileSync(entrada, 'utf8'));
 const productos = todos.filter((p) => !/bloqueo/i.test(p.estado) && !excluir.has(p.codigo) && categoriaDe(p));
 const omitidos = todos.length - productos.length;
@@ -210,7 +236,7 @@ const filas = productos.map((p) => {
   (select id from categorias where slug = ${sql(cat.slug)}),
   ${sql(p.codigo)}, ${sql(p.nombre)}, ${sql(`vimar-${nombreFoto(p.codigo)}-${slugify(p.nombre)}`.slice(0, 120))},
   ${sql(p.descripcion || p.nombre)}, ${sql(p.descripcion || p.nombre)},
-  'Vimar', 0, 0, true, ${ordenDe(p)},
+  'Vimar', ${pvp.get(p.codigo) ?? 0}, 0, true, ${ordenDe(p)},
   ${sql(p.ficha_pdf)}, ${sql(foto)},
   ${json(especificaciones)},
   ${json(infoAdicional(p))},
@@ -223,8 +249,8 @@ const cabecera = (n, total) => `-- =============================================
 -- Vimar ${SERIE}: parte ${n} de ${total}
 -- Generado con scripts/vimar/generar-sql.mjs desde ${entrada}
 -- Ejecutar en el SQL Editor de Supabase, en orden (parte 01 primero).
--- Precio = 0: se actualizará con la tarifa de Vimar. Volver a ejecutarlo
--- no modifica precio, precio_oferta, stock ni activo.
+-- Precio: PVP de ${TARIFA} al crear el producto (0 si no está en la tarifa).
+-- Volver a ejecutarlo no modifica precio, precio_oferta, stock ni activo.
 -- ============================================================
 `;
 

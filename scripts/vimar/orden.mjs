@@ -31,7 +31,24 @@ const ORDEN_CATEGORIA = {
   'vimar-iot-eikon': 14,
   'vimar-iot-modulos': 15,
   'vimar-iot-termostatos': 16,
+  // Arké (después de todo lo anterior; dentro de Estándar va detrás de Linea).
+  'vimar-arke-mecanismos': 17,
+  'vimar-arke-enchufes': 17,
+  'vimar-arke-usb': 17,
+  'vimar-arke-tomas-tv': 17,
+  'vimar-arke-otros': 17,
+  'vimar-arke-placas': 18,
+  'vimar-arke-teclas': 19,
+  'vimar-arke-tapas-ciegas': 20,
+  'vimar-arke-accesorios': 21,
 };
+
+// Arké: color = sufijo final. Sin sufijo es gris; .0 es el mecanismo sin tecla.
+// Orden: mecanismo, blanco, gris, Metal.
+const esArke = (codigo) => /^19\d{3}/.test(codigo);
+const colorArke = (codigo) => ({ 0: 0, B: 1, M: 3 })[codigo.match(/\.(0|B|M)$/)?.[1]] ?? 2;
+// Placas Arké: tamaño (2M, 4M, 6M, 8M) y después acabado en el orden de Vimar.
+const PLACAS_ARKE = { 19642: 1, 19643: 2, 19644: 3, 19669: 4 };
 
 // Placas: familia -> [orientación (0 horizontal, 1 vertical), tamaño]
 const FAMILIAS_PLACA = {
@@ -52,6 +69,12 @@ const COLORES = { B: 0, C: 1, G: 2 };
 
 export function ordenProducto(codigo, slugCategoria, posicion) {
   const base = (ORDEN_CATEGORIA[slugCategoria] ?? 9) * 100000;
+
+  if (slugCategoria === 'vimar-arke-placas') {
+    const [familia] = codigo.split('.');
+    return base + (PLACAS_ARKE[familia] ?? 9) * 1000 + posicion;
+  }
+  if (esArke(codigo)) return base + bloqueMecanismo(codigo, slugCategoria) * 10000 + posicion * 4 + colorArke(codigo);
 
   if (slugCategoria === 'vimar-linea-placas') {
     const [familia, ...resto] = codigo.split('.');
@@ -83,7 +106,21 @@ const BLOQUES_MECANISMOS = [
   [/^(30008|30010)/, 4], // pulsador e inversor
 ];
 const BLOQUES_CATEGORIA = { 'vimar-linea-mecanismos': 7, 'vimar-linea-enchufes': 5, 'vimar-linea-usb': 6, 'vimar-linea-tomas-tv': 8, 'vimar-linea-otros': 9 };
+const MECANISMOS_ARKE = new Set(['vimar-arke-mecanismos', 'vimar-arke-enchufes', 'vimar-arke-usb', 'vimar-arke-tomas-tv', 'vimar-arke-otros']);
+const BLOQUES_ARKE = [
+  [/^1900[012]/, 1], // interruptor 1P
+  [/^(19009|19013)/, 2], // interruptor cruzado
+  [/^1900[456]/, 3], // conmutador
+  [/^(19008|19010)/, 4], // pulsador
+];
+const BLOQUES_CATEGORIA_ARKE = { 'vimar-arke-mecanismos': 7, 'vimar-arke-enchufes': 5, 'vimar-arke-usb': 6, 'vimar-arke-tomas-tv': 8, 'vimar-arke-otros': 9 };
 function bloqueMecanismo(codigo, slugCategoria) {
+  if (MECANISMOS_ARKE.has(slugCategoria)) {
+    if (/^19319/.test(codigo)) return 8.5; // adaptador toma TV-RD-SAT
+    if (/^(19397|19398)$/.test(codigo)) return 9.5; // linterna y luz de emergencia
+    if (slugCategoria === 'vimar-arke-mecanismos') return BLOQUES_ARKE.find(([re]) => re.test(codigo))?.[1] ?? 7;
+    return BLOQUES_CATEGORIA_ARKE[slugCategoria];
+  }
   if (!MECANISMOS_LINEA.has(slugCategoria)) return 0;
   if (/^30319/.test(codigo)) return 8.5; // adaptador toma TV-RD-SAT
   if (/^(3039[78]|30406)$/.test(codigo)) return 9.5; // lámpara LED, luz de emergencia y mando 4 pulsadores
@@ -98,6 +135,7 @@ function bloqueMecanismo(codigo, slugCategoria) {
 // Placas electrónicas Táctil (21662.xx): detrás del mando 21840 y antes de
 // las etiquetas (21846, 21847).
 export const familiaDe = (codigo) =>
-  /^22751\.\d\d$/.test(codigo) ? '22751.0~'
+  esArke(codigo) ? codigo.replace(/\.(0|B|M)$/, '')
+  : /^22751\.\d\d$/.test(codigo) ? '22751.0~'
   : /^21662\./.test(codigo) ? '21845~'
   : /[BCG]$/.test(codigo) && codigo.includes('.') ? codigo.slice(0, -1).replace(/\.$/, '') : codigo;
