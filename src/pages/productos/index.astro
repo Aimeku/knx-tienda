@@ -83,8 +83,9 @@ type Celda = string | null | { centrar: number };
 // piden aparte, con el cliente de servidor, solo para cuentas aprobadas.
 const CAMPOS = 'id, nombre, slug, imagen_principal, marca, sku';
 
-// Termostato rotatorio KNX Linea (30571.B/C/G): con el soporte 2M 30603 delante.
-const COMUN_DE_OTRA_CATEGORIA: Record<string, string> = { '30571': '30603' };
+// Termostatos rotatorios KNX con su soporte 2M delante: Linea (30571.B/C/G)
+// con el 30603 y Arké (02972.B, 02972, 02972.M) con el 19603.
+const COMUN_DE_OTRA_CATEGORIA: Record<string, string> = { '30571': '30603', '02972': '19603' };
 
 let casillas: Casilla[] = [];
 let total = 0;
@@ -120,7 +121,7 @@ if (orden === 'recomendado' && !busqueda) {
   }
   const mecanismosRejilla = [
     ...['vimar-linea-mecanismos', 'vimar-linea-enchufes', 'vimar-linea-usb', 'vimar-linea-tomas-tv', 'vimar-linea-otros'],
-    'vimar-knx-linea',
+    'vimar-knx-linea', 'vimar-knx-arke-termostatos',
     ...['vimar-arke-mecanismos', 'vimar-arke-enchufes', 'vimar-arke-usb', 'vimar-arke-tomas-tv', 'vimar-arke-otros'],
   ].map((s) => idPorSlug.get(s));
   // El orden importa: montarRejilla distingue cada categoría por su posición.
@@ -211,7 +212,8 @@ function montarRejilla(
     '30582': '30580',
     '30583': '30580',
   };
-  const esArke = (sku: string) => /^19\d{3}/.test(sku);
+  // El termostato KNX Arké 02972 va con los colores de Arké (.B, gris, .M).
+  const esArke = (sku: string) => /^(19\d{3}|02972)/.test(sku);
   const familia = (sku: string) =>
     esArke(sku) ? sku.replace(/\.(0|B|M)$/, '')
     : MISMA_FILA[sku] ?? (/\.(.*[BCG]|R)$/.test(sku) ? sku.slice(0, -1).replace(/\.$/, '') : sku);
@@ -928,6 +930,9 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
     .grid > .inicio-3 { grid-column: 2 / span 2; }
     .grid > .inicio-2 { grid-column: 3 / span 2; }
     .grid > .inicio-1 { grid-column: 4 / span 2; }
+    /* Fila centrada de 1 (soporte solo): el segundo hueco ya no cabe en la fila
+       y empujaría lo siguiente; con uno basta para cerrarla. */
+    .grid > .inicio-1 + .hueco + .hueco { display: none; }
     /* Tarjeta: la foto en un recuadro redondeado y el texto debajo, fuera. */
     .card {
       display: flex;

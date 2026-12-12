@@ -65,8 +65,8 @@ export const tiendaCompleta: GrupoTienda[] = [
       // KNX
       { nombre: 'Mecanismos', slug: 'vimar-knx-linea', seccion: 'KNX · Linea' },
       // Mandos KNX 01580-01583: valen para Arké y para Eikon, así que salen en las dos.
-      // En Arké, además, sus teclas KNX (categoría aparte para que no salgan en Eikon).
-      { nombre: 'Mecanismos', slug: 'vimar-knx-arke', seccion: 'KNX · Arké', categoriasDb: ['vimar-knx-arke', 'vimar-knx-arke-teclas'] },
+      // En Arké, además, el termostato 02972 y sus teclas KNX (categorías aparte para que no salgan en Eikon).
+      { nombre: 'Mecanismos', slug: 'vimar-knx-arke', seccion: 'KNX · Arké', categoriasDb: ['vimar-knx-arke-termostatos', 'vimar-knx-arke', 'vimar-knx-arke-teclas'] },
       { nombre: 'Táctil', slug: 'vimar-knx-eikon', seccion: 'KNX · Eikon' },
       { nombre: 'Vintage', slug: 'vimar-knx-eikon-vintage', seccion: 'KNX · Eikon' },
       { nombre: 'Flat / Tondo', slug: 'vimar-knx-eikon-flat-tondo', seccion: 'KNX · Eikon' },

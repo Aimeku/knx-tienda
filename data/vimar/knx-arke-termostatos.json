@@ -1,0 +1,527 @@
+[
+  {
+    "codigo": "02972",
+    "nombre": "Termostato rotatorio KNX 2M gris",
+    "descripcion": "Termostato conmando rotatorio para domótica KNX, control de la temperatura ambiente (calefacción y aire acondicionado), dispositivo para el control temperatura de clase I (contribución 1%) en modalidad ON/OFF, clase IV (contribución 2%) en modalidad PID, interconectable con actuador KNX con salidas analógicas proporcionales para la realización de un termostato de ambiente modulante clase V (contribución 3%), 1 entrada para sensores de temperatura 20432, 19432, 14432 02965.1, 1 entrada digital programable, retroiluminación LED blanco, gris - 2 módulos. De completar con placas Eikon, Arké, Plana y Idea con soporte dedicado 16723",
+    "ruta": "Sistemas+productos smart / KNX / Componentes comunes / Dispositivos",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/02972-vimar-apparecchi-da-parete-termostato-rotella-knx-2m-grigio.93135.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/02972?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_02972.91893.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_02972.91894.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_02972.91869.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_02972.91870.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_02972.91847.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_02972.91848.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "27. KNX",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/certificate-17875.105763.pdf"
+      },
+      {
+        "titulo": "46. UK PSTI compliance",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/ZAT01744.108577.00.pdf"
+      },
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      },
+      {
+        "titulo": "99. Directiva RAEE",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/IndicazioniRAEE2024.109839.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Stats, switches and controllers"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Room thermostat"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Connection",
+        "valor": "2-wire"
+      },
+      {
+        "titulo": "With receiver",
+        "valor": "No"
+      },
+      {
+        "titulo": "External sensor",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Thermal feedback",
+        "valor": "Parallel"
+      },
+      {
+        "titulo": "Control characteristic",
+        "valor": "PID"
+      },
+      {
+        "titulo": "Suitable for heating",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Number of heater outputs",
+        "valor": "1"
+      },
+      {
+        "titulo": "Number of cooler outputs",
+        "valor": "1"
+      },
+      {
+        "titulo": "Adjustable differential",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Temperature readable",
+        "valor": "Si"
+      },
+      {
+        "titulo": "With sound indicator",
+        "valor": "No"
+      },
+      {
+        "titulo": "Sensor/feeler type",
+        "valor": "Resistance sensor"
+      },
+      {
+        "titulo": "Mounting method",
+        "valor": "Flush-mounted"
+      },
+      {
+        "titulo": "Number of modules (module system)",
+        "valor": "2"
+      },
+      {
+        "titulo": "With display",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Operation",
+        "valor": "Turn"
+      },
+      {
+        "titulo": "With tap water circuit",
+        "valor": "No"
+      },
+      {
+        "titulo": "Max. contact voltage",
+        "valor": "29 V"
+      },
+      {
+        "titulo": "Max. contact load",
+        "valor": "0 A"
+      },
+      {
+        "titulo": "Degree of protection (IP)",
+        "valor": "IP20"
+      },
+      {
+        "titulo": "Explosion-proof",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number",
+        "valor": "7024"
+      },
+      {
+        "titulo": "Height",
+        "valor": "49,00 mm"
+      },
+      {
+        "titulo": "Width",
+        "valor": "44,80 mm"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "41,50 mm"
+      },
+      {
+        "titulo": "Diameter",
+        "valor": "0,00 mm"
+      },
+      {
+        "titulo": "Class of the temperature control",
+        "valor": "V"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352668416",
+    "embalajes": [
+      {
+        "ean": "8007352668416",
+        "cantidad": "1 NR",
+        "medidas": "5,7x5,3x7,7 [cm]",
+        "peso": "74,38 [g]"
+      },
+      {
+        "ean": "8007352746428",
+        "cantidad": "60 NR",
+        "medidas": "37,5x30x13,5 [cm]",
+        "peso": "4.796,52 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/02972"
+  },
+  {
+    "codigo": "02972.B",
+    "nombre": "Termostato rotatorio KNX 2M blanco",
+    "descripcion": "Termostato con mando rotatorio para domótica KNX, control de la temperatura ambiente (calefacción y aire acondicionado), dispositivo para el control temperatura de clase I (contribución 1%) en modalidad ON/OFF, clase IV (contribución 2%) en modalidad PID, interconectable con actuador KNX con salidas analógicas proporcionales para la realización de un termostato de ambiente modulante clase V (contribución 3%), 1 entrada para sensores de temperatura 20432, 19432, 14432 02965.1, 1 entrada digital programable, retroiluminación LED blanco, blanco - 2 módulos. De completar con placas Eikon, Arké, Plana y Idea con soporte dedicado 16723",
+    "ruta": "Sistemas+productos smart / KNX / Componentes comunes / Dispositivos",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/02972_b-vimar-apparecchi-da-parete-termostato-rotella-knx-2m-bianco.93136.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/02972.B?type=.pdf",
+    "dibujos": [],
+    "certificados": [
+      {
+        "titulo": "27. KNX",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/certificate-17875.105763.pdf"
+      },
+      {
+        "titulo": "46. UK PSTI compliance",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/ZAT01744.108577.00.pdf"
+      },
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      },
+      {
+        "titulo": "99. Directiva RAEE",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/IndicazioniRAEE2024.109839.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Stats, switches and controllers"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Room thermostat"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Connection",
+        "valor": "2-wire"
+      },
+      {
+        "titulo": "With receiver",
+        "valor": "No"
+      },
+      {
+        "titulo": "External sensor",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Thermal feedback",
+        "valor": "Parallel"
+      },
+      {
+        "titulo": "Control characteristic",
+        "valor": "PID"
+      },
+      {
+        "titulo": "Suitable for heating",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Number of heater outputs",
+        "valor": "1"
+      },
+      {
+        "titulo": "Number of cooler outputs",
+        "valor": "1"
+      },
+      {
+        "titulo": "Differential value",
+        "valor": "0,00 - 1,00 k"
+      },
+      {
+        "titulo": "Adjustable differential",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Temperature readable",
+        "valor": "Si"
+      },
+      {
+        "titulo": "With sound indicator",
+        "valor": "No"
+      },
+      {
+        "titulo": "Sensor/feeler type",
+        "valor": "Resistance sensor"
+      },
+      {
+        "titulo": "Mounting method",
+        "valor": "Flush-mounted"
+      },
+      {
+        "titulo": "Number of modules (module system)",
+        "valor": "2"
+      },
+      {
+        "titulo": "With display",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Operation",
+        "valor": "Turn"
+      },
+      {
+        "titulo": "With tap water circuit",
+        "valor": "No"
+      },
+      {
+        "titulo": "Max. contact voltage",
+        "valor": "29 V"
+      },
+      {
+        "titulo": "Max. contact load",
+        "valor": "0 A"
+      },
+      {
+        "titulo": "Degree of protection (IP)",
+        "valor": "IP20"
+      },
+      {
+        "titulo": "Explosion-proof",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number",
+        "valor": "1013"
+      },
+      {
+        "titulo": "Height",
+        "valor": "49,00 mm"
+      },
+      {
+        "titulo": "Width",
+        "valor": "44,80 mm"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "41,50 mm"
+      },
+      {
+        "titulo": "Diameter",
+        "valor": "0,00 mm"
+      },
+      {
+        "titulo": "Class of the temperature control",
+        "valor": "V"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352668430",
+    "embalajes": [
+      {
+        "ean": "8007352668430",
+        "cantidad": "1 NR",
+        "medidas": "5,7x5,3x7,7 [cm]",
+        "peso": "74,38 [g]"
+      },
+      {
+        "ean": "8007352746435",
+        "cantidad": "60 NR",
+        "medidas": "37,5x30x13,5 [cm]",
+        "peso": "4.796,52 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/02972.B"
+  },
+  {
+    "codigo": "02972.M",
+    "nombre": "Termostato rotatorio KNX 2M Metal",
+    "descripcion": "Termostato electrónico con mando giratorio para control de la temperatura ambiente (calefacción y aire acondicionado), domótica estándar KNX, dispositivo de control de la temperatura de clase I (aportación 1%) en el modo ON/OFF, de clase IV (aportación 2%) en el modo PID, interconectable con actuador con salidas analógicas proporcionales KNX para realizar un termostato modulante de clase V (aportación 3%), 1 entrada para sensor electrónico de temperatura 20432, 19432 o 14432 o sensor de temperatura cableado 02965.1, 1 entrada digital programable, retroiluminación de LED blanco, Metal - 2 módulos. Se completa con placas Eikon, Arké, Plana. Para Idea se puede montar con soporte específico 16723",
+    "ruta": "Sistemas+productos smart / KNX / Componentes comunes / Dispositivos",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/02972_m-vimar-apparecchi-da-parete-termostato-rotella-knx-2m-metal.97514.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/02972.M?type=.pdf",
+    "dibujos": [],
+    "certificados": [
+      {
+        "titulo": "27. KNX",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/certificate-17875.105763.pdf"
+      },
+      {
+        "titulo": "46. UK PSTI compliance",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/ZAT01744.108577.00.pdf"
+      },
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      },
+      {
+        "titulo": "99. Directiva RAEE",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/IndicazioniRAEE2024.109839.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Stats, switches and controllers"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Room thermostat"
+      },
+      {
+        "titulo": "Model",
+        "valor": "On/Off"
+      },
+      {
+        "titulo": "With receiver",
+        "valor": "No"
+      },
+      {
+        "titulo": "External sensor",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Control characteristic",
+        "valor": "PID"
+      },
+      {
+        "titulo": "Suitable for heating",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Number of heater outputs",
+        "valor": "1"
+      },
+      {
+        "titulo": "Number of cooler outputs",
+        "valor": "1"
+      },
+      {
+        "titulo": "Differential value",
+        "valor": "0,00 - 1,00 k"
+      },
+      {
+        "titulo": "Adjustable differential",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Temperature readable",
+        "valor": "Si"
+      },
+      {
+        "titulo": "With sound indicator",
+        "valor": "No"
+      },
+      {
+        "titulo": "Sensor/feeler type",
+        "valor": "Resistance sensor"
+      },
+      {
+        "titulo": "Mounting method",
+        "valor": "Flush-mounted"
+      },
+      {
+        "titulo": "Number of modules (module system)",
+        "valor": "2"
+      },
+      {
+        "titulo": "With display",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Operation",
+        "valor": "Turn"
+      },
+      {
+        "titulo": "With tap water circuit",
+        "valor": "No"
+      },
+      {
+        "titulo": "Max. contact voltage",
+        "valor": "29 V"
+      },
+      {
+        "titulo": "Degree of protection (IP)",
+        "valor": "IP20"
+      },
+      {
+        "titulo": "Explosion-proof",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Silver"
+      },
+      {
+        "titulo": "RAL-number",
+        "valor": "0"
+      },
+      {
+        "titulo": "Diameter",
+        "valor": "0,00 mm"
+      },
+      {
+        "titulo": "Class of the temperature control",
+        "valor": "V"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352688520",
+    "embalajes": [
+      {
+        "ean": "8007352688520",
+        "cantidad": "1 NR",
+        "medidas": "6x5,4x5,2 [cm]",
+        "peso": "45 [g]"
+      },
+      {
+        "ean": "8007352746442",
+        "cantidad": "60 NR",
+        "medidas": "37,5x30x13,5 [cm]",
+        "peso": "3.060 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/02972.M"
+  }
+]

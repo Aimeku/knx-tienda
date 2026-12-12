@@ -21,6 +21,7 @@ const ORDEN_CATEGORIA = {
   'vimar-linea-tapas-ciegas': 4,
   'vimar-linea-accesorios': 5,
   'vimar-knx-linea': 6,
+  'vimar-knx-arke-termostatos': 6.4, // termostato KNX Arké (delante de los mandos)
   'vimar-knx-arke': 6.5, // mandos KNX para Arké y Eikon
   'vimar-knx-arke-teclas': 6.6, // teclas KNX Arké (detrás de los mandos)
   'vimar-knx-eikon': 7,
@@ -50,7 +51,8 @@ const ORDEN_CATEGORIA = {
 const esArke = (codigo) => /^19\d{3}/.test(codigo) && !esTeclaKnxArke(codigo);
 // Botones de Arké para los mandos KNX (By-me Plus 19751 y 19752): blanco (.B),
 // gris (sin sufijo) y Metal (.M); aquí ".0" son botones fijos, no el mecanismo.
-const esTeclaKnxArke = (codigo) => /^1975\d/.test(codigo);
+// El termostato KNX Arké 02972 lleva los mismos colores (.B, gris, .M).
+const esTeclaKnxArke = (codigo) => /^(1975\d|02972)/.test(codigo);
 const colorArke = (codigo) => ({ 0: 0, B: 1, M: 3 })[codigo.match(/\.(0|B|M)$/)?.[1]] ?? 2;
 // Placas Arké: tamaño (2M, 4M, 6M, 8M) y después acabado en el orden de Vimar.
 const PLACAS_ARKE = { 19642: 1, 19643: 2, 19644: 3, 19669: 4 };

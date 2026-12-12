@@ -8,6 +8,7 @@
 //   node scripts/vimar/generar-sql.mjs data/vimar/arke.json sql/seeds/vimar-arke arke                (Arké estándar)
 //   node scripts/vimar/generar-sql.mjs data/vimar/knx-arke-eikon.json sql/seeds/vimar-knx-arke knx-arke-eikon
 //   node scripts/vimar/generar-sql.mjs data/vimar/knx-arke-teclas.json sql/seeds/vimar-knx-arke-teclas knx-arke-teclas
+//   node scripts/vimar/generar-sql.mjs data/vimar/knx-arke-termostatos.json sql/seeds/vimar-knx-arke-termostatos knx-arke-termostatos
 //
 // - Crea las categorías de la serie si no existen.
 // - Requiere la columna productos.orden (sql/006_orden_productos.sql).
@@ -95,6 +96,16 @@ const SERIES = {
       Botones: { slug: 'vimar-knx-arke-teclas', nombre: 'KNX · Teclas Arké', orden: 109 },
     },
   },
+  // Termostato rotatorio KNX 2M de Arké (02972 gris, .B blanco, .M Metal; el
+  // .N Next no). En excluir.json siguen excluidos para KNX Linea: aquí se
+  // permiten. Solo salen en KNX · Arké, con el soporte 19603 delante.
+  'knx-arke-termostatos': {
+    serie: 'KNX',
+    permitir: ['02972', '02972.B', '02972.M'],
+    categorias: {
+      Dispositivos: { slug: 'vimar-knx-arke-termostatos', nombre: 'KNX · Termostatos Arké', orden: 109 },
+    },
+  },
   'knx-eikon': {
     serie: 'KNX',
     categorias: {
@@ -161,7 +172,7 @@ if (!SERIES[serieArg]) {
   console.error(`Serie desconocida: ${serieArg} (válidas: ${Object.keys(SERIES).join(', ')})`);
   process.exit(1);
 }
-const { serie: SERIE, nombreSerie: NOMBRE_SERIE = SERIE, categorias: CATEGORIAS, porCodigo: POR_CODIGO = [] } = SERIES[serieArg];
+const { serie: SERIE, nombreSerie: NOMBRE_SERIE = SERIE, categorias: CATEGORIAS, porCodigo: POR_CODIGO = [], permitir: PERMITIR = [] } = SERIES[serieArg];
 // Categoría de un producto: primero por referencia (si la serie lo define) y
 // si no, por el último tramo de la ruta de Vimar.
 const categoriaDe = (p) => POR_CODIGO.find(([re]) => re.test(p.codigo))?.[1] ?? CATEGORIAS[p.ruta.split(' / ').pop()];
@@ -234,7 +245,7 @@ const TARIFA = 'data/vimar/precios-pvp-2026-07.json';
 const pvp = new Map(Object.entries(JSON.parse(fs.readFileSync(TARIFA, 'utf8'))));
 
 const todos = JSON.parse(fs.readFileSync(entrada, 'utf8'));
-const productos = todos.filter((p) => !/bloqueo/i.test(p.estado) && !excluir.has(p.codigo) && categoriaDe(p));
+const productos = todos.filter((p) => !/bloqueo/i.test(p.estado) && (!excluir.has(p.codigo) || PERMITIR.includes(p.codigo)) && categoriaDe(p));
 const omitidos = todos.length - productos.length;
 
 // Posición de cada familia (referencia sin color) dentro de su categoría, por código.
