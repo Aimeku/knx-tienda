@@ -85,6 +85,8 @@ const CAMPOS = 'id, nombre, slug, imagen_principal, marca, sku';
 
 // Termostato rotatorio KNX Linea (30571.B/C/G): con el soporte 2M 30603 delante.
 const COMUN_DE_OTRA_CATEGORIA: Record<string, string> = { '30571': '30603' };
+// Categoría ficticia de la rejilla: un soporte solo en una fila centrada.
+const SOPORTE_SOLO = 'soporte-solo';
 
 let casillas: Casilla[] = [];
 let total = 0;
@@ -110,6 +112,16 @@ if (orden === 'recomendado' && !busqueda) {
       }
     }
   }
+  // El soporte Arké 19603 (de Arké · Accesorios), solo en una fila centrada al
+  // principio de KNX · Arké · Mecanismos: sirve para los mandos 01580-01583.
+  // No en KNX · Eikon · Mecanismos, que enseña los mismos mandos pero va con
+  // soporte Eikon.
+  const idKnxArke = idPorSlug.get('vimar-knx-arke');
+  const iKnxArke = categoriasSeleccionadas.includes('vimar-knx-arke') ? filas.findIndex((f) => f.categoria_id === idKnxArke) : -1;
+  if (iKnxArke >= 0) {
+    const { data: soporte } = await supabase.from('productos').select('id').eq('sku', '19603').eq('activo', true).maybeSingle();
+    if (soporte) filas.splice(iKnxArke, 0, { id: soporte.id, sku: '19603', categoria_id: SOPORTE_SOLO });
+  }
   // Mecanismos que van con un producto de otra categoría al principio de su
   // fila (aunque ese producto salga también en su sitio): referencia -> SKU.
   const extras = new Map<string, string>();
@@ -129,7 +141,7 @@ if (orden === 'recomendado' && !busqueda) {
     'vimar-knx-eikon', 'vimar-knx-eikon-vintage', 'vimar-knx-eikon-flat-tondo',
     'vimar-arke-placas', 'vimar-arke-teclas', 'vimar-arke-tapas-ciegas',
     'vimar-knx-arke-teclas',
-  ].map((s) => idPorSlug.get(s));
+  ].map((s) => idPorSlug.get(s)).concat(SOPORTE_SOLO);
   const rejilla = montarRejilla(extras, filas, mecanismosRejilla, centradasRejilla);
   totalPaginas = Math.max(1, Math.ceil(rejilla.length / POR_PAGINA));
   const trozo = rejilla.slice((pagina - 1) * POR_PAGINA, pagina * POR_PAGINA);
@@ -928,6 +940,9 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
     .grid > .inicio-3 { grid-column: 2 / span 2; }
     .grid > .inicio-2 { grid-column: 3 / span 2; }
     .grid > .inicio-1 { grid-column: 4 / span 2; }
+    /* Fila centrada de 1 (soporte solo): el segundo hueco ya no cabe en la fila
+       y empujaría lo siguiente; con uno basta para cerrarla. */
+    .grid > .inicio-1 + .hueco + .hueco { display: none; }
     /* Tarjeta: la foto en un recuadro redondeado y el texto debajo, fuera. */
     .card {
       display: flex;
