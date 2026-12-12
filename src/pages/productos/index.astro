@@ -83,10 +83,9 @@ type Celda = string | null | { centrar: number };
 // piden aparte, con el cliente de servidor, solo para cuentas aprobadas.
 const CAMPOS = 'id, nombre, slug, imagen_principal, marca, sku';
 
-// Termostato rotatorio KNX Linea (30571.B/C/G): con el soporte 2M 30603 delante.
-const COMUN_DE_OTRA_CATEGORIA: Record<string, string> = { '30571': '30603' };
-// Categoría ficticia de la rejilla: un soporte solo en una fila centrada.
-const SOPORTE_SOLO = 'soporte-solo';
+// Termostatos rotatorios KNX con su soporte 2M delante: Linea (30571.B/C/G)
+// con el 30603 y Arké (02972.B, 02972, 02972.M) con el 19603.
+const COMUN_DE_OTRA_CATEGORIA: Record<string, string> = { '30571': '30603', '02972': '19603' };
 
 let casillas: Casilla[] = [];
 let total = 0;
@@ -112,16 +111,6 @@ if (orden === 'recomendado' && !busqueda) {
       }
     }
   }
-  // El soporte Arké 19603 (de Arké · Accesorios), solo en una fila centrada al
-  // principio de KNX · Arké · Mecanismos: sirve para los mandos 01580-01583.
-  // No en KNX · Eikon · Mecanismos, que enseña los mismos mandos pero va con
-  // soporte Eikon.
-  const idKnxArke = idPorSlug.get('vimar-knx-arke');
-  const iKnxArke = categoriasSeleccionadas.includes('vimar-knx-arke') ? filas.findIndex((f) => f.categoria_id === idKnxArke) : -1;
-  if (iKnxArke >= 0) {
-    const { data: soporte } = await supabase.from('productos').select('id').eq('sku', '19603').eq('activo', true).maybeSingle();
-    if (soporte) filas.splice(iKnxArke, 0, { id: soporte.id, sku: '19603', categoria_id: SOPORTE_SOLO });
-  }
   // Mecanismos que van con un producto de otra categoría al principio de su
   // fila (aunque ese producto salga también en su sitio): referencia -> SKU.
   const extras = new Map<string, string>();
@@ -132,7 +121,7 @@ if (orden === 'recomendado' && !busqueda) {
   }
   const mecanismosRejilla = [
     ...['vimar-linea-mecanismos', 'vimar-linea-enchufes', 'vimar-linea-usb', 'vimar-linea-tomas-tv', 'vimar-linea-otros'],
-    'vimar-knx-linea',
+    'vimar-knx-linea', 'vimar-knx-arke-termostatos',
     ...['vimar-arke-mecanismos', 'vimar-arke-enchufes', 'vimar-arke-usb', 'vimar-arke-tomas-tv', 'vimar-arke-otros'],
   ].map((s) => idPorSlug.get(s));
   // El orden importa: montarRejilla distingue cada categoría por su posición.
@@ -141,7 +130,7 @@ if (orden === 'recomendado' && !busqueda) {
     'vimar-knx-eikon', 'vimar-knx-eikon-vintage', 'vimar-knx-eikon-flat-tondo',
     'vimar-arke-placas', 'vimar-arke-teclas', 'vimar-arke-tapas-ciegas',
     'vimar-knx-arke-teclas',
-  ].map((s) => idPorSlug.get(s)).concat(SOPORTE_SOLO);
+  ].map((s) => idPorSlug.get(s));
   const rejilla = montarRejilla(extras, filas, mecanismosRejilla, centradasRejilla);
   totalPaginas = Math.max(1, Math.ceil(rejilla.length / POR_PAGINA));
   const trozo = rejilla.slice((pagina - 1) * POR_PAGINA, pagina * POR_PAGINA);
@@ -223,7 +212,8 @@ function montarRejilla(
     '30582': '30580',
     '30583': '30580',
   };
-  const esArke = (sku: string) => /^19\d{3}/.test(sku);
+  // El termostato KNX Arké 02972 va con los colores de Arké (.B, gris, .M).
+  const esArke = (sku: string) => /^(19\d{3}|02972)/.test(sku);
   const familia = (sku: string) =>
     esArke(sku) ? sku.replace(/\.(0|B|M)$/, '')
     : MISMA_FILA[sku] ?? (/\.(.*[BCG]|R)$/.test(sku) ? sku.slice(0, -1).replace(/\.$/, '') : sku);
