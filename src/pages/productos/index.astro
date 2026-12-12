@@ -720,7 +720,7 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
       gap: 0.5rem;
       padding: 1.1rem 0;
       font-weight: 700;
-      font-size: 1.1rem;
+      font-size: 1.15rem;
       letter-spacing: -0.01em;
       cursor: pointer;
     }
@@ -761,8 +761,9 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
       align-items: center;
       gap: 0.5rem;
       padding: 0.7rem 0;
-      font-weight: 600;
-      font-size: 0.92rem;
+      font-weight: 400;
+      font-size: 0.95rem;
+      color: #444;
       cursor: pointer;
     }
     .filtro-bloque summary::-webkit-details-marker { display: none; }
@@ -781,7 +782,8 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
     .filtro-bloque .contador { min-width: 1.15rem; height: 1.15rem; font-size: 0.65rem; }
     /* Línea guía a la izquierda: todo lo de dentro pertenece a este bloque. */
     .filtro-bloque-cuerpo { margin: 0 0 0.7rem 0.2rem; padding: 0.1rem 0 0.1rem 0.9rem; border-left: 2px solid #ececec; }
-    .filtro-bloque[open] > summary { color: var(--color-text); }
+    .filtro-bloque > summary:hover { color: var(--color-text); }
+    .filtro-bloque[open] > summary { color: var(--color-text); font-weight: 600; }
     .filtro-seccion + .filtro-seccion { margin-top: 0.5rem; }
     .filtro-seccion-titulo {
       margin: 0.55rem 0 0.1rem;
@@ -827,7 +829,7 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
     }
     .check-item input:focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
     .check-item input:checked ~ .check-texto { font-weight: 600; color: var(--color-text); }
-    .check-todos { font-weight: 600; color: var(--color-text); font-size: 0.88rem; }
+    /* Solo va en negrita el primer nivel (y lo marcado). */
     /* Dentro de un bloque, el «Todo …» separado de las opciones por una línea
        fina (en el grupo ya la pone el primer bloque). */
     .filtro-bloque-cuerpo > .check-todos { position: relative; margin-bottom: 0.3rem; }
