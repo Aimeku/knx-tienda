@@ -1,0 +1,1281 @@
+[
+  {
+    "codigo": "01580",
+    "nombre": "Mando KNX 4 botones 2M",
+    "descripcion": "Dispositivo de mando para domótica con 4 pulsadores, estándar KNX, localización en la oscuridad por LEDs RGB con regulación de intensidad, de completar con medias teclas intercambiables de 1 o 2 módulos Eikon, Arké o Plana - 2 módulos",
+    "ruta": "Sistemas+productos smart / KNX / Componentes comunes / Dispositivos",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/vimar-01580-apparecchi-da-parete-sistemi-knx-comando-4-pulsanti-2m.78915.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/01580?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01580.78784.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01580.78785.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01580.92377.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01580.92378.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01580.78736.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01580.78737.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "27. KNX",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/01580_certificate-18066.102794.pdf"
+      },
+      {
+        "titulo": "46. UK PSTI compliance",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/ZAT01744.108577.00.pdf"
+      },
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      },
+      {
+        "titulo": "99. Directiva RAEE",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/IndicazioniRAEE2024.109839.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Multi operating device for bus system"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Width in number of modular spacings",
+        "valor": "2"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Other"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7024"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      },
+      {
+        "titulo": "With bus connection",
+        "valor": "Si"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352593527",
+    "embalajes": [
+      {
+        "ean": "8007352593527",
+        "cantidad": "1 NR",
+        "medidas": "6x5,4x5,2 [cm]",
+        "peso": "38,2 [g]"
+      },
+      {
+        "ean": "8007352633131",
+        "cantidad": "60 NR",
+        "medidas": "37,5x30x13,5 [cm]",
+        "peso": "2.606 [g]"
+      }
+    ],
+    "relacionados": [
+      "01588",
+      "01581",
+      "01582",
+      "01583",
+      "01585",
+      "01586",
+      "01587"
+    ],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/01580"
+  },
+  {
+    "codigo": "01581",
+    "nombre": "Mando KNX 4 botones+actuador 2M",
+    "descripcion": "Dispositivo de mando con 4 pulsadores y actuador con salida de relé NO 16 A 120-240 V~ 50/60 Hz, estándar KNX, localización en la oscuridad por LEDs RGB con regulación de intensidad, de completar con medias teclas intercambiables de 1 o 2 módulos Eikon, Arké o Plana - 2 módulos",
+    "ruta": "Sistemas+productos smart / KNX / Componentes comunes / Dispositivos",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/vimar-01581-apparecchi-da-parete-sistemi-knx-comando-4-pulsanti-attuatore-2m.78916.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/01581?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01581.79883.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01581.79884.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01581.82128.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01581.82129.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01581.78738.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01581.78739.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "27. KNX",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/01581_certificate-18069.108457.pdf"
+      },
+      {
+        "titulo": "46. UK PSTI compliance",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/ZAT01744.108577.00.pdf"
+      },
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      },
+      {
+        "titulo": "99. Directiva RAEE",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/IndicazioniRAEE2024.109839.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Multi operating device for bus system"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Width in number of modular spacings",
+        "valor": "2"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Other"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7024"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      },
+      {
+        "titulo": "With bus connection",
+        "valor": "Si"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352593541",
+    "embalajes": [
+      {
+        "ean": "8007352593541",
+        "cantidad": "1 NR",
+        "medidas": "6x5,4x5,2 [cm]",
+        "peso": "67,5 [g]"
+      },
+      {
+        "ean": "8007352633155",
+        "cantidad": "60 NR",
+        "medidas": "37,5x30x13,5 [cm]",
+        "peso": "4.539,6 [g]"
+      }
+    ],
+    "relacionados": [
+      "01580",
+      "01588",
+      "01582",
+      "01583",
+      "01585",
+      "01586",
+      "01587"
+    ],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/01581"
+  },
+  {
+    "codigo": "01582",
+    "nombre": "Mando KNX 4 botones+láminas persianas 2M",
+    "descripcion": "Dispositivo de mando para domótica con 4 pulsadores y actuador para 1 persianan con orientación de láminas con salida de relé de intercambio para motor cosφ 0,6 2 A 120-240 V~ 50/60 Hz, estándar KNX, localización en la oscuridad por LEDs RGB con regulación de intensidad, de completar con medias teclas intercambiables de 1 o 2 módulos Eikon, Arké o Plana - 2 módulos",
+    "ruta": "Sistemas+productos smart / KNX / Componentes comunes / Dispositivos",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/vimar-01582-apparecchi-da-parete-sistemi-knx-comando-4-pulsanti-tapparelle-lamelle-2m.78917.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/01582?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01582.78788.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01582.78789.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01582.82130.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01582.82131.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01582.78740.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01582.78741.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "27. KNX",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/01582_certificate-18070.108458.pdf"
+      },
+      {
+        "titulo": "46. UK PSTI compliance",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/ZAT01744.108577.00.pdf"
+      },
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      },
+      {
+        "titulo": "99. Directiva RAEE",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/IndicazioniRAEE2024.109839.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Multi operating device for bus system"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Width in number of modular spacings",
+        "valor": "2"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Other"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7024"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      },
+      {
+        "titulo": "With bus connection",
+        "valor": "Si"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352593565",
+    "embalajes": [
+      {
+        "ean": "8007352593565",
+        "cantidad": "1 NR",
+        "medidas": "6x5,4x5,2 [cm]",
+        "peso": "67 [g]"
+      },
+      {
+        "ean": "8007352633209",
+        "cantidad": "60 NR",
+        "medidas": "37,5x30x13,5 [cm]",
+        "peso": "4.508,4 [g]"
+      }
+    ],
+    "relacionados": [
+      "01580",
+      "01588",
+      "01581",
+      "01583",
+      "01585",
+      "01586",
+      "01587"
+    ],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/01582"
+  },
+  {
+    "codigo": "01583",
+    "nombre": "Mando KNX Secure 4 botones 2M",
+    "descripcion": "Dispositivo de mando de cuatro pulsadores, estándar KNX Secure, detección en la oscuridad por LED RGB con regulación de intensidad; sensor de temperatura integrado, se completa con dos medias teclas intercambiables de 1 o 2 módulos Eikon, Arké o Plana - 2 módulos",
+    "ruta": "Sistemas+productos smart / KNX / Componentes comunes / Dispositivos",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/01583-vimar-knx-comando-knx-secure-4-pulsanti-2m.108609.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/01583?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01583.108269.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01583.108270.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01583.108249.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01583.108250.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01583.108229.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01583.108230.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "46. UK PSTI compliance",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/P620.108919.pdf"
+      },
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      },
+      {
+        "titulo": "99. Directiva RAEE",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/IndicazioniRAEE2024.109839.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Multi operating device for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "None"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Mounting method",
+        "valor": "Flush-mounted"
+      },
+      {
+        "titulo": "Width in number of modular spacings",
+        "valor": "0"
+      },
+      {
+        "titulo": "Number of actuation points",
+        "valor": "4"
+      },
+      {
+        "titulo": "With display",
+        "valor": "No"
+      },
+      {
+        "titulo": "Status-LED",
+        "valor": "Si"
+      },
+      {
+        "titulo": "IR sensor",
+        "valor": "No"
+      },
+      {
+        "titulo": "Manual set point setting",
+        "valor": "No"
+      },
+      {
+        "titulo": "Presence button",
+        "valor": "Si"
+      },
+      {
+        "titulo": "With temperature controller",
+        "valor": "No"
+      },
+      {
+        "titulo": "With integrated DCF77 receiver",
+        "valor": "No"
+      },
+      {
+        "titulo": "With time switch clock",
+        "valor": "No"
+      },
+      {
+        "titulo": "With anti-theft/dismantling protection",
+        "valor": "No"
+      },
+      {
+        "titulo": "Central functional unit for senders/actuators",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Other"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7024"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      },
+      {
+        "titulo": "Degree of protection (IP)",
+        "valor": "IP20"
+      },
+      {
+        "titulo": "With bus connection",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Min. depth of built-in installation box",
+        "valor": "25,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352756038",
+    "embalajes": [
+      {
+        "ean": "8007352756038",
+        "cantidad": "1 NR",
+        "medidas": "6x5,4x5,2 [cm]",
+        "peso": "39,2 [g]"
+      },
+      {
+        "ean": "8007352756045",
+        "cantidad": "60 NR",
+        "medidas": "37,5x30x13,5 [cm]",
+        "peso": "2.660 [g]"
+      }
+    ],
+    "relacionados": [
+      "01580",
+      "01588",
+      "01581",
+      "01582",
+      "01585",
+      "01586",
+      "01587"
+    ],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/01583"
+  },
+  {
+    "codigo": "01585",
+    "nombre": "Mando KNX 6 botones 3M",
+    "descripcion": "Dispositivo de mando para domótica con 6 pulsadores, estándar KNX, localización en la oscuridad por LEDs RGB con regulación de intensidad, de completar con medias teclas intercambiables de 1 o 2 módulos Eikon, Arké o Plana - 2 módulos",
+    "ruta": "Sistemas+productos smart / KNX / Componentes comunes / Dispositivos",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/vimar-01585-apparecchi-da-parete-sistemi-knx-comando-6-pulsanti-3m.78918.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/01585?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01585.78790.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01585.78791.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01585.92379.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01585.92380.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01585.78742.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01585.78743.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "27. KNX",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/01585_certificate-18067.108459.pdf"
+      },
+      {
+        "titulo": "46. UK PSTI compliance",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/ZAT01744.108577.00.pdf"
+      },
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      },
+      {
+        "titulo": "99. Directiva RAEE",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/IndicazioniRAEE2024.109839.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Multi operating device for bus system"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Width in number of modular spacings",
+        "valor": "3"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Other"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7024"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      },
+      {
+        "titulo": "With bus connection",
+        "valor": "Si"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352593589",
+    "embalajes": [
+      {
+        "ean": "8007352593589",
+        "cantidad": "1 NR",
+        "medidas": "5,7x5,3x7,7 [cm]",
+        "peso": "54,2 [g]"
+      },
+      {
+        "ean": "8007352633216",
+        "cantidad": "70 NR",
+        "medidas": "39,5x30x17 [cm]",
+        "peso": "4.643,8 [g]"
+      }
+    ],
+    "relacionados": [
+      "01580",
+      "01588",
+      "01581",
+      "01582",
+      "01583",
+      "01586",
+      "01587"
+    ],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/01585"
+  },
+  {
+    "codigo": "01586",
+    "nombre": "Mando KNX 6 botones+actuador 3M",
+    "descripcion": "Dispositivo de mando para domótica con 6 pulsadores y actuador con salida de relé NO 16 A 120-240 V~ 50/60 Hz, estándar KNX, localización en la oscuridad por LEDs RGB con regulación de intensidad, de completar con medias teclas intercambiables de 1 o 2 módulos Eikon, Arké o Plana - 2 módulos",
+    "ruta": "Sistemas+productos smart / KNX / Componentes comunes / Dispositivos",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/vimar-01586-apparecchi-da-parete-sistemi-knx-comando-6-pulsanti-attuatore-3m.78919.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/01586?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01586.79885.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01586.79886.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01586.82134.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01586.82135.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01586.78744.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01586.78745.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "27. KNX",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/01586_certificate-18068.108460.pdf"
+      },
+      {
+        "titulo": "46. UK PSTI compliance",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/ZAT01744.108577.00.pdf"
+      },
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      },
+      {
+        "titulo": "99. Directiva RAEE",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/IndicazioniRAEE2024.109839.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Multi operating device for bus system"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Width in number of modular spacings",
+        "valor": "3"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Other"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7024"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      },
+      {
+        "titulo": "With bus connection",
+        "valor": "Si"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352593602",
+    "embalajes": [
+      {
+        "ean": "8007352593602",
+        "cantidad": "1 NR",
+        "medidas": "5,7x5,3x7,7 [cm]",
+        "peso": "78,6 [g]"
+      },
+      {
+        "ean": "8007352633230",
+        "cantidad": "70 NR",
+        "medidas": "39,5x30x17 [cm]",
+        "peso": "6.288,8 [g]"
+      }
+    ],
+    "relacionados": [
+      "01580",
+      "01588",
+      "01581",
+      "01582",
+      "01583",
+      "01585",
+      "01587"
+    ],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/01586"
+  },
+  {
+    "codigo": "01587",
+    "nombre": "Mando KNX 6 botones+láminas persianas 3M",
+    "descripcion": "Dispositivo de mando para domótica con 6 pulsadores y actuador para 1 persianan con orientación de láminas con salida de relé de intercambio para motor cosφ 0,6 2 A 120-240 V~ 50/60 Hz, estándar KNX, localización en la oscuridad por LEDs RGB con regulación de intensidad, de completar con medias teclas intercambiables de 1 o 2 módulos Eikon, Arké o Plana - 2 módulos",
+    "ruta": "Sistemas+productos smart / KNX / Componentes comunes / Dispositivos",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/vimar-01587-apparecchi-da-parete-sistemi-knx-comando-6-pulsanti-tapparelle-lamelle-3m.78920.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/01587?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01587.78794.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01587.78795.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01587.82136.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01587.82137.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01587.78746.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01587.78747.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "27. KNX",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/01587_certificate-18071.108461.pdf"
+      },
+      {
+        "titulo": "46. UK PSTI compliance",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/ZAT01744.108577.00.pdf"
+      },
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      },
+      {
+        "titulo": "99. Directiva RAEE",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/IndicazioniRAEE2024.109839.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Multi operating device for bus system"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Width in number of modular spacings",
+        "valor": "3"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Other"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7024"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      },
+      {
+        "titulo": "With bus connection",
+        "valor": "Si"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352593626",
+    "embalajes": [
+      {
+        "ean": "8007352593626",
+        "cantidad": "1 NR",
+        "medidas": "5,7x5,3x7,7 [cm]",
+        "peso": "77,8 [g]"
+      },
+      {
+        "ean": "8007352633261",
+        "cantidad": "70 NR",
+        "medidas": "39,5x30x17 [cm]",
+        "peso": "6.286 [g]"
+      }
+    ],
+    "relacionados": [
+      "01580",
+      "01588",
+      "01581",
+      "01582",
+      "01583",
+      "01585",
+      "01586"
+    ],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/01587"
+  },
+  {
+    "codigo": "01588",
+    "nombre": "Mando KNX Secure 6 botones 3M",
+    "descripcion": "Dispositivo de mando con seis pulsadores, estándar KNX, detección en la oscuridad por LED RGB con regulación de intensidad; se completa con medias teclas intercambiables de 1 o 2 módulos Eikon, Arké o Plana - 3 módulos",
+    "ruta": "Sistemas+productos smart / KNX / Componentes comunes / Dispositivos",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/01588-vimar-knx-comando-knx-secure-6-pulsanti-3m.108611.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/01588?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01588.108273.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_01588.108274.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01588.108253.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_01588.108254.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01588.108233.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_01588.108234.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "46. UK PSTI compliance",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/P620.108919.pdf"
+      },
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      },
+      {
+        "titulo": "99. Directiva RAEE",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/IndicazioniRAEE2024.109839.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Multi operating device for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "None"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Mounting method",
+        "valor": "Flush-mounted"
+      },
+      {
+        "titulo": "Width in number of modular spacings",
+        "valor": "0"
+      },
+      {
+        "titulo": "Number of actuation points",
+        "valor": "6"
+      },
+      {
+        "titulo": "With display",
+        "valor": "No"
+      },
+      {
+        "titulo": "Status-LED",
+        "valor": "Si"
+      },
+      {
+        "titulo": "IR sensor",
+        "valor": "No"
+      },
+      {
+        "titulo": "Manual set point setting",
+        "valor": "No"
+      },
+      {
+        "titulo": "Presence button",
+        "valor": "Si"
+      },
+      {
+        "titulo": "With temperature controller",
+        "valor": "No"
+      },
+      {
+        "titulo": "With integrated DCF77 receiver",
+        "valor": "No"
+      },
+      {
+        "titulo": "With time switch clock",
+        "valor": "No"
+      },
+      {
+        "titulo": "With anti-theft/dismantling protection",
+        "valor": "No"
+      },
+      {
+        "titulo": "Central functional unit for senders/actuators",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Other"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7024"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      },
+      {
+        "titulo": "Degree of protection (IP)",
+        "valor": "IP20"
+      },
+      {
+        "titulo": "With bus connection",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Min. depth of built-in installation box",
+        "valor": "25,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352756076",
+    "embalajes": [
+      {
+        "ean": "8007352756076",
+        "cantidad": "1 NR",
+        "medidas": "5,7x5,3x7,7 [cm]",
+        "peso": "50,6 [g]"
+      },
+      {
+        "ean": "8007352756083",
+        "cantidad": "70 NR",
+        "medidas": "39,5x30x17 [cm]",
+        "peso": "3.924 [g]"
+      }
+    ],
+    "relacionados": [
+      "01580",
+      "01581",
+      "01582",
+      "01583",
+      "01585",
+      "01586"
+    ],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/01588"
+  }
+]
