@@ -709,15 +709,19 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
     .filtros-cabecera h2 { font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted); margin: 0; }
     .cerrar-filtros { display: none; background: none; border: none; font-size: 1.8rem; line-height: 1; cursor: pointer; color: var(--color-text); }
 
-    .filtro-grupo { border-bottom: 1px solid var(--color-border); }
+    /* Jerarquía del filtro, de mayor a menor: grupo (Estándar, Smart Home,
+       Marca) > bloque (Vimar Linea, Vimar Arké, KNX, IoT) > sección (LINEA,
+       ARKÉ…) > opción. Cada nivel, más pequeño y más claro que el anterior. */
+    .filtro-grupo { border-bottom: 1px solid #dcdcdc; }
     .filtro-grupo > summary {
       list-style: none;
       display: flex;
       align-items: center;
       gap: 0.5rem;
-      padding: 0.95rem 0;
+      padding: 1.1rem 0;
       font-weight: 700;
-      font-size: 0.95rem;
+      font-size: 1.1rem;
+      letter-spacing: -0.01em;
       cursor: pointer;
     }
     .filtro-grupo > summary::-webkit-details-marker { display: none; }
@@ -725,15 +729,15 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
     .filtro-grupo > summary::after {
       content: '';
       margin-left: auto;
-      width: 8px;
-      height: 8px;
-      border-right: 2px solid var(--color-muted);
-      border-bottom: 2px solid var(--color-muted);
+      width: 9px;
+      height: 9px;
+      border-right: 2px solid var(--color-text);
+      border-bottom: 2px solid var(--color-text);
       transform: rotate(45deg) translateY(-3px);
       transition: transform 0.2s ease;
     }
     .filtro-grupo[open] > summary::after { transform: rotate(-135deg) translateY(-1px); }
-    .filtro-grupo > summary:hover::after { border-color: var(--color-text); }
+    .filtro-grupo > summary:hover::after { border-color: #000; }
     .contador {
       background: var(--color-text);
       color: #fff;
@@ -747,7 +751,7 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
       justify-content: center;
       padding: 0 0.35rem;
     }
-    .filtro-cuerpo { padding: 0 0.5rem 0.9rem; }
+    .filtro-cuerpo { padding: 0 0.5rem 1rem; }
     /* Desplegables dentro de un grupo (Vimar Linea, Vimar Arké, KNX, IoT). */
     .filtro-bloque { border-top: 1px solid #efefef; }
     .filtro-bloque:first-of-type { margin-top: 0.35rem; }
@@ -758,7 +762,7 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
       gap: 0.5rem;
       padding: 0.7rem 0;
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       cursor: pointer;
     }
     .filtro-bloque summary::-webkit-details-marker { display: none; }
@@ -775,11 +779,13 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
     .filtro-bloque[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
     .filtro-bloque summary:hover::after { border-color: var(--color-text); }
     .filtro-bloque .contador { min-width: 1.15rem; height: 1.15rem; font-size: 0.65rem; }
-    .filtro-bloque-cuerpo { padding: 0 0 0.6rem 0.75rem; }
+    /* Línea guía a la izquierda: todo lo de dentro pertenece a este bloque. */
+    .filtro-bloque-cuerpo { margin: 0 0 0.7rem 0.2rem; padding: 0.1rem 0 0.1rem 0.9rem; border-left: 2px solid #ececec; }
+    .filtro-bloque[open] > summary { color: var(--color-text); }
     .filtro-seccion + .filtro-seccion { margin-top: 0.5rem; }
     .filtro-seccion-titulo {
-      margin: 0.5rem 0 0.1rem;
-      font-size: 0.7rem;
+      margin: 0.55rem 0 0.1rem;
+      font-size: 0.66rem;
       font-weight: 700;
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -788,10 +794,10 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
     .check-item {
       display: flex;
       align-items: center;
-      gap: 0.65rem;
-      font-size: 0.92rem;
-      color: #333;
-      padding: 0.42rem 0.5rem;
+      gap: 0.6rem;
+      font-size: 0.86rem;
+      color: #555;
+      padding: 0.36rem 0.5rem;
       margin: 0 -0.5rem;
       border-radius: 8px;
       cursor: pointer;
@@ -803,13 +809,13 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
     .check-item input {
       appearance: none;
       -webkit-appearance: none;
-      flex: 0 0 18px;
-      width: 18px;
-      height: 18px;
+      flex: 0 0 16px;
+      width: 16px;
+      height: 16px;
       margin: 0;
-      border: 1.5px solid #b8b8b8;
-      border-radius: 5px;
-      background: #fff center / 12px no-repeat;
+      border: 1.5px solid #c2c2c2;
+      border-radius: 4px;
+      background: #fff center / 11px no-repeat;
       cursor: pointer;
       transition: background-color 0.15s ease, border-color 0.15s ease;
     }
@@ -821,7 +827,11 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
     }
     .check-item input:focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
     .check-item input:checked ~ .check-texto { font-weight: 600; color: var(--color-text); }
-    .check-todos { font-weight: 600; color: var(--color-text); }
+    .check-todos { font-weight: 600; color: var(--color-text); font-size: 0.88rem; }
+    /* Dentro de un bloque, el «Todo …» separado de las opciones por una línea
+       fina (en el grupo ya la pone el primer bloque). */
+    .filtro-bloque-cuerpo > .check-todos { position: relative; margin-bottom: 0.3rem; }
+    .filtro-bloque-cuerpo > .check-todos::after { content: ''; position: absolute; left: 0.5rem; right: 0.5rem; bottom: -0.15rem; border-bottom: 1px solid #f0f0f0; }
     .aplicar {
       margin-top: 1rem;
       width: 100%;
