@@ -48,9 +48,9 @@ const ORDEN_CATEGORIA = {
 // Arké: color = sufijo final. Sin sufijo es gris; .0 es el mecanismo sin tecla.
 // Orden: mecanismo, blanco, gris, Metal.
 const esArke = (codigo) => /^19\d{3}/.test(codigo) && !esTeclaKnxArke(codigo);
-// Teclas KNX de Arké (19841-19844 y R1984x): solo blanco (.B) y gris (sin
-// sufijo); aquí ".0" es el símbolo O, no el mecanismo.
-const esTeclaKnxArke = (codigo) => /^R?1984\d/.test(codigo);
+// Botones de Arké para los mandos KNX (By-me Plus 19751 y 19752): blanco (.B),
+// gris (sin sufijo) y Metal (.M); aquí ".0" son botones fijos, no el mecanismo.
+const esTeclaKnxArke = (codigo) => /^1975\d/.test(codigo);
 const colorArke = (codigo) => ({ 0: 0, B: 1, M: 3 })[codigo.match(/\.(0|B|M)$/)?.[1]] ?? 2;
 // Placas Arké: tamaño (2M, 4M, 6M, 8M) y después acabado en el orden de Vimar.
 const PLACAS_ARKE = { 19642: 1, 19643: 2, 19644: 3, 19669: 4 };
@@ -79,7 +79,7 @@ export function ordenProducto(codigo, slugCategoria, posicion) {
     const [familia] = codigo.split('.');
     return base + (PLACAS_ARKE[familia] ?? 9) * 1000 + posicion;
   }
-  if (esTeclaKnxArke(codigo)) return base + posicion * 4 + (codigo.endsWith('.B') ? 1 : 2);
+  if (esTeclaKnxArke(codigo)) return base + posicion * 4 + ({ B: 1, M: 3 }[codigo.match(/\.(B|M)$/)?.[1]] ?? 2);
   if (esArke(codigo)) return base + bloqueMecanismo(codigo, slugCategoria) * 10000 + posicion * 4 + colorArke(codigo);
 
   if (slugCategoria === 'vimar-linea-placas') {
@@ -141,7 +141,7 @@ function bloqueMecanismo(codigo, slugCategoria) {
 // Placas electrónicas Táctil (21662.xx): detrás del mando 21840 y antes de
 // las etiquetas (21846, 21847).
 export const familiaDe = (codigo) =>
-  esTeclaKnxArke(codigo) ? codigo.replace(/\.B$/, '')
+  esTeclaKnxArke(codigo) ? codigo.replace(/\.(B|M)$/, '')
   : esArke(codigo) ? codigo.replace(/\.(0|B|M)$/, '')
   : /^22751\.\d\d$/.test(codigo) ? '22751.0~'
   : /^21662\./.test(codigo) ? '21845~'

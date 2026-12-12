@@ -128,6 +128,7 @@ if (orden === 'recomendado' && !busqueda) {
     'vimar-linea-placas', 'vimar-linea-teclas', 'vimar-linea-tapas-ciegas',
     'vimar-knx-eikon', 'vimar-knx-eikon-vintage', 'vimar-knx-eikon-flat-tondo',
     'vimar-arke-placas', 'vimar-arke-teclas', 'vimar-arke-tapas-ciegas',
+    'vimar-knx-arke-teclas',
   ].map((s) => idPorSlug.get(s));
   const rejilla = montarRejilla(extras, filas, mecanismosRejilla, centradasRejilla);
   totalPaginas = Math.max(1, Math.ceil(rejilla.length / POR_PAGINA));
@@ -252,6 +253,8 @@ function montarRejilla(
       const clave = (sku: string) =>
         cat === idsCentradas[0] ? trioPlaca(sku)
         : cat === idsCentradas[6] ? sku.split('.')[0]
+        // Botones KNX Arké (19751.0, 19751.0.B, 19751.0.M): el .0 es parte de la referencia.
+        : cat === idsCentradas[9] ? sku.replace(/\.(B|M)$/, '')
         : cat === idsCentradas[4] ? (/^2267\d\./.test(sku) ? sinAcabado(sku) : sku.split('.')[0])
         : cat === idsCentradas[3] || cat === idsCentradas[5] ? eikonTeclas(sku)
         : familia(sku);

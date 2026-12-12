@@ -87,8 +87,8 @@ const SERIES = {
       Dispositivos: { slug: 'vimar-knx-arke', nombre: 'KNX · Mecanismos Arké y Eikon', orden: 109 },
     },
   },
-  // Teclas KNX de Arké (medias teclas para los mandos 01580-01583). Solo
-  // salen en KNX · Arké, no en KNX · Eikon.
+  // Botones de Arké para los mandos KNX 01580-01583 (By-me Plus · Arké ·
+  // Botones, 19751 y 19752). Solo salen en KNX · Arké, no en KNX · Eikon.
   'knx-arke-teclas': {
     serie: 'KNX',
     categorias: {
