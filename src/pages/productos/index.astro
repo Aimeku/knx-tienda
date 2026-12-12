@@ -28,7 +28,7 @@ const precioTarjeta = (p: { precio?: number | null; precio_oferta?: number | nul
     ? { importe: formatoPrecio(conDescuento(base, descuento.porcentaje)), antes: formatoPrecio(base) }
     : { importe: formatoPrecio(base) };
 };
-import { tiendaMenu, categorias as categoriasPlano, marcasBase, bloquesFiltro, nombreCorto, slugEnBaseDeDatos } from '../../lib/categorias';
+import { tiendaMenu, categorias as categoriasPlano, marcasBase, bloquesFiltro, nombreCorto, slugsEnBaseDeDatos } from '../../lib/categorias';
 
 const POR_PAGINA = 48;
 const params = Astro.url.searchParams;
@@ -55,8 +55,8 @@ const idPorSlug = new Map((categoriasDb ?? []).map((c) => [c.slug, c.id]));
 function consultaFiltrada(campos: string, opciones?: { count: 'exact' }, sin: { categoria?: boolean; marca?: boolean } = {}) {
   let consulta = supabase.from('productos').select(campos, opciones).eq('activo', true);
   if (categoriasSeleccionadas.length > 0 && !sin.categoria) {
-    // Algunas categorías de la tienda enseñan los productos de otra (mismosProductosQue).
-    const ids = [...new Set(categoriasSeleccionadas.map((slug) => idPorSlug.get(slugEnBaseDeDatos(slug))))].filter((id): id is string => Boolean(id));
+    // Algunas categorías de la tienda juntan o comparten categorías de la base de datos (categoriasDb).
+    const ids = [...new Set(categoriasSeleccionadas.flatMap((slug) => slugsEnBaseDeDatos(slug).map((s) => idPorSlug.get(s))))].filter((id): id is string => Boolean(id));
     // Si ninguna categoría existe todavía en la base de datos, no debe salir nada.
     consulta = ids.length > 0 ? consulta.in('categoria_id', ids) : consulta.eq('id', '00000000-0000-0000-0000-000000000000');
   }

@@ -1,0 +1,3152 @@
+[
+  {
+    "codigo": "19841.0.B",
+    "nombre": "Cuatro medias teclas 1M símbolo O blanco",
+    "descripcion": "Cuatro medias teclas intercambiables, 1 módulo, símbolo O, blanco",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19841_0_b-vimar-arke-bianca-quattro-mezzi-tasti-1m-simbolo-o-bianco.60098.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19841.0.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.72847.0.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.32721.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.69611.0.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.32703.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.66339.0.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.32685.0.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Character 0"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352457539",
+    "embalajes": [
+      {
+        "ean": "8007352457539",
+        "cantidad": "1 NR",
+        "medidas": "4,4x4,4x0,5 [cm]",
+        "peso": "5,4 [g]"
+      },
+      {
+        "ean": "8007352457546",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "63,4 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19841.0.B"
+  },
+  {
+    "codigo": "19841.1",
+    "nombre": "Cuatro medias teclas 1M símbolo I gris",
+    "descripcion": "Cuatro medias teclas intercambiables, 1 módulo, símbolo I, gris",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19841_1-vimar-arke-quattro-mezzi-tasti-1m-simbolo-i-grigio.60099.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19841.1?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.72848.1.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.32723.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.69612.1.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.32705.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.66340.1.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.32687.1.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Character 1"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352451827",
+    "embalajes": [
+      {
+        "ean": "8007352451827",
+        "cantidad": "1 NR",
+        "medidas": "4,4x4,4x0,5 [cm]",
+        "peso": "5,2 [g]"
+      },
+      {
+        "ean": "8007352451834",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "62,4 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19841.1"
+  },
+  {
+    "codigo": "19841.2",
+    "nombre": "Cuatro medias teclas 1M símbolos I/O gri",
+    "descripcion": "Cuatro medias teclas intercambiables, 1 módulo, símbolo I O, gris",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19841_2-vimar-arke-quattro-mezzi-tasti-1m-simb-i-o-grigio.60101.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19841.2?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.72849.2.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.32725.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.69613.2.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.32707.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.66341.2.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.32689.2.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Characters 0-1"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352451841",
+    "embalajes": [
+      {
+        "ean": "8007352451841",
+        "cantidad": "1 NR",
+        "medidas": "4,4x4,4x0,5 [cm]",
+        "peso": "5,2 [g]"
+      },
+      {
+        "ean": "8007352451858",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "62,4 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19841.2"
+  },
+  {
+    "codigo": "19841.2.B",
+    "nombre": "Cuatro medias teclas 1M símbolos I/O bla",
+    "descripcion": "Cuatro medias teclas intercambiables, 1 módulo, símbolo I O, blanco",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19841_2_b-vimar-arke-bianca-quattro-mezzi-tasti-1m-simb-i-o-bianco.60102.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19841.2.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.72849.2.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.32725.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.69613.2.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.32707.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.66341.2.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.32689.2.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Characters 0-1"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352457577",
+    "embalajes": [
+      {
+        "ean": "8007352457577",
+        "cantidad": "1 NR",
+        "medidas": "4,4x4,4x0,5 [cm]",
+        "peso": "5,4 [g]"
+      },
+      {
+        "ean": "8007352457584",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "63,8 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19841.2.B"
+  },
+  {
+    "codigo": "19841.3",
+    "nombre": "Cuatro medias teclas 1M símbolo flecha g",
+    "descripcion": "Cuatro medias teclas intercambiables, 1 módulo, símbolo flechas direccionales, gris",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19841_3-vimar-arke-quattro-mezzi-tasti-1m-freccia-grigio.60103.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19841.3?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.72851.3.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.32727.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.69615.3.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.32709.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.66343.3.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.32691.3.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Symbol arrows"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352451865",
+    "embalajes": [
+      {
+        "ean": "8007352451865",
+        "cantidad": "1 NR",
+        "medidas": "4,4x4,4x0,5 [cm]",
+        "peso": "5,3 [g]"
+      },
+      {
+        "ean": "8007352451872",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "62,5 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19841.3"
+  },
+  {
+    "codigo": "19841.3.B",
+    "nombre": "Cuatro medias teclas 1M símbolo flecha b",
+    "descripcion": "Cuatro medias teclas intercambiables, 1 módulo, símbolo flechas direccionales, blanco",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19841_3_b-vimar-arke-bianca-quattro-mezzi-tasti-1m-freccia-bianco.60104.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19841.3.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.72851.3.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.32727.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.69615.3.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.32709.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.66343.3.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.32691.3.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Symbol arrows"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352457591",
+    "embalajes": [
+      {
+        "ean": "8007352457591",
+        "cantidad": "1 NR",
+        "medidas": "4,4x4,4x0,5 [cm]",
+        "peso": "5,4 [g]"
+      },
+      {
+        "ean": "8007352457607",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "63,2 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19841.3.B"
+  },
+  {
+    "codigo": "19841.4",
+    "nombre": "Cuatro medias teclas 1M símbolo regul.gr",
+    "descripcion": "Cuatro medias teclas intercambiables, 1 módulo, símbolo regulación, gris",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19841_4-vimar-arke-quattro-mezzi-tasti-1m-regolazione-g.60105.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19841.4?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.72852.4.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.32729.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.69616.4.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.32711.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.66344.4.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.32693.4.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352451889",
+    "embalajes": [
+      {
+        "ean": "8007352451889",
+        "cantidad": "1 NR",
+        "medidas": "4,4x4,4x0,5 [cm]",
+        "peso": "5,2 [g]"
+      },
+      {
+        "ean": "8007352451896",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "62,2 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19841.4"
+  },
+  {
+    "codigo": "19841.4.B",
+    "nombre": "Cuatro medias teclas 1M símbolo regul.bl",
+    "descripcion": "Cuatro medias teclas intercambiables, 1 módulo, símbolo regulación, blanco",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19841_4_b-vimar-arke-bianca-quattro-mezzi-tasti-1m-regolazione-b.60106.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19841.4.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.72852.4.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19841.32729.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.69616.4.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19841.32711.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.66344.4.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19841.32693.4.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352457614",
+    "embalajes": [
+      {
+        "ean": "8007352457614",
+        "cantidad": "1 NR",
+        "medidas": "4,4x4,4x0,5 [cm]",
+        "peso": "5,4 [g]"
+      },
+      {
+        "ean": "8007352457621",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "64,2 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19841.4.B"
+  },
+  {
+    "codigo": "19842.0",
+    "nombre": "Dos medias teclas 2M símbolo O gris",
+    "descripcion": "Dos medias teclas intercambiables, 2 módulos, símbolo O, gris",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19842_0-vimar-arke-due-mezzi-tasti-2m-simbolo-o-grigio.60111.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19842.0?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19842.72856.0.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19842.30444.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19842.69621.0.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19842.30394.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19842.66348.0.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19842.30342.0.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Two-part button"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Character 0"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352451940",
+    "embalajes": [
+      {
+        "ean": "8007352451940",
+        "cantidad": "1 NR",
+        "medidas": "2,2x2,2x1 [cm]",
+        "peso": "4,8 [g]"
+      },
+      {
+        "ean": "8007352451957",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "60,4 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19842.0"
+  },
+  {
+    "codigo": "19842.0.B",
+    "nombre": "Dos medias teclas 2M símbolo O blanco",
+    "descripcion": "Dos medias teclas intercambiables, 2 módulos, símbolo O, blanco",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19842_0_b-vimar-arke-bianca-due-mezzi-tasti-2m-simbolo-o-bianco.60112.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19842.0.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19842.72856.0.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19842.30444.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19842.69621.0.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19842.30394.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19842.66348.0.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19842.30342.0.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Two-part button"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Character 0"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352457676",
+    "embalajes": [
+      {
+        "ean": "8007352457676",
+        "cantidad": "1 NR",
+        "medidas": "2,2x2,2x1 [cm]",
+        "peso": "5 [g]"
+      },
+      {
+        "ean": "8007352457683",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "61,6 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19842.0.B"
+  },
+  {
+    "codigo": "19842.1",
+    "nombre": "Dos medias teclas 2M símbolo I gris",
+    "descripcion": "Dos medias teclas intercambiables, 2 módulos, símbolo I, gris",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19842_1-vimar-arke-due-mezzi-tasti-2m-simbolo-i-grigio.60113.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19842.1?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19842.72857.1.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19842.30446.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19842.69623.1.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19842.30396.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19842.66350.1.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19842.30344.1.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Two-part button"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Character 1"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352451964",
+    "embalajes": [
+      {
+        "ean": "8007352451964",
+        "cantidad": "1 NR",
+        "medidas": "2,2x2,2x1 [cm]",
+        "peso": "4,9 [g]"
+      },
+      {
+        "ean": "8007352451971",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "60,2 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19842.1"
+  },
+  {
+    "codigo": "19842.1.B",
+    "nombre": "Dos medias teclas 2M símbolo I blanco",
+    "descripcion": "Dos medias teclas intercambiables, 2 módulos, símbolo I, blanco",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19842_1_b-vimar-arke-bianca-due-mezzi-tasti-2m-simbolo-i-bianco.60114.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19842.1.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19842.72857.1.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19842.30446.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19842.69623.1.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19842.30396.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19842.66350.1.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19842.30344.1.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Two-part button"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Character 1"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352457690",
+    "embalajes": [
+      {
+        "ean": "8007352457690",
+        "cantidad": "1 NR",
+        "medidas": "2,2x2,2x1 [cm]",
+        "peso": "4,9 [g]"
+      },
+      {
+        "ean": "8007352457706",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "60,2 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19842.1.B"
+  },
+  {
+    "codigo": "19842.2",
+    "nombre": "Dos medias teclas 2M símbolos I/O gris",
+    "descripcion": "Dos medias teclas intercambiables, 2 módulos, símbolo I O, gris",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19842_2-vimar-arke-due-mezzi-tasti-2m-simbolo-i-o-grigio.60115.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19842.2?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19842.72859.2.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19842.30448.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19842.69625.2.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19842.30398.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19842.66352.2.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19842.30346.2.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Two-part button"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Characters 0-1"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352451988",
+    "embalajes": [
+      {
+        "ean": "8007352451988",
+        "cantidad": "1 NR",
+        "medidas": "2,2x2,2x1 [cm]",
+        "peso": "4,8 [g]"
+      },
+      {
+        "ean": "8007352451995",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "60,3 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19842.2"
+  },
+  {
+    "codigo": "19842.2.B",
+    "nombre": "Dos medias teclas 2M símbolos I/O blanco",
+    "descripcion": "Dos medias teclas intercambiables, 2 módulos, símbolo I O, blanco",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19842_2_b-vimar-arke-bianca-due-mezzi-tasti-2m-simbolo-i-o-bianco.60116.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19842.2.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19842.72859.2.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19842.30448.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19842.69625.2.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19842.30398.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19842.66352.2.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19842.30346.2.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Two-part button"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Characters 0-1"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352457713",
+    "embalajes": [
+      {
+        "ean": "8007352457713",
+        "cantidad": "1 NR",
+        "medidas": "2,2x2,2x1 [cm]",
+        "peso": "4,8 [g]"
+      },
+      {
+        "ean": "8007352457720",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "60,3 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19842.2.B"
+  },
+  {
+    "codigo": "19842.4",
+    "nombre": "Dos medias teclas 2M símbolo regul.gris",
+    "descripcion": "Dos medias teclas intercambiables, 2 módulos, símbolo regulación, gris",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19842_4-vimar-arke-due-mezzi-tasti-2m-regolazione-grigio.60119.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19842.4?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19842.72862.4.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19842.30452.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19842.69628.4.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19842.30402.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19842.66355.4.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19842.30350.4.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Two-part button"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352452022",
+    "embalajes": [
+      {
+        "ean": "8007352452022",
+        "cantidad": "1 NR",
+        "medidas": "2,2x2,2x1 [cm]",
+        "peso": "4,9 [g]"
+      },
+      {
+        "ean": "8007352452039",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "60,5 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19842.4"
+  },
+  {
+    "codigo": "19843",
+    "nombre": "Cuatro medias teclas 1M s/símbolo gris",
+    "descripcion": "Cuatro medias teclas fijas intercambiables 1 módulo, sin símbolo, gris",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19843-vimar-arke-quattro-mezzi-tasti-fissi-1m-n-grigio.60124.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19843?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19843.72865.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19843.32670.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19843.69631.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19843.32664.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19843.66358.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19843.32658.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "None"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "960,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352452060",
+    "embalajes": [
+      {
+        "ean": "8007352452060",
+        "cantidad": "1 NR",
+        "medidas": "4,4x4,4x0,5 [cm]",
+        "peso": "5,6 [g]"
+      },
+      {
+        "ean": "8007352452077",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "65,1 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19843"
+  },
+  {
+    "codigo": "19843.B",
+    "nombre": "Cuatro medias teclas 1M s/símbolo blanco",
+    "descripcion": "Cuatro medias teclas fijas intercambiables 1 módulo, sin símbolo, blanco",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19843_b-vimar-arke-bianca-quattro-mezzi-tasti-fissi-1m-n-bianco.60125.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19843.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19843.72865.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19843.32670.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19843.69631.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19843.32664.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19843.66358.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19843.32658.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "None"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "960,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352457799",
+    "embalajes": [
+      {
+        "ean": "8007352457799",
+        "cantidad": "1 NR",
+        "medidas": "4,4x4,4x0,5 [cm]",
+        "peso": "5,6 [g]"
+      },
+      {
+        "ean": "8007352457805",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "65,1 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19843.B"
+  },
+  {
+    "codigo": "19844",
+    "nombre": "Dos medias teclas 2M s/símbolo gris",
+    "descripcion": "Dos medias teclas fijas intercambiables 2 módulos, sin símbolo, gris",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19844-vimar-arke-due-mezzi-tasti-fissi-2m-neutri-grigio.60126.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19844?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19844.72866.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19844.32672.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19844.69632.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19844.32666.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19844.66359.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19844.32660.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Two-part button"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "None"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "960,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352452084",
+    "embalajes": [
+      {
+        "ean": "8007352452084",
+        "cantidad": "1 NR",
+        "medidas": "4,5x2,2x1,8 [cm]",
+        "peso": "4,9 [g]"
+      },
+      {
+        "ean": "8007352452091",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "61 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19844"
+  },
+  {
+    "codigo": "19844.B",
+    "nombre": "Dos medias teclas 2M s/símbolo blanco",
+    "descripcion": "Dos medias teclas fijas intercambiables 2 módulos, sin símbolo, blanco",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19844_b-vimar-arke-bianca-due-mezzi-tasti-fissi-2m-neutri-bianco.60127.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19844.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19844.72866.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19844.32672.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19844.69632.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19844.32666.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19844.66359.png"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19844.32660.DXF"
+      }
+    ],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Two-part button"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "None"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "960,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352457812",
+    "embalajes": [
+      {
+        "ean": "8007352457812",
+        "cantidad": "1 NR",
+        "medidas": "4,5x2,2x1,8 [cm]",
+        "peso": "5,2 [g]"
+      },
+      {
+        "ean": "8007352457829",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "62,6 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19844.B"
+  },
+  {
+    "codigo": "R19841",
+    "nombre": "Cuatro medias teclas 1M s/símbolo gris",
+    "descripcion": "Recambio cuatro medias teclas intercambiables 1 módulo, neutras, gris",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/r19841-vimar-arke-quattro-mezzi-tasti-1m-neutri-grigio.84911.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/R19841?type=.pdf",
+    "dibujos": [],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "None"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352620230",
+    "embalajes": [
+      {
+        "ean": "8007352620230",
+        "cantidad": "1 NR",
+        "medidas": "4,4x4,4x0,5 [cm]",
+        "peso": "5,81 [g]"
+      },
+      {
+        "ean": "8007352618329",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "65,58 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/R19841"
+  },
+  {
+    "codigo": "R19841.B",
+    "nombre": "Cuatro medias teclas 1M s/símbolo blanco",
+    "descripcion": "Recambio cuatro medias teclas intercambiables 1 módulo, neutras, blanco",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/r19841_b-vimar-arke-bianca-quattro-mezzi-tasti-1m-neutri-bianco.84912.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/R19841.B?type=.pdf",
+    "dibujos": [],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "None"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352618664",
+    "embalajes": [
+      {
+        "ean": "8007352618664",
+        "cantidad": "1 NR",
+        "medidas": "4,4x4,4x0,5 [cm]",
+        "peso": "5,4 [g]"
+      },
+      {
+        "ean": "8007352618671",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "64,2 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/R19841.B"
+  },
+  {
+    "codigo": "R19842",
+    "nombre": "Dos medias teclas 2M s/símbolo gris",
+    "descripcion": "Recambio dos medias teclas intercambiables 2 módulos, neutras, gris",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/r16842-vimar-idea-due-mezzi-tasti-2m-neutri-grigio.84913.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/R19842?type=.pdf",
+    "dibujos": [],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Two-part button"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "None"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352619029",
+    "embalajes": [
+      {
+        "ean": "8007352619029",
+        "cantidad": "1 NR",
+        "medidas": "2,2x2,2x1 [cm]",
+        "peso": "4,8 [g]"
+      },
+      {
+        "ean": "8007352619036",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "60,2 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/R19842"
+  },
+  {
+    "codigo": "R19842.3",
+    "nombre": "Dos medias teclas 2M símbolo flecha gris",
+    "descripcion": "Recambio dos medias teclas intercambiables 2 módulos, símbolo flecha de dirección, gris",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/r19842_3-vimar-arke-due-mezzi-tasti-2m-simb-freccia-grigio.84914.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/R19842.3?type=.pdf",
+    "dibujos": [],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Two-part button"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Symbol arrows"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352619760",
+    "embalajes": [
+      {
+        "ean": "8007352619760",
+        "cantidad": "1 NR",
+        "medidas": "2,2x2,2x1 [cm]",
+        "peso": "4,8 [g]"
+      },
+      {
+        "ean": "8007352619777",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "60,7 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/R19842.3"
+  },
+  {
+    "codigo": "R19842.3.B",
+    "nombre": "Dos medias teclas 2M símbolo flecha blan",
+    "descripcion": "Recambio dos medias teclas intercambiables 2 módulos, símbolo flecha de dirección, blanco",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/r19842_3_b-vimar-arke-bianca-due-mezzi-tasti-2m-simb-freccia-bianco.84915.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/R19842.3.B?type=.pdf",
+    "dibujos": [],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Two-part button"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "Symbol arrows"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352619555",
+    "embalajes": [
+      {
+        "ean": "8007352619555",
+        "cantidad": "1 NR",
+        "medidas": "2,2x2,2x1 [cm]",
+        "peso": "4,8 [g]"
+      },
+      {
+        "ean": "8007352619562",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "60,7 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/R19842.3.B"
+  },
+  {
+    "codigo": "R19842.B",
+    "nombre": "Dos medias teclas 2M s/símbolo blanco",
+    "descripcion": "Recambio dos medias teclas intercambiables 2 módulos, neutras, blanco",
+    "ruta": "Sistemas+productos smart / KNX / ARKÉ / Botones",
+    "estado": "2 - Será eliminado",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/r19842_b-vimar-arke-bianca-due-mezzi-tasti-2m-neutri-bianco.84916.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/R19842.B?type=.pdf",
+    "dibujos": [],
+    "certificados": [],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Domestic switching devices"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Control element/cover plate for domestic switching devices"
+      },
+      {
+        "titulo": "Model",
+        "valor": "Two-part button"
+      },
+      {
+        "titulo": "Imprint/indication",
+        "valor": "None"
+      },
+      {
+        "titulo": "Utilization",
+        "valor": "Switch/push button"
+      },
+      {
+        "titulo": "Suitable for touch sensor connector for bus system",
+        "valor": "No"
+      },
+      {
+        "titulo": "Type of fastening",
+        "valor": "Clamp mounting"
+      },
+      {
+        "titulo": "Monitoring window/light outlet",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Halogen free",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "With label area",
+        "valor": "No"
+      },
+      {
+        "titulo": "With exchangeable lens/symbol",
+        "valor": "No"
+      },
+      {
+        "titulo": "Suitable for degree of protection (IP)",
+        "valor": "IP40"
+      },
+      {
+        "titulo": "Depth",
+        "valor": "530,00 mm"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352619630",
+    "embalajes": [
+      {
+        "ean": "8007352619630",
+        "cantidad": "1 NR",
+        "medidas": "2,2x2,2x1 [cm]",
+        "peso": "5 [g]"
+      },
+      {
+        "ean": "8007352619647",
+        "cantidad": "6 NR",
+        "medidas": "14,2x6,7x5,9 [cm]",
+        "peso": "61,2 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/R19842.B"
+  }
+]
