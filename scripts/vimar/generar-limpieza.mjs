@@ -25,7 +25,7 @@ const filas = [];
 const tapas = [];
 for (const f of fs.readdirSync(CARPETA).filter((f) => f.startsWith('parte-'))) {
   const t = fs.readFileSync(`${CARPETA}/${f}`, 'utf8');
-  for (const m of t.matchAll(/slug = '([^']+)'\),\s*\n\s*'([^']+)',[\s\S]*?'Vimar', 0, 0, true, (\d+),/g)) {
+  for (const m of t.matchAll(/slug = '([^']+)'\),\s*\n\s*'([^']+)',[\s\S]*?'Vimar', [\d.]+, 0, true, (\d+),/g)) {
     filas.push([m[2], +m[3]]);
     if (m[1] === 'vimar-linea-tapas-ciegas') tapas.push(m[2]);
   }

@@ -117,7 +117,18 @@ if (orden === 'recomendado' && !busqueda) {
     const { data: extra } = await supabase.from('productos').select('id').eq('sku', sku).eq('activo', true).maybeSingle();
     if (extra) extras.set(sku, extra.id);
   }
-  const rejilla = montarRejilla(extras, filas,[...['vimar-linea-mecanismos', 'vimar-linea-enchufes', 'vimar-linea-usb', 'vimar-linea-tomas-tv', 'vimar-linea-otros'].map((s) => idPorSlug.get(s)), idPorSlug.get('vimar-knx-linea')], [idPorSlug.get('vimar-linea-placas'), idPorSlug.get('vimar-linea-teclas'), idPorSlug.get('vimar-linea-tapas-ciegas'), idPorSlug.get('vimar-knx-eikon'), idPorSlug.get('vimar-knx-eikon-vintage'), idPorSlug.get('vimar-knx-eikon-flat-tondo')]);
+  const mecanismosRejilla = [
+    ...['vimar-linea-mecanismos', 'vimar-linea-enchufes', 'vimar-linea-usb', 'vimar-linea-tomas-tv', 'vimar-linea-otros'],
+    'vimar-knx-linea',
+    ...['vimar-arke-mecanismos', 'vimar-arke-enchufes', 'vimar-arke-usb', 'vimar-arke-tomas-tv', 'vimar-arke-otros'],
+  ].map((s) => idPorSlug.get(s));
+  // El orden importa: montarRejilla distingue cada categoría por su posición.
+  const centradasRejilla = [
+    'vimar-linea-placas', 'vimar-linea-teclas', 'vimar-linea-tapas-ciegas',
+    'vimar-knx-eikon', 'vimar-knx-eikon-vintage', 'vimar-knx-eikon-flat-tondo',
+    'vimar-arke-placas', 'vimar-arke-teclas', 'vimar-arke-tapas-ciegas',
+  ].map((s) => idPorSlug.get(s));
+  const rejilla = montarRejilla(extras, filas, mecanismosRejilla, centradasRejilla);
   totalPaginas = Math.max(1, Math.ceil(rejilla.length / POR_PAGINA));
   const trozo = rejilla.slice((pagina - 1) * POR_PAGINA, pagina * POR_PAGINA);
   const ids = [...new Set(trozo.filter((c): c is string => typeof c === 'string'))];
@@ -173,6 +184,9 @@ if (aprobado) {
 // un trío de acabados (30642.00/.01/.02 tecno blanco, cáñamo y negro;
 // .20/.21/.22; .40/.41/.42 Reflex; .60/.61/.62; .70.01/.71/.72).
 // Teclas y tapas ciegas: cada fila es una referencia en blanco, cáñamo y negro.
+// Arké (referencias 19xxx): mecanismo sin tecla (.0) + blanco (.B), gris (sin
+// sufijo) y Metal (.M); sin mecanismo, fila centrada de 3. Placas Arké: filas
+// centradas de 3 acabados, cada tamaño empieza fila.
 // El resto de categorías van seguidas, sin huecos.
 function montarRejilla(
   extras: Map<string, string>,
@@ -195,9 +209,12 @@ function montarRejilla(
     '30582': '30580',
     '30583': '30580',
   };
+  const esArke = (sku: string) => /^19\d{3}/.test(sku);
   const familia = (sku: string) =>
-    MISMA_FILA[sku] ?? (/\.(.*[BCG]|R)$/.test(sku) ? sku.slice(0, -1).replace(/\.$/, '') : sku);
-  const tieneColor = (sku: string) => familia(sku) !== sku;
+    esArke(sku) ? sku.replace(/\.(0|B|M)$/, '')
+    : MISMA_FILA[sku] ?? (/\.(.*[BCG]|R)$/.test(sku) ? sku.slice(0, -1).replace(/\.$/, '') : sku);
+  // En Arké el gris no lleva sufijo: el mecanismo sin tecla es el .0.
+  const tieneColor = (sku: string) => (esArke(sku) ? !sku.endsWith('.0') : familia(sku) !== sku);
   const comunDe = (fam: string) => {
     if (COMUN_ESPECIAL[fam]) return COMUN_ESPECIAL[fam];
     const m = fam.match(/^(\d{5})A(?:\.(.*))?$/);
@@ -233,6 +250,7 @@ function montarRejilla(
         : 'cabecera';
       const clave = (sku: string) =>
         cat === idsCentradas[0] ? trioPlaca(sku)
+        : cat === idsCentradas[6] ? sku.split('.')[0]
         : cat === idsCentradas[4] ? (/^2267\d\./.test(sku) ? sinAcabado(sku) : sku.split('.')[0])
         : cat === idsCentradas[3] || cat === idsCentradas[5] ? eikonTeclas(sku)
         : familia(sku);
