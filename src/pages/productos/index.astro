@@ -28,7 +28,7 @@ const precioTarjeta = (p: { precio?: number | null; precio_oferta?: number | nul
     ? { importe: formatoPrecio(conDescuento(base, descuento.porcentaje)), antes: formatoPrecio(base) }
     : { importe: formatoPrecio(base) };
 };
-import { tiendaMenu, categorias as categoriasPlano, marcasBase, seccionesDe } from '../../lib/categorias';
+import { tiendaMenu, categorias as categoriasPlano, marcasBase, bloquesFiltro, nombreCorto, slugEnBaseDeDatos } from '../../lib/categorias';
 
 const POR_PAGINA = 48;
 const params = Astro.url.searchParams;
@@ -55,7 +55,8 @@ const idPorSlug = new Map((categoriasDb ?? []).map((c) => [c.slug, c.id]));
 function consultaFiltrada(campos: string, opciones?: { count: 'exact' }, sin: { categoria?: boolean; marca?: boolean } = {}) {
   let consulta = supabase.from('productos').select(campos, opciones).eq('activo', true);
   if (categoriasSeleccionadas.length > 0 && !sin.categoria) {
-    const ids = categoriasSeleccionadas.map((slug) => idPorSlug.get(slug)).filter((id): id is string => Boolean(id));
+    // Algunas categorías de la tienda enseñan los productos de otra (mismosProductosQue).
+    const ids = [...new Set(categoriasSeleccionadas.map((slug) => idPorSlug.get(slugEnBaseDeDatos(slug))))].filter((id): id is string => Boolean(id));
     // Si ninguna categoría existe todavía en la base de datos, no debe salir nada.
     consulta = ids.length > 0 ? consulta.in('categoria_id', ids) : consulta.eq('id', '00000000-0000-0000-0000-000000000000');
   }
@@ -320,10 +321,17 @@ const textoTotal = total === 1 ? '1 producto' : `${total.toLocaleString('es-ES')
 const grupoCompleto = tiendaMenu.find(
   (g) => g.categorias.length === categoriasSeleccionadas.length && g.categorias.every((c) => categoriasSeleccionadas.includes(c.slug))
 );
+// Bloque del filtro (Vimar Linea, KNX…) marcado entero.
+const mismaSeleccion = (lista: { slug: string }[]) =>
+  lista.length === categoriasSeleccionadas.length && lista.every((c) => categoriasSeleccionadas.includes(c.slug));
+const bloqueCompleto = tiendaMenu
+  .flatMap((g) => bloquesFiltro(g).map((b) => ({ grupo: g, b })))
+  .find(({ b }) => mismaSeleccion(b.secciones.flatMap((s) => s.categorias)));
 let titulo = 'Catálogo de productos';
 if (busqueda) titulo = `Resultados para «${busqueda}»`;
 else if (categoriasSeleccionadas.length === 1) titulo = nombreCategoria(categoriasSeleccionadas[0]);
 else if (grupoCompleto) titulo = grupoCompleto.titulo;
+else if (bloqueCompleto) titulo = bloqueCompleto.b.titulo.startsWith('Vimar') ? bloqueCompleto.b.titulo : `${bloqueCompleto.grupo.titulo} · ${bloqueCompleto.b.titulo}`;
 else if (categoriasSeleccionadas.length === 0 && marcasSeleccionadas.length === 1) titulo = `Productos ${marcasSeleccionadas[0]}`;
 
 // Etiquetas de filtros activos (cada una enlaza a la misma búsqueda sin ese filtro).
@@ -357,10 +365,12 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
         {orden !== 'recomendado' && <input type="hidden" name="orden" value={orden} />}
 
         {tiendaMenu.map((grupo) => {
-          const seleccionadas = grupo.categorias.filter((c) => categoriasSeleccionadas.includes(c.slug)).length;
-          const todas = seleccionadas === grupo.categorias.length;
+          const marcadas = (lista: { slug: string }[]) => lista.filter((c) => categoriasSeleccionadas.includes(c.slug)).length;
+          const seleccionadas = marcadas(grupo.categorias);
           // Cerradas por defecto (abierta si tiene algo marcado). Lo que el
           // cliente abre o cierra se recuerda mientras navega (ver script).
+          // Dentro de cada grupo, un desplegable por bloque (Vimar Linea,
+          // Vimar Arké / KNX, IoT), cada uno con su «Todo».
           return (
             <details class="filtro-grupo" open={seleccionadas > 0} data-filtro={grupo.titulo}>
               <summary>
@@ -369,20 +379,38 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
               </summary>
               <div class="filtro-cuerpo">
                 <label class="check-item check-todos">
-                  <input type="checkbox" class="grupo-checkbox" checked={todas} />
-                  <span class="check-texto">Todo</span>
+                  <input type="checkbox" class="todo-checkbox" checked={seleccionadas === grupo.categorias.length} />
+                  <span class="check-texto">Todo {grupo.titulo}</span>
                 </label>
-                {seccionesDe(grupo).map((s) => (
-                  <div class="filtro-seccion">
-                    {s.seccion && <p class="filtro-seccion-titulo">{s.seccion}</p>}
-                    {s.categorias.map((c) => (
-                      <label class="check-item">
-                        <input type="checkbox" name="categoria" value={c.slug} checked={categoriasSeleccionadas.includes(c.slug)} />
-                        <span class="check-texto">{c.nombre}</span>
-                      </label>
-                    ))}
-                  </div>
-                ))}
+                {bloquesFiltro(grupo).map((b) => {
+                  const lista = b.secciones.flatMap((s) => s.categorias);
+                  const enBloque = marcadas(lista);
+                  return (
+                    <details class="filtro-bloque" open={enBloque > 0} data-filtro={`${grupo.titulo}/${b.titulo}`}>
+                      <summary>
+                        <span>{b.titulo}</span>
+                        {enBloque > 0 && <span class="contador">{enBloque}</span>}
+                      </summary>
+                      <div class="filtro-bloque-cuerpo">
+                        <label class="check-item check-todos">
+                          <input type="checkbox" class="todo-checkbox" checked={enBloque === lista.length} />
+                          <span class="check-texto">Todo {nombreCorto(b.titulo)}</span>
+                        </label>
+                        {b.secciones.map((s) => (
+                          <div class="filtro-seccion">
+                            {s.titulo && <p class="filtro-seccion-titulo">{s.titulo}</p>}
+                            {s.categorias.map((c) => (
+                              <label class="check-item">
+                                <input type="checkbox" name="categoria" value={c.slug} checked={categoriasSeleccionadas.includes(c.slug)} />
+                                <span class="check-texto">{c.nombre}</span>
+                              </label>
+                            ))}
+                          </div>
+                        ))}
+                      </div>
+                    </details>
+                  );
+                })}
               </div>
             </details>
           );
@@ -602,11 +630,12 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
     // Casillas del panel (delegado en el formulario: su contenido se renueva).
     form?.addEventListener('change', (e) => {
       const input = e.target as HTMLInputElement;
-      if (input.classList.contains('grupo-checkbox')) {
-        // "Todo" marca o desmarca todas las categorías del grupo.
-        input.closest('.filtro-grupo')?.querySelectorAll<HTMLInputElement>('input[name="categoria"]').forEach((h) => { h.checked = input.checked; });
+      if (input.classList.contains('todo-checkbox')) {
+        // "Todo …" marca o desmarca todas las categorías de su desplegable
+        // (el grupo entero o solo su bloque: Linea, Arké, KNX, IoT).
+        input.closest('details')?.querySelectorAll<HTMLInputElement>('input[name="categoria"]').forEach((h) => { h.checked = input.checked; });
       }
-      if (input.name === 'categoria' || input.name === 'marca' || input.classList.contains('grupo-checkbox')) {
+      if (input.name === 'categoria' || input.name === 'marca' || input.classList.contains('todo-checkbox')) {
         cargar(urlFiltros());
       }
     });
@@ -676,7 +705,7 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
     .cerrar-filtros { display: none; background: none; border: none; font-size: 1.8rem; line-height: 1; cursor: pointer; color: var(--color-text); }
 
     .filtro-grupo { border-bottom: 1px solid var(--color-border); }
-    .filtro-grupo summary {
+    .filtro-grupo > summary {
       list-style: none;
       display: flex;
       align-items: center;
@@ -686,9 +715,9 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
       font-size: 0.95rem;
       cursor: pointer;
     }
-    .filtro-grupo summary::-webkit-details-marker { display: none; }
+    .filtro-grupo > summary::-webkit-details-marker { display: none; }
     /* Flecha que gira al abrir/cerrar la sección. */
-    .filtro-grupo summary::after {
+    .filtro-grupo > summary::after {
       content: '';
       margin-left: auto;
       width: 8px;
@@ -698,8 +727,8 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
       transform: rotate(45deg) translateY(-3px);
       transition: transform 0.2s ease;
     }
-    .filtro-grupo[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
-    .filtro-grupo summary:hover::after { border-color: var(--color-text); }
+    .filtro-grupo[open] > summary::after { transform: rotate(-135deg) translateY(-1px); }
+    .filtro-grupo > summary:hover::after { border-color: var(--color-text); }
     .contador {
       background: var(--color-text);
       color: #fff;
@@ -714,6 +743,34 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
       padding: 0 0.35rem;
     }
     .filtro-cuerpo { padding: 0 0.5rem 0.9rem; }
+    /* Desplegables dentro de un grupo (Vimar Linea, Vimar Arké, KNX, IoT). */
+    .filtro-bloque { border-top: 1px solid #efefef; }
+    .filtro-bloque:first-of-type { margin-top: 0.35rem; }
+    .filtro-bloque summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.7rem 0;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .filtro-bloque summary::-webkit-details-marker { display: none; }
+    .filtro-bloque summary::after {
+      content: '';
+      margin-left: auto;
+      width: 6px;
+      height: 6px;
+      border-right: 1.5px solid var(--color-muted);
+      border-bottom: 1.5px solid var(--color-muted);
+      transform: rotate(45deg) translateY(-2px);
+      transition: transform 0.2s ease;
+    }
+    .filtro-bloque[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+    .filtro-bloque summary:hover::after { border-color: var(--color-text); }
+    .filtro-bloque .contador { min-width: 1.15rem; height: 1.15rem; font-size: 0.65rem; }
+    .filtro-bloque-cuerpo { padding: 0 0 0.6rem 0.75rem; }
     .filtro-seccion + .filtro-seccion { margin-top: 0.5rem; }
     .filtro-seccion-titulo {
       margin: 0.5rem 0 0.1rem;

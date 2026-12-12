@@ -7,12 +7,17 @@
 //            Las categorías con la misma sección deben ir seguidas.
 // - visible: false oculta el grupo o la categoría del menú y de los filtros
 //            (ej. mientras no tenga productos). Por defecto es visible.
+// - mismosProductosQue: slug de otra categoría de la tienda cuyos productos
+//            enseña esta (el mismo producto sale en dos sitios del menú).
+// - Secciones "Sistema · Serie" (ej. "KNX · Linea"): en el filtro se agrupan
+//   por sistema (KNX, IoT) en desplegables.
 
 export interface CategoriaTienda {
   nombre: string;
   slug: string;
   seccion?: string;
   visible?: boolean;
+  mismosProductosQue?: string;
 }
 
 export interface GrupoTienda {
@@ -58,9 +63,12 @@ export const tiendaCompleta: GrupoTienda[] = [
       // (visible: false) no salen en el menú ni en los filtros.
       // KNX
       { nombre: 'Mecanismos', slug: 'vimar-knx-linea', seccion: 'KNX · Linea' },
+      // Mandos KNX 01580-01583: valen para Arké y para Eikon, así que salen en las dos.
+      { nombre: 'Mecanismos', slug: 'vimar-knx-arke', seccion: 'KNX · Arké' },
       { nombre: 'Táctil', slug: 'vimar-knx-eikon', seccion: 'KNX · Eikon' },
       { nombre: 'Vintage', slug: 'vimar-knx-eikon-vintage', seccion: 'KNX · Eikon' },
       { nombre: 'Flat / Tondo', slug: 'vimar-knx-eikon-flat-tondo', seccion: 'KNX · Eikon' },
+      { nombre: 'Mecanismos', slug: 'vimar-knx-eikon-mecanismos', seccion: 'KNX · Eikon', mismosProductosQue: 'vimar-knx-arke' },
       { nombre: 'Aparatos DIN y módulos', slug: 'vimar-knx-din', seccion: 'KNX · Componentes comunes' },
       { nombre: 'Mandos y termostatos', slug: 'vimar-knx-dispositivos', seccion: 'KNX · Componentes comunes', visible: false }, // sin productos por ahora
       { nombre: 'Software', slug: 'vimar-knx-software', seccion: 'KNX · Componentes comunes', visible: false }, // sin productos por ahora
@@ -114,6 +122,32 @@ export const categorias = tiendaCompleta.flatMap((g) => g.categorias);
 // para volver a mostrar otras, añádelas aquí (ej. 'Interra', 'Sonos').
 export const marcasBase = ['Vimar'];
 
+// Categoría de la base de datos de la que salen los productos de una categoría
+// de la tienda (normalmente ella misma).
+const porSlug = new Map(tiendaCompleta.flatMap((g) => g.categorias).map((c) => [c.slug, c]));
+export const slugEnBaseDeDatos = (slug: string) => porSlug.get(slug)?.mismosProductosQue ?? slug;
+
+// Filtro: secciones agrupadas por sistema. "KNX · Linea" va dentro de "KNX"
+// con el título "Linea"; "Vimar Linea" no tiene sistema y es su propio bloque.
+export interface BloqueFiltro {
+  titulo: string;
+  secciones: { titulo?: string; categorias: CategoriaTienda[] }[];
+}
+export function bloquesFiltro(grupo: GrupoTienda): BloqueFiltro[] {
+  const bloques: BloqueFiltro[] = [];
+  for (const s of seccionesDe(grupo)) {
+    const [sistema, serie] = s.seccion?.includes(' · ') ? s.seccion.split(' · ') : [s.seccion, undefined];
+    const titulo = sistema ?? grupo.titulo;
+    const ultimo = bloques[bloques.length - 1];
+    const bloque = ultimo && ultimo.titulo === titulo ? ultimo : (bloques.push({ titulo, secciones: [] }), bloques[bloques.length - 1]);
+    bloque.secciones.push({ titulo: serie, categorias: s.categorias });
+  }
+  return bloques;
+}
+
+// Nombre corto de un bloque para "Todo …": "Vimar Linea" -> "Linea".
+export const nombreCorto = (titulo: string) => titulo.replace(/^Vimar /, '');
+
 // Agrupa las categorías de un grupo por sección, respetando el orden.
 export function seccionesDe(grupo: GrupoTienda): { seccion?: string; categorias: CategoriaTienda[] }[] {
   const salida: { seccion?: string; categorias: CategoriaTienda[] }[] = [];
@@ -131,6 +165,7 @@ export const destacadosSeccion: Record<string, { foto: string; texto: string }> 
   'Vimar Linea': { foto: '/productos/vimar/30643-01-400.webp', texto: 'Mecanismos, placas y teclas de diseño' },
   'Vimar Arké': { foto: '/productos/vimar/19642-08-400.webp', texto: 'Mecanismos en blanco, gris y Metal, y placas en muchos acabados' },
   'KNX · Linea': { foto: '/productos/vimar/30580-400.webp', texto: 'Mandos y teclas KNX para la serie Linea' },
+  'KNX · Arké': { foto: '/productos/vimar/01580-400.webp', texto: 'Mandos KNX para las series Arké y Eikon' },
   'KNX · Eikon': { foto: '/productos/vimar/22692-rn-82-400.webp', texto: 'Táctil, Vintage, Flat y Tondo' },
   'KNX · Componentes comunes': { foto: '/productos/vimar/01500-2-400.webp', texto: 'Aparatos DIN y módulos KNX' },
   'IoT · Linea': { foto: '/productos/vimar/30807-b-400.webp', texto: 'Mecanismos conectados IoT para la serie Linea' },

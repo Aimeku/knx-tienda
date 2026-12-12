@@ -21,6 +21,7 @@ const ORDEN_CATEGORIA = {
   'vimar-linea-tapas-ciegas': 4,
   'vimar-linea-accesorios': 5,
   'vimar-knx-linea': 6,
+  'vimar-knx-arke': 6.5, // mandos KNX para Arké y Eikon
   'vimar-knx-eikon': 7,
   'vimar-knx-eikon-vintage': 8,
   'vimar-knx-eikon-flat-tondo': 9,

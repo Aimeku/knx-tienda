@@ -6,6 +6,7 @@
 //   node scripts/vimar/generar-sql.mjs data/vimar/linea-knx.json sql/seeds/vimar-linea-knx knx (Smart Home KNX)
 //   node scripts/vimar/generar-sql.mjs data/vimar/linea-knx-mecanismos.json sql/seeds/vimar-knx-mecanismos knx-linea
 //   node scripts/vimar/generar-sql.mjs data/vimar/arke.json sql/seeds/vimar-arke arke                (Arké estándar)
+//   node scripts/vimar/generar-sql.mjs data/vimar/knx-arke-eikon.json sql/seeds/vimar-knx-arke knx-arke-eikon
 //
 // - Crea las categorías de la serie si no existen.
 // - Requiere la columna productos.orden (sql/006_orden_productos.sql).
@@ -75,6 +76,14 @@ const SERIES = {
       Dispositivos: { slug: 'vimar-knx-linea', nombre: 'KNX · Mecanismos Linea', orden: 109 },
       // Medias teclas 31480 para los mandos 30580-30583 (están en By-me Plus en Vimar).
       Botones: { slug: 'vimar-knx-linea', nombre: 'KNX · Mecanismos Linea', orden: 109 },
+    },
+  },
+  // Mandos KNX de Componentes comunes (01580-01583; los de 3 módulos 01585-01588 van excluidos), para teclas Arké y Eikon.
+  // En la tienda salen en KNX · Arké y también en KNX · Eikon (misma categoría).
+  'knx-arke-eikon': {
+    serie: 'KNX',
+    categorias: {
+      Dispositivos: { slug: 'vimar-knx-arke', nombre: 'KNX · Mecanismos Arké y Eikon', orden: 109 },
     },
   },
   'knx-eikon': {
