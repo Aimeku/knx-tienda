@@ -28,7 +28,7 @@ const precioTarjeta = (p: { precio?: number | null; precio_oferta?: number | nul
     ? { importe: formatoPrecio(conDescuento(base, descuento.porcentaje)), antes: formatoPrecio(base) }
     : { importe: formatoPrecio(base) };
 };
-import { tiendaMenu, categorias as categoriasPlano, marcasBase, bloquesFiltro, nombreCorto, slugEnBaseDeDatos } from '../../lib/categorias';
+import { tiendaMenu, categorias as categoriasPlano, marcasBase, bloquesFiltro, nombreCorto, slugsEnBaseDeDatos } from '../../lib/categorias';
 
 const POR_PAGINA = 48;
 const params = Astro.url.searchParams;
@@ -55,8 +55,8 @@ const idPorSlug = new Map((categoriasDb ?? []).map((c) => [c.slug, c.id]));
 function consultaFiltrada(campos: string, opciones?: { count: 'exact' }, sin: { categoria?: boolean; marca?: boolean } = {}) {
   let consulta = supabase.from('productos').select(campos, opciones).eq('activo', true);
   if (categoriasSeleccionadas.length > 0 && !sin.categoria) {
-    // Algunas categorías de la tienda enseñan los productos de otra (mismosProductosQue).
-    const ids = [...new Set(categoriasSeleccionadas.map((slug) => idPorSlug.get(slugEnBaseDeDatos(slug))))].filter((id): id is string => Boolean(id));
+    // Algunas categorías de la tienda juntan o comparten categorías de la base de datos (categoriasDb).
+    const ids = [...new Set(categoriasSeleccionadas.flatMap((slug) => slugsEnBaseDeDatos(slug).map((s) => idPorSlug.get(s))))].filter((id): id is string => Boolean(id));
     // Si ninguna categoría existe todavía en la base de datos, no debe salir nada.
     consulta = ids.length > 0 ? consulta.in('categoria_id', ids) : consulta.eq('id', '00000000-0000-0000-0000-000000000000');
   }
@@ -128,6 +128,7 @@ if (orden === 'recomendado' && !busqueda) {
     'vimar-linea-placas', 'vimar-linea-teclas', 'vimar-linea-tapas-ciegas',
     'vimar-knx-eikon', 'vimar-knx-eikon-vintage', 'vimar-knx-eikon-flat-tondo',
     'vimar-arke-placas', 'vimar-arke-teclas', 'vimar-arke-tapas-ciegas',
+    'vimar-knx-arke-teclas',
   ].map((s) => idPorSlug.get(s));
   const rejilla = montarRejilla(extras, filas, mecanismosRejilla, centradasRejilla);
   totalPaginas = Math.max(1, Math.ceil(rejilla.length / POR_PAGINA));
@@ -252,6 +253,8 @@ function montarRejilla(
       const clave = (sku: string) =>
         cat === idsCentradas[0] ? trioPlaca(sku)
         : cat === idsCentradas[6] ? sku.split('.')[0]
+        // Botones KNX Arké (19751.0, 19751.0.B, 19751.0.M): el .0 es parte de la referencia.
+        : cat === idsCentradas[9] ? sku.replace(/\.(B|M)$/, '')
         : cat === idsCentradas[4] ? (/^2267\d\./.test(sku) ? sinAcabado(sku) : sku.split('.')[0])
         : cat === idsCentradas[3] || cat === idsCentradas[5] ? eikonTeclas(sku)
         : familia(sku);

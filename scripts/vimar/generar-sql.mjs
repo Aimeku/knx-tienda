@@ -7,6 +7,7 @@
 //   node scripts/vimar/generar-sql.mjs data/vimar/linea-knx-mecanismos.json sql/seeds/vimar-knx-mecanismos knx-linea
 //   node scripts/vimar/generar-sql.mjs data/vimar/arke.json sql/seeds/vimar-arke arke                (Arké estándar)
 //   node scripts/vimar/generar-sql.mjs data/vimar/knx-arke-eikon.json sql/seeds/vimar-knx-arke knx-arke-eikon
+//   node scripts/vimar/generar-sql.mjs data/vimar/knx-arke-teclas.json sql/seeds/vimar-knx-arke-teclas knx-arke-teclas
 //
 // - Crea las categorías de la serie si no existen.
 // - Requiere la columna productos.orden (sql/006_orden_productos.sql).
@@ -84,6 +85,14 @@ const SERIES = {
     serie: 'KNX',
     categorias: {
       Dispositivos: { slug: 'vimar-knx-arke', nombre: 'KNX · Mecanismos Arké y Eikon', orden: 109 },
+    },
+  },
+  // Botones de Arké para los mandos KNX 01580-01583 (By-me Plus · Arké ·
+  // Botones, 19751 y 19752). Solo salen en KNX · Arké, no en KNX · Eikon.
+  'knx-arke-teclas': {
+    serie: 'KNX',
+    categorias: {
+      Botones: { slug: 'vimar-knx-arke-teclas', nombre: 'KNX · Teclas Arké', orden: 109 },
     },
   },
   'knx-eikon': {

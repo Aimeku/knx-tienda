@@ -1,0 +1,5649 @@
+[
+  {
+    "codigo": "19751",
+    "nombre": "2 botones medios 1M sin símb.pers.gris",
+    "descripcion": "Dos medias teclas intercambiables neutros de personalizar, 1 módulo, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751-vimar-arke-due-mezzi-tasti-neutri-personalizzabili-1m-grigio.79404.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79347.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79348.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79303.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79304.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79259.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79260.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591585",
+    "embalajes": [
+      {
+        "ean": "8007352591585",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,3 [g]"
+      },
+      {
+        "ean": "8007352591592",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "97,2 [g]"
+      }
+    ],
+    "relacionados": [
+      "01480",
+      "01482",
+      "01480.TR",
+      "01481",
+      "01485.TR",
+      "01485",
+      "01486",
+      "01487",
+      "01488",
+      "01489"
+    ],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751"
+  },
+  {
+    "codigo": "19751.0",
+    "nombre": "2 botones medios 1M fijados gris",
+    "descripcion": "Dos medias teclas intercambiables neutros, 1 módulo, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_0-vimar-arke-due-mezzi-tasti-neutro-fissi-1m-grigio.78665.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.0?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79349.0.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79350.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79305.0.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79306.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79261.0.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79262.0.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591707",
+    "embalajes": [
+      {
+        "ean": "8007352591707",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,4 [g]"
+      },
+      {
+        "ean": "8007352591714",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "102 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.0"
+  },
+  {
+    "codigo": "19751.0.B",
+    "nombre": "2 botones medios 1M fijados blanco",
+    "descripcion": "Dos medias teclas intercambiables neutros, 1 módulo, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_0_b-vimar-arke-bianca-due-mezzi-tasti-fissi-neutri-1m-bianco.78666.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.0.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79349.0.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79350.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79305.0.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79306.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79261.0.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79262.0.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591905",
+    "embalajes": [
+      {
+        "ean": "8007352591905",
+        "cantidad": "1 NR",
+        "medidas": "6,5x4x1 [cm]",
+        "peso": "3,5 [g]"
+      },
+      {
+        "ean": "8007352591912",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "105,4 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.0.B"
+  },
+  {
+    "codigo": "19751.0.M",
+    "nombre": "2 botones medios 1M fijados Metal",
+    "descripcion": "Dos medias teclas intercambiables neutros, 1 módulo, Metal",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_0_m-vimar-arke-due-mezzi-tasti-neutro-fissi-1m-metal.80862.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.0.M?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79349.0.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79350.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79305.0.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79306.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79261.0.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79262.0.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Lacquered"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Aluminium"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9007"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352601499",
+    "embalajes": [
+      {
+        "ean": "8007352601499",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,3 [g]"
+      },
+      {
+        "ean": "8007352606807",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "101,6 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.0.M"
+  },
+  {
+    "codigo": "19751.1",
+    "nombre": "2 botones medios 1M símb. ON/OFF gris",
+    "descripcion": "Dos medias teclas intercambiables, símbolos ON y OFF, 1 módulo, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_1-vimar-arke-due-mezzi-tasti-simboli-on-off-1m-grigio.78667.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.1?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79351.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79352.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79307.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79308.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79263.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79264.1.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591608",
+    "embalajes": [
+      {
+        "ean": "8007352591608",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,3 [g]"
+      },
+      {
+        "ean": "8007352591615",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "100,6 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.1"
+  },
+  {
+    "codigo": "19751.1.B",
+    "nombre": "2 botones medios 1M símb. ON/OFF blanco",
+    "descripcion": "Dos medias teclas intercambiables, símbolos ON y OFF, 1 módulo, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_1_b-vimar-arke-bianca-due-mezzi-tasti-simboli-on-off-1m-bianco.78668.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.1.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79351.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79352.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79307.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79308.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79263.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79264.1.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591806",
+    "embalajes": [
+      {
+        "ean": "8007352591806",
+        "cantidad": "1 NR",
+        "medidas": "6,5x4x1 [cm]",
+        "peso": "3,3 [g]"
+      },
+      {
+        "ean": "8007352591813",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "100,1 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.1.B"
+  },
+  {
+    "codigo": "19751.1.M",
+    "nombre": "2 botones medios 1M símb. ON/OFF Metal",
+    "descripcion": "Dos medias teclas intercambiables, símbolos ON y OFF, 1 módulo, Metal",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_1_m-vimar-arke-due-mezzi-tasti-simboli-on-off-1m-metal.80863.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.1.M?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79351.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79352.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79307.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79308.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79263.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79264.1.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Lacquered"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Aluminium"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9007"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352601444",
+    "embalajes": [
+      {
+        "ean": "8007352601444",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,2 [g]"
+      },
+      {
+        "ean": "8007352606784",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "98,3 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.1.M"
+  },
+  {
+    "codigo": "19751.2",
+    "nombre": "2 botones medios 1M símb. flechas gris",
+    "descripcion": "Dos medias teclas intercambiables, símbolo flechas direccionales, 1 módulo, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_2-vimar-arke-due-mezzi-tasti-simboli-frecce-1m-grigio.80072.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.2?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79353.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79354.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79309.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79310.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79265.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79266.2.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591622",
+    "embalajes": [
+      {
+        "ean": "8007352591622",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,3 [g]"
+      },
+      {
+        "ean": "8007352591639",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "98,2 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.2"
+  },
+  {
+    "codigo": "19751.2.B",
+    "nombre": "2 botones medios 1M símb. flechas blanco",
+    "descripcion": "Dos medias teclas intercambiables, símbolo flechas direccionales, 1 módulo, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_2_b-vimar-arke-bianca-due-mezzi-tasti-simboli-frecce-1m-bianco.80073.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.2.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79353.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79354.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79309.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79310.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79265.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79266.2.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591820",
+    "embalajes": [
+      {
+        "ean": "8007352591820",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,3 [g]"
+      },
+      {
+        "ean": "8007352591837",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "99 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.2.B"
+  },
+  {
+    "codigo": "19751.2.M",
+    "nombre": "2 botones medios 1M símb. flechas Metal",
+    "descripcion": "Dos medias teclas intercambiables, símbolo flechas direccionales, 1 módulo, Metal",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_2_m-vimar-arke-due-mezzi-tasti-simboli-frecce-1m-metal.80864.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.2.M?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79353.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79354.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79309.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79310.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79265.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79266.2.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Lacquered"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Aluminium"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9007"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352601451",
+    "embalajes": [
+      {
+        "ean": "8007352601451",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,1 [g]"
+      },
+      {
+        "ean": "8007352606791",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "98 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.2.M"
+  },
+  {
+    "codigo": "19751.3",
+    "nombre": "2 botones medios 1M símb.regulac.gris",
+    "descripcion": "Dos medias teclas intercambiables, símbolo regulación, 1 módulo, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_3-vimar-arke-due-mezzi-tasti-simboli-regolazione-1m-grigio.78671.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.3?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79355.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79356.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79311.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79312.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79267.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79268.3.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591646",
+    "embalajes": [
+      {
+        "ean": "8007352591646",
+        "cantidad": "1 NR",
+        "medidas": "6,5x4x1 [cm]",
+        "peso": "3,2 [g]"
+      },
+      {
+        "ean": "8007352591653",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "96,6 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.3"
+  },
+  {
+    "codigo": "19751.3.B",
+    "nombre": "2 botones medios 1M símb.regulac.blanco",
+    "descripcion": "Dos medias teclas intercambiables, símbolo regulación, 1 módulo, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_3_b-vimar-arke-bianca-due-mezzi-tasti-simboli-regolazione-1m-bianco.78672.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.3.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79355.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79356.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79311.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79312.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79267.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79268.3.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591844",
+    "embalajes": [
+      {
+        "ean": "8007352591844",
+        "cantidad": "1 NR",
+        "medidas": "6,5x4x1 [cm]",
+        "peso": "3,3 [g]"
+      },
+      {
+        "ean": "8007352591851",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "99,8 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.3.B"
+  },
+  {
+    "codigo": "19751.3.M",
+    "nombre": "2 botones medios 1M símb.regulac.Metal",
+    "descripcion": "Dos medias teclas intercambiables, símbolo regulación, 1 módulo, Metal",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_3_m-vimar-arke-due-mezzi-tasti-simboli-regolazione-1m-metal.80865.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.3.M?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79355.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79356.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79311.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79312.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79267.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79268.3.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Lacquered"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Aluminium"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9007"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352601468",
+    "embalajes": [
+      {
+        "ean": "8007352601468",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,2 [g]"
+      },
+      {
+        "ean": "8007352606753",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "98,2 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.3.M"
+  },
+  {
+    "codigo": "19751.4",
+    "nombre": "2 botones medios 1M vol.ON/OFF gris",
+    "descripcion": "Dos medias teclas intercambiables, símbolo volumen I y O, 1 módulo, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_4-vimar-arke-due-mezzi-tasti-on-off-volume-1m-grigio.78673.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.4?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79357.4.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79358.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79313.4.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79314.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79269.4.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79270.4.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591660",
+    "embalajes": [
+      {
+        "ean": "8007352591660",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,2 [g]"
+      },
+      {
+        "ean": "8007352591677",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "96,6 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.4"
+  },
+  {
+    "codigo": "19751.4.B",
+    "nombre": "2 botones medios 1M vol.ON/OFF blanco",
+    "descripcion": "Dos medias teclas intercambiables, símbolo volumen I y O, 1 módulo, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_4_b-vimar-arke-bianca-due-mezzi-tasti-on-off-volume-1m-bianco.78674.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.4.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79357.4.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79358.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79313.4.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79314.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79269.4.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79270.4.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591868",
+    "embalajes": [
+      {
+        "ean": "8007352591868",
+        "cantidad": "1 NR",
+        "medidas": "6,5x4x1 [cm]",
+        "peso": "3,3 [g]"
+      },
+      {
+        "ean": "8007352591875",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "99,2 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.4.B"
+  },
+  {
+    "codigo": "19751.4.M",
+    "nombre": "2 botones medios 1M vol.ON/OFF Metal",
+    "descripcion": "Dos medias teclas intercambiables, símbolo volumen I y O, 1 módulo, Metal",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_4_m-vimar-arke-due-mezzi-tasti-on-off-volume-1m-metal.80866.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.4.M?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79357.4.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79358.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79313.4.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79314.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79269.4.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79270.4.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Lacquered"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Aluminium"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9007"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352601475",
+    "embalajes": [
+      {
+        "ean": "8007352601475",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,3 [g]"
+      },
+      {
+        "ean": "8007352606760",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "98,1 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.4.M"
+  },
+  {
+    "codigo": "19751.5",
+    "nombre": "2 botones medios 1M pista/fuente gris",
+    "descripcion": "Dos medias teclas intercambiables, símbolo cambio función/pista, 1 módulo, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_5-vimar-arke-due-mezzi-tasti-sorgente-traccia-1m-grigio.78675.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.5?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79359.5.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79360.5.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79315.5.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79316.5.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79271.5.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79272.5.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591684",
+    "embalajes": [
+      {
+        "ean": "8007352591684",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,5x0,67 [cm]",
+        "peso": "3,2 [g]"
+      },
+      {
+        "ean": "8007352591691",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "95,7 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.5"
+  },
+  {
+    "codigo": "19751.5.B",
+    "nombre": "2 botones medios 1M pista/fuente blanco",
+    "descripcion": "Dos medias teclas intercambiables, símbolo cambio función/pista, 1 módulo, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_5_b-vimar-arke-bianca-due-mezzi-tasti-sorgente-traccia-1m-bianco.78676.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.5.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79359.5.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79360.5.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79315.5.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79316.5.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79271.5.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79272.5.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591882",
+    "embalajes": [
+      {
+        "ean": "8007352591882",
+        "cantidad": "1 NR",
+        "medidas": "6,5x4x1 [cm]",
+        "peso": "3,3 [g]"
+      },
+      {
+        "ean": "8007352591899",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "98,8 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.5.B"
+  },
+  {
+    "codigo": "19751.5.M",
+    "nombre": "2 botones medios 1M pista/fuente Metal",
+    "descripcion": "Dos medias teclas intercambiables, símbolo cambio función/pista, 1 módulo, Metal",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_5_m-vimar-arke-due-mezzi-tasti-sorgente-traccia-1m-metal.80867.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.5.M?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79359.5.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79360.5.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79315.5.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79316.5.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79271.5.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79272.5.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Lacquered"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Aluminium"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9007"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352601482",
+    "embalajes": [
+      {
+        "ean": "8007352601482",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,5x0,67 [cm]",
+        "peso": "3,2 [g]"
+      },
+      {
+        "ean": "8007352606777",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "95,7 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.5.M"
+  },
+  {
+    "codigo": "19751.AB",
+    "nombre": "2 bot.medios 1M no símb.pers.antibact.gr",
+    "descripcion": "Dos medias teclas intercambiables neutros de personalizar, 1 módulo, material antibacteriano, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751-vimar-arke-due-mezzi-tasti-neutri-personalizzabili-1m-grigio.79404.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.AB?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79347.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79348.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79303.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79304.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79259.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79260.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352652804",
+    "embalajes": [
+      {
+        "ean": "8007352652804",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,3 [g]"
+      },
+      {
+        "ean": "8007352652811",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "97,2 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.AB"
+  },
+  {
+    "codigo": "19751.AB.0",
+    "nombre": "2 botones medios 1M fijos antibact.gris",
+    "descripcion": "Dos medias teclas intercambiables neutros, 1 módulo, material antibacteriano, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_0-vimar-arke-due-mezzi-tasti-neutro-fissi-1m-grigio.78665.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.AB.0?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79349.0.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79350.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79305.0.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79306.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79261.0.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79262.0.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352652828",
+    "embalajes": [
+      {
+        "ean": "8007352652828",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,4 [g]"
+      },
+      {
+        "ean": "8007352652835",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "102 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.AB.0"
+  },
+  {
+    "codigo": "19751.AB.0.B",
+    "nombre": "2 botones medios 1M fijos antibact.blanc",
+    "descripcion": "Dos medias teclas intercambiables neutros, 1 módulo, material antibacteriano, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_0_b-vimar-arke-bianca-due-mezzi-tasti-fissi-neutri-1m-bianco.78666.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.AB.0.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79349.0.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79350.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79305.0.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79306.0.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79261.0.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79262.0.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352652842",
+    "embalajes": [
+      {
+        "ean": "8007352652842",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,4 [g]"
+      },
+      {
+        "ean": "8007352652859",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "102 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.AB.0.B"
+  },
+  {
+    "codigo": "19751.AB.1",
+    "nombre": "2 botones medios 1M ON/OFF antibact.gris",
+    "descripcion": "Dos medias teclas intercambiables, símbolos ON y OFF, 1 módulo, material antibacteriano, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_1-vimar-arke-due-mezzi-tasti-simboli-on-off-1m-grigio.78667.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.AB.1?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79351.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79352.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79307.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79308.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79263.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79264.1.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352652866",
+    "embalajes": [
+      {
+        "ean": "8007352652866",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,4 [g]"
+      },
+      {
+        "ean": "8007352652873",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "102 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.AB.1"
+  },
+  {
+    "codigo": "19751.AB.1.B",
+    "nombre": "2 botones medios 1M ON/OFF antibact.blan",
+    "descripcion": "Dos medias teclas intercambiables, símbolos ON y OFF, 1 módulo, material antibacteriano, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_1_b-vimar-arke-bianca-due-mezzi-tasti-simboli-on-off-1m-bianco.78668.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.AB.1.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79351.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79352.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79307.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79308.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79263.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79264.1.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352652880",
+    "embalajes": [
+      {
+        "ean": "8007352652880",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,4 [g]"
+      },
+      {
+        "ean": "8007352652897",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "102 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.AB.1.B"
+  },
+  {
+    "codigo": "19751.AB.2",
+    "nombre": "2 botones medios 1M flechas antibact.gri",
+    "descripcion": "Dos medias teclas intercambiables, símbolo flechas direccionales, 1 módulo, material antibacteriano, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_2-vimar-arke-due-mezzi-tasti-simboli-frecce-1m-grigio.80072.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.AB.2?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79353.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79354.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79309.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79310.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79265.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79266.2.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352652903",
+    "embalajes": [
+      {
+        "ean": "8007352652903",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,3 [g]"
+      },
+      {
+        "ean": "8007352652910",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "98,2 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.AB.2"
+  },
+  {
+    "codigo": "19751.AB.2.B",
+    "nombre": "2 botones medios 1M flechas antibact.bla",
+    "descripcion": "Dos medias teclas intercambiables, símbolo flechas direccionales, 1 módulo, material antibacteriano, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_2_b-vimar-arke-bianca-due-mezzi-tasti-simboli-frecce-1m-bianco.80073.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.AB.2.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79353.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79354.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79309.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79310.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79265.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79266.2.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352652934",
+    "embalajes": [
+      {
+        "ean": "8007352652934",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,3 [g]"
+      },
+      {
+        "ean": "8007352652941",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "98,2 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.AB.2.B"
+  },
+  {
+    "codigo": "19751.AB.3",
+    "nombre": "2 botones medios 1M regulac.antibact.gr",
+    "descripcion": "Dos medias teclas intercambiables, símbolo regulación, 1 módulo, material antibacteriano, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_3-vimar-arke-due-mezzi-tasti-simboli-regolazione-1m-grigio.78671.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.AB.3?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79355.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79356.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79311.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79312.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79267.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79268.3.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352652781",
+    "embalajes": [
+      {
+        "ean": "8007352652781",
+        "cantidad": "1 NR",
+        "medidas": "6,5x4x1 [cm]",
+        "peso": "3,2 [g]"
+      },
+      {
+        "ean": "8007352652798",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "96,6 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.AB.3"
+  },
+  {
+    "codigo": "19751.AB.3.B",
+    "nombre": "2 botones medios 1M regulac.antibact.bla",
+    "descripcion": "Dos medias teclas intercambiables, símbolo regulación, 1 módulo, material antibacteriano, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_3_b-vimar-arke-bianca-due-mezzi-tasti-simboli-regolazione-1m-bianco.78672.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.AB.3.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79355.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79356.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79311.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79312.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79267.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79268.3.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352652743",
+    "embalajes": [
+      {
+        "ean": "8007352652743",
+        "cantidad": "1 NR",
+        "medidas": "6,5x4x1 [cm]",
+        "peso": "3,2 [g]"
+      },
+      {
+        "ean": "8007352652750",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "96,6 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.AB.3.B"
+  },
+  {
+    "codigo": "19751.AB.4",
+    "nombre": "2 botones medios1M vol.ON/OFF antibact.g",
+    "descripcion": "Dos medias teclas intercambiables, símbolo volumen I y O, 1 módulo, material antibacteriano, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_4-vimar-arke-due-mezzi-tasti-on-off-volume-1m-grigio.78673.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.AB.4?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79357.4.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79358.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79313.4.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79314.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79269.4.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79270.4.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352652682",
+    "embalajes": [
+      {
+        "ean": "8007352652682",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,2 [g]"
+      },
+      {
+        "ean": "8007352652699",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "96,6 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.AB.4"
+  },
+  {
+    "codigo": "19751.AB.4.B",
+    "nombre": "2 botones medios1M vol.ON/OFF antibact.b",
+    "descripcion": "Dos medias teclas intercambiables, símbolo volumen I y O, 1 módulo, material antibacteriano, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_4_b-vimar-arke-bianca-due-mezzi-tasti-on-off-volume-1m-bianco.78674.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.AB.4.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79357.4.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79358.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79313.4.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79314.4.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79269.4.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79270.4.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352652576",
+    "embalajes": [
+      {
+        "ean": "8007352652576",
+        "cantidad": "1 NR",
+        "medidas": "6,5x4x1 [cm]",
+        "peso": "3,2 [g]"
+      },
+      {
+        "ean": "8007352652590",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "96,6 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.AB.4.B"
+  },
+  {
+    "codigo": "19751.AB.B",
+    "nombre": "2 bot.medios 1M no símb.pers.antibact.bl",
+    "descripcion": "Dos medias teclas intercambiables neutros de personalizar, 1 módulo, material antibacteriano, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_b-vimar-arke-bianca-due-mezzi-tasti-neutri-personalizzabili-1m-bianco.79405.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.AB.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79347.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79348.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79303.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79304.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79259.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79260.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352652538",
+    "embalajes": [
+      {
+        "ean": "8007352652538",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,2 [g]"
+      },
+      {
+        "ean": "8007352652545",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "96,6 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.AB.B"
+  },
+  {
+    "codigo": "19751.B",
+    "nombre": "2 botones medios 1M sin símb.pers.blanco",
+    "descripcion": "Dos medias teclas intercambiables neutros de personalizar, 1 módulo, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_b-vimar-arke-bianca-due-mezzi-tasti-neutri-personalizzabili-1m-bianco.79405.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79347.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79348.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79303.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79304.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79259.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79260.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591783",
+    "embalajes": [
+      {
+        "ean": "8007352591783",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,5 [g]"
+      },
+      {
+        "ean": "8007352591790",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "99,9 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.B"
+  },
+  {
+    "codigo": "19751.M",
+    "nombre": "2 botones medios 1M sin símb.pers.Metal",
+    "descripcion": "Dos medias teclas intercambiables neutros de personalizar, 1 módulo, Metal",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19751_m-vimar-arke-due-mezzi-tasti-neutri-personalizzabili-1m-metal.80868.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19751.M?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79347.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19751.79348.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79303.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19751.79304.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79259.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19751.79260.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Lacquered"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Aluminium"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9007"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352601437",
+    "embalajes": [
+      {
+        "ean": "8007352601437",
+        "cantidad": "1 NR",
+        "medidas": "4,44x2,3x0,67 [cm]",
+        "peso": "3,1 [g]"
+      },
+      {
+        "ean": "8007352606203",
+        "cantidad": "20 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "98,1 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19751.M"
+  },
+  {
+    "codigo": "19752",
+    "nombre": "2 botones medios 2M sin símb.pers.gris",
+    "descripcion": "Dos medias teclas intercambiables neutros de personalizar, 2 módulos, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19752-vimar-arke-due-mezzi-tasti-neutri-personalizzabili-2m-grigio.79406.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19752?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79361.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79362.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79317.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79318.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.82504.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.82505.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591721",
+    "embalajes": [
+      {
+        "ean": "8007352591721",
+        "cantidad": "1 NR",
+        "medidas": "4,4x4,4x0,6 [cm]",
+        "peso": "5,2 [g]"
+      },
+      {
+        "ean": "8007352591738",
+        "cantidad": "10 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "85 [g]"
+      }
+    ],
+    "relacionados": [
+      "01480",
+      "01482",
+      "01480.TR",
+      "01481",
+      "01485.TR",
+      "01485",
+      "01486",
+      "01487",
+      "01488",
+      "01489"
+    ],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19752"
+  },
+  {
+    "codigo": "19752.1",
+    "nombre": "2 botones medios 2M símb. ON/OFF gris",
+    "descripcion": "Dos medias teclas intercambiables, símbolos ON y OFF, 2 módulos, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19752_1-vimar-arke-due-mezzi-tasti-simboli-on-off-2m-grigio.78677.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19752.1?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79363.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79364.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79319.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79320.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.81688.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.81689.1.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591745",
+    "embalajes": [
+      {
+        "ean": "8007352591745",
+        "cantidad": "1 NR",
+        "medidas": "6,5x6x1 [cm]",
+        "peso": "5,2 [g]"
+      },
+      {
+        "ean": "8007352591752",
+        "cantidad": "10 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "84,4 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19752.1"
+  },
+  {
+    "codigo": "19752.1.B",
+    "nombre": "2 botones medios 2M símb. ON/OFF blanco",
+    "descripcion": "Dos medias teclas intercambiables, símbolos ON y OFF, 2 módulos, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19752_1_b-vimar-arke-bianca-due-mezzi-tasti-simboli-on-off-2m-bianco.78678.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19752.1.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79363.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79364.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79319.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79320.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.81688.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.81689.1.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591943",
+    "embalajes": [
+      {
+        "ean": "8007352591943",
+        "cantidad": "1 NR",
+        "medidas": "6,5x4x1 [cm]",
+        "peso": "5,4 [g]"
+      },
+      {
+        "ean": "8007352591950",
+        "cantidad": "10 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "87 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19752.1.B"
+  },
+  {
+    "codigo": "19752.1.M",
+    "nombre": "2 botones medios 2M símb. ON/OFF Metal",
+    "descripcion": "Dos medias teclas intercambiables, símbolos ON y OFF, 2 módulos, Metal",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19752_1_m-vimar-arke-due-mezzi-tasti-simboli-on-off-2m-metal.80869.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19752.1.M?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79363.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79364.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79319.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79320.1.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.81688.1.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.81689.1.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Lacquered"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Aluminium"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9007"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352601512",
+    "embalajes": [
+      {
+        "ean": "8007352601512",
+        "cantidad": "1 NR",
+        "medidas": "6,5x6x1 [cm]",
+        "peso": "5,1 [g]"
+      },
+      {
+        "ean": "8007352606821",
+        "cantidad": "10 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "86,2 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19752.1.M"
+  },
+  {
+    "codigo": "19752.2",
+    "nombre": "2 botones medios 2M símb. flechas gris",
+    "descripcion": "Dos medias teclas intercambiables, símbolo flechas direccionales, 2 módulos, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19752_2-vimar-arke-due-mezzi-tasti-simboli-frecce-2m-grigio.80074.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19752.2?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79365.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79366.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79321.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79322.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.79277.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.79278.2.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591769",
+    "embalajes": [
+      {
+        "ean": "8007352591769",
+        "cantidad": "1 NR",
+        "medidas": "6,5x6x1 [cm]",
+        "peso": "5,2 [g]"
+      },
+      {
+        "ean": "8007352591776",
+        "cantidad": "10 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "84 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19752.2"
+  },
+  {
+    "codigo": "19752.2.B",
+    "nombre": "2 botones medios 2M símb. flechas blanco",
+    "descripcion": "Dos medias teclas intercambiables, símbolo flechas direccionales, 2 módulos, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19752_2_b-vimar-arke-bianca-due-mezzi-tasti-simboli-frecce-2m-bianco.80075.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19752.2.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79365.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79366.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79321.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79322.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.79277.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.79278.2.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591967",
+    "embalajes": [
+      {
+        "ean": "8007352591967",
+        "cantidad": "1 NR",
+        "medidas": "6,5x6x1 [cm]",
+        "peso": "5,5 [g]"
+      },
+      {
+        "ean": "8007352591974",
+        "cantidad": "10 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "87,4 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19752.2.B"
+  },
+  {
+    "codigo": "19752.2.M",
+    "nombre": "2 botones medios 2M símb. flechas Metal",
+    "descripcion": "Dos medias teclas intercambiables, símbolo flechas direccionales, 2 módulos, Metal",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19752_2_m-vimar-arke-due-mezzi-tasti-simboli-frecce-2m-metal.80870.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19752.2.M?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79365.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79366.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79321.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79322.2.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.79277.2.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.79278.2.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Lacquered"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Aluminium"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9007"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352601529",
+    "embalajes": [
+      {
+        "ean": "8007352601529",
+        "cantidad": "1 NR",
+        "medidas": "6,5x6x1 [cm]",
+        "peso": "5,2 [g]"
+      },
+      {
+        "ean": "8007352606814",
+        "cantidad": "10 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "84 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19752.2.M"
+  },
+  {
+    "codigo": "19752.3",
+    "nombre": "2 botones medios 2M símb.regulac.gris",
+    "descripcion": "Dos medias teclas intercambiables, símbolo regulación, 2 módulos, gris",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19752_3-vimar-arke-due-mezzi-tasti-simboli-regolazione-2m-grigio.79486.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19752.3?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79367.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79368.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79323.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79324.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.79279.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.79280.3.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Grey"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "7015"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352593695",
+    "embalajes": [
+      {
+        "ean": "8007352593695",
+        "cantidad": "1 NR",
+        "medidas": "6,5x6x1 [cm]",
+        "peso": "5,2 [g]"
+      },
+      {
+        "ean": "8007352593701",
+        "cantidad": "10 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "84 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19752.3"
+  },
+  {
+    "codigo": "19752.3.B",
+    "nombre": "2 botones medios 2M símb.regulac.blanco",
+    "descripcion": "Dos medias teclas intercambiables, símbolo regulación, 2 módulos, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19752_3_b-vimar-arke-bianca-due-mezzi-tasti-simboli-regolazione-2m-bianco.78681.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19752.3.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79367.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79368.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79323.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79324.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.79279.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.79280.3.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591981",
+    "embalajes": [
+      {
+        "ean": "8007352591981",
+        "cantidad": "1 NR",
+        "medidas": "6,5x6x1 [cm]",
+        "peso": "5,6 [g]"
+      },
+      {
+        "ean": "8007352591998",
+        "cantidad": "10 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "87,1 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19752.3.B"
+  },
+  {
+    "codigo": "19752.3.M",
+    "nombre": "2 botones medios 2M símb.regulac.Metal",
+    "descripcion": "Dos medias teclas intercambiables, símbolo regulación, 2 módulos, Metal",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19752_3_m-vimar-arke-due-mezzi-tasti-simboli-regolazione-2m-metal.80871.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19752.3.M?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79367.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79368.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79323.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79324.3.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.79279.3.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.79280.3.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Lacquered"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Aluminium"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9007"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352601536",
+    "embalajes": [
+      {
+        "ean": "8007352601536",
+        "cantidad": "1 NR",
+        "medidas": "6,5x6x1 [cm]",
+        "peso": "5,1 [g]"
+      },
+      {
+        "ean": "8007352606845",
+        "cantidad": "10 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "85,9 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19752.3.M"
+  },
+  {
+    "codigo": "19752.B",
+    "nombre": "2 botones medios 2M sin símb.pers.blanco",
+    "descripcion": "Dos medias teclas intercambiables neutros de personalizar, 2 módulos, blanco",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19752_b-vimar-arke-bianca-due-mezzi-tasti-neutri-personalizzabili-2m-bianco.80076.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19752.B?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79361.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79362.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79317.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79318.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.82504.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.82505.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Untreated"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "White"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9016"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352591929",
+    "embalajes": [
+      {
+        "ean": "8007352591929",
+        "cantidad": "1 NR",
+        "medidas": "4,4x4,4x0,6 [cm]",
+        "peso": "5,4 [g]"
+      },
+      {
+        "ean": "8007352591936",
+        "cantidad": "10 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "86,7 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19752.B"
+  },
+  {
+    "codigo": "19752.M",
+    "nombre": "2 botones medios 2M sin símb.pers.Metal",
+    "descripcion": "Dos medias teclas intercambiables neutros de personalizar, 2 módulos, Metal",
+    "ruta": "Sistemas+productos smart / By-me Plus / ARKÉ / Botones",
+    "estado": "3 - Activo",
+    "imagen": "https://www.vimar.com/irj/go/km/docs/z_catalogo/MAIN_IMAGE/19752_m-vimar-arke-due-mezzi-tasti-neutri-personalizzabili-2m-metal.80872.jpg",
+    "ficha_pdf": "https://www.vimar.com/es/int/catalog/product/download-pdf/code/19752.M?type=.pdf",
+    "dibujos": [
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79361.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGESIZE/DI_19752.79362.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79317.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/2DIMAGEREAR/VP_19752.79318.DXF"
+      },
+      {
+        "tipo": "PNG",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.82504.PNG"
+      },
+      {
+        "tipo": "DXF",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/3DIMAGE/EA_19752.82505.DXF"
+      }
+    ],
+    "certificados": [
+      {
+        "titulo": "96. Experto electrotécnico",
+        "url": "https://www.vimar.com/irj/go/km/docs/z_catalogo/CERTIFICATE/Espertoelettrotecnico.116413.pdf"
+      }
+    ],
+    "etim": [
+      {
+        "titulo": "Class group",
+        "valor": "Installation bus systems"
+      },
+      {
+        "titulo": "Class",
+        "valor": "Touch rocker for bus system"
+      },
+      {
+        "titulo": "Bus system KNX",
+        "valor": "Si"
+      },
+      {
+        "titulo": "Bus system KNX-RF (Radio Frequency)",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system radio frequency",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system LON",
+        "valor": "No"
+      },
+      {
+        "titulo": "Bus system Powernet",
+        "valor": "No"
+      },
+      {
+        "titulo": "Other bus systems",
+        "valor": "Other"
+      },
+      {
+        "titulo": "Radio frequency bidirectional",
+        "valor": "No"
+      },
+      {
+        "titulo": "Material",
+        "valor": "Plastic"
+      },
+      {
+        "titulo": "Material quality",
+        "valor": "Thermoplastic"
+      },
+      {
+        "titulo": "Surface protection",
+        "valor": "Lacquered"
+      },
+      {
+        "titulo": "Surface finishing",
+        "valor": "Matt"
+      },
+      {
+        "titulo": "Colour",
+        "valor": "Aluminium"
+      },
+      {
+        "titulo": "RAL-number (similar)",
+        "valor": "9007"
+      },
+      {
+        "titulo": "Transparent",
+        "valor": "No"
+      }
+    ],
+    "pedido_minimo": "1 NR",
+    "ean": "8007352601505",
+    "embalajes": [
+      {
+        "ean": "8007352601505",
+        "cantidad": "1 NR",
+        "medidas": "4,4x4,4x0,6 [cm]",
+        "peso": "5,1 [g]"
+      },
+      {
+        "ean": "8007352606838",
+        "cantidad": "10 NR",
+        "medidas": "12,3x9,6x5,1 [cm]",
+        "peso": "85,9 [g]"
+      }
+    ],
+    "relacionados": [],
+    "url": "https://www.vimar.com/es/int/catalog/product/index/code/19752.M"
+  }
+]
