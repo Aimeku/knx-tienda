@@ -78,7 +78,7 @@ const SERIES = {
       Botones: { slug: 'vimar-knx-linea', nombre: 'KNX · Mecanismos Linea', orden: 109 },
     },
   },
-  // Mandos KNX de Componentes comunes (01580-01588), para teclas Arké y Eikon.
+  // Mandos KNX de Componentes comunes (01580-01583; los de 3 módulos 01585-01588 van excluidos), para teclas Arké y Eikon.
   // En la tienda salen en KNX · Arké y también en KNX · Eikon (misma categoría).
   'knx-arke-eikon': {
     serie: 'KNX',

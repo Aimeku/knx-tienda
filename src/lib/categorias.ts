@@ -63,7 +63,7 @@ export const tiendaCompleta: GrupoTienda[] = [
       // (visible: false) no salen en el menú ni en los filtros.
       // KNX
       { nombre: 'Mecanismos', slug: 'vimar-knx-linea', seccion: 'KNX · Linea' },
-      // Mandos KNX 01580-01588: valen para Arké y para Eikon, así que salen en las dos.
+      // Mandos KNX 01580-01583: valen para Arké y para Eikon, así que salen en las dos.
       { nombre: 'Mecanismos', slug: 'vimar-knx-arke', seccion: 'KNX · Arké' },
       { nombre: 'Táctil', slug: 'vimar-knx-eikon', seccion: 'KNX · Eikon' },
       { nombre: 'Vintage', slug: 'vimar-knx-eikon-vintage', seccion: 'KNX · Eikon' },
