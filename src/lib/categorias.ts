@@ -80,8 +80,8 @@ export const tiendaCompleta: GrupoTienda[] = [
       { nombre: 'Gateways, módulos y sensores', slug: 'vimar-iot-modulos', seccion: 'IoT · Componentes comunes' },
       { nombre: 'Termostatos', slug: 'vimar-iot-termostatos', seccion: 'IoT · Componentes comunes' },
       // ByMe: se añadirá aquí con sus secciones.
-      // Accesorios (marca AVCI): soportes de pared para tablet (Wallmount 2.0).
-      { nombre: 'Soportes de pared para tablet', slug: 'soportes-tablet', seccion: 'Accesorios' },
+      // Accesorios (marca AVCI): soporte de pared para iPad (Wallmount 2.0).
+      { nombre: 'Soportes de pared para iPad', slug: 'soportes-tablet', seccion: 'Accesorios' },
       // Categorías antiguas, sin productos por ahora
       { nombre: 'Actuadores', slug: 'actuadores', visible: false },
       { nombre: 'Paneles táctiles', slug: 'paneles-tactiles-knx', visible: false },
@@ -175,7 +175,7 @@ export const destacadosSeccion: Record<string, { foto: string; texto: string }> 
   'IoT · Linea': { foto: '/productos/vimar/30807-b-400.webp', texto: 'Mecanismos conectados IoT para la serie Linea' },
   'IoT · Eikon': { foto: '/productos/vimar/20597-n-400.webp', texto: 'Mecanismos conectados IoT para la serie Eikon' },
   'IoT · Componentes comunes': { foto: '/productos/vimar/03980-400.webp', texto: 'Gateways, módulos, sensores y termostatos' },
-  Accesorios: { foto: '/productos/avci/wallmount-2-0-400.webp', texto: 'Soportes de pared para iPad y tablets Samsung' },
+  Accesorios: { foto: '/productos/avci/wallmount-2-0-400.webp', texto: 'Soportes de pared para iPad' },
 };
 
 // URL del catálogo filtrado por un grupo, una categoría o una marca.
