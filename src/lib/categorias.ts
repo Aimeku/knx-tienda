@@ -80,6 +80,8 @@ export const tiendaCompleta: GrupoTienda[] = [
       { nombre: 'Gateways, módulos y sensores', slug: 'vimar-iot-modulos', seccion: 'IoT · Componentes comunes' },
       { nombre: 'Termostatos', slug: 'vimar-iot-termostatos', seccion: 'IoT · Componentes comunes' },
       // ByMe: se añadirá aquí con sus secciones.
+      // Accesorios (marca AVCI): soportes de pared para tablet (Wallmount 2.0).
+      { nombre: 'Soportes de pared para tablet', slug: 'soportes-tablet', seccion: 'Accesorios' },
       // Categorías antiguas, sin productos por ahora
       { nombre: 'Actuadores', slug: 'actuadores', visible: false },
       { nombre: 'Paneles táctiles', slug: 'paneles-tactiles-knx', visible: false },
@@ -122,7 +124,7 @@ export const categorias = tiendaCompleta.flatMap((g) => g.categorias);
 
 // Marcas que aparecen en el menú y en los filtros. Por ahora solo Vimar;
 // para volver a mostrar otras, añádelas aquí (ej. 'Interra', 'Sonos').
-export const marcasBase = ['Vimar'];
+export const marcasBase = ['Vimar', 'AVCI'];
 
 // Categorías de la base de datos de las que salen los productos de una
 // categoría de la tienda (normalmente solo ella misma).
@@ -173,6 +175,7 @@ export const destacadosSeccion: Record<string, { foto: string; texto: string }> 
   'IoT · Linea': { foto: '/productos/vimar/30807-b-400.webp', texto: 'Mecanismos conectados IoT para la serie Linea' },
   'IoT · Eikon': { foto: '/productos/vimar/20597-n-400.webp', texto: 'Mecanismos conectados IoT para la serie Eikon' },
   'IoT · Componentes comunes': { foto: '/productos/vimar/03980-400.webp', texto: 'Gateways, módulos, sensores y termostatos' },
+  Accesorios: { foto: '/productos/avci/wallmount-2-0-400.webp', texto: 'Soportes de pared para iPad y tablets Samsung' },
 };
 
 // URL del catálogo filtrado por un grupo, una categoría o una marca.
