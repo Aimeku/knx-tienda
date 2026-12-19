@@ -47,7 +47,11 @@ const precioIvaDescuento = descuento ? conDescuento(precioIva, descuento.porcent
 const precioNeto = tienePrecio ? Number(precioBase) : 0;
 const precioNetoDescuento = descuento ? conDescuento(precioNeto, descuento.porcentaje) : null;
 
-const variantes = producto.producto_variantes ?? [];
+// Orden fijo de las variantes (Supabase no garantiza el orden de las anidadas):
+// por referencia, que agrupa cada modelo con sus acabados.
+const variantes = [...(producto.producto_variantes ?? [])].sort((a, b) =>
+  (a.sku_variante ?? '').localeCompare(b.sku_variante ?? '', 'es', { numeric: true })
+);
 
 // Agrupa las variantes por atributo (ej. "canales", "inputs") para pintar un selector
 // de botones por cada uno, sin dar por hecho qué atributos tiene este producto en concreto.
@@ -125,6 +129,10 @@ const documentos: Documento[] =
       )}
       {producto.descripcion_corta && <p class="descripcion-corta">{producto.descripcion_corta}</p>}
 
+      {/* Con varios atributos (ej. tablet y acabado) no todas las combinaciones
+          existen: data-combinaciones deja elegir solo las que hay (ver script). */}
+      {opcionesPorAtributo.length > 0 && (
+      <div class="selector-variantes" data-combinaciones={JSON.stringify(variantes.map((v) => v.atributos ?? {}))}>
       {opcionesPorAtributo.map(({ clave, opciones }) => (
         <div class="grupo-atributo">
           <h2>{etiquetaGrupo(clave)}</h2>
@@ -134,17 +142,19 @@ const documentos: Documento[] =
                 <input
                   type="radio"
                   name={`atributo-${clave}`}
-                  id={`atributo-${clave}-${valor}`}
+                  id={`atributo-${clave}-${i}`}
                   value={valor}
                   class="radio-opcion"
                   checked={i === 0}
                 />
-                <label for={`atributo-${clave}-${valor}`}>{etiquetaValor(valor)}</label>
+                <label for={`atributo-${clave}-${i}`}>{etiquetaValor(valor)}</label>
               </>
             ))}
           </div>
         </div>
       ))}
+      </div>
+      )}
 
       {!COMPRAS_ACTIVAS || (aprobado && !tienePrecio) ? (
         <div class="compra">
@@ -327,6 +337,8 @@ const documentos: Documento[] =
       font-weight: 600;
     }
     .radio-opcion:focus-visible + label { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+    /* Opción que no existe con lo elegido en los atributos anteriores. */
+    .radio-opcion:disabled + label { display: none; }
 
     .compra { display: flex; gap: 1rem; margin-top: 1.5rem; }
     .compra input[type='number'] {
@@ -420,6 +432,31 @@ const documentos: Documento[] =
         if (panel) panel.hidden = false;
       });
     });
+
+    // Variantes con varios atributos (ej. tablet y acabado): cada atributo
+    // filtra a los siguientes, así solo se pueden elegir combinaciones que
+    // existen (si lo marcado deja de existir, se marca la primera que sí).
+    const selector = document.querySelector<HTMLElement>('.selector-variantes');
+    if (selector) {
+      const combinaciones: Record<string, string>[] = JSON.parse(selector.dataset.combinaciones || '[]');
+      const actualizar = () => {
+        const elegido: Record<string, string> = {};
+        selector.querySelectorAll<HTMLElement>('.grupo-atributo').forEach((grupo) => {
+          const radios = [...grupo.querySelectorAll<HTMLInputElement>('.radio-opcion')];
+          for (const r of radios) {
+            const clave = r.name.replace('atributo-', '');
+            r.disabled = !combinaciones.some((c) => c[clave] === r.value && Object.entries(elegido).every(([k, v]) => c[k] === v));
+          }
+          const marcado = radios.find((r) => r.checked && !r.disabled) ?? radios.find((r) => !r.disabled);
+          if (marcado) {
+            marcado.checked = true;
+            elegido[marcado.name.replace('atributo-', '')] = marcado.value;
+          }
+        });
+      };
+      selector.addEventListener('change', actualizar);
+      actualizar();
+    }
 
     // Añadir al carrito: si el producto tiene variantes (canales, inputs...), busca la que
     // coincide con las opciones seleccionadas y usa su SKU/precio; si no, usa el producto tal cual.
