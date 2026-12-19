@@ -64,7 +64,9 @@ const opcionesPorAtributo = clavesAtributos.map((clave) => ({
 const etiquetasGrupo: Record<string, string> = { canales: 'Canales', inputs: 'Inputs' };
 const etiquetasValor: Record<string, string> = { con: 'Con Inputs', sin: 'Sin inputs' };
 const etiquetaGrupo = (clave: string) => etiquetasGrupo[clave] ?? clave.charAt(0).toUpperCase() + clave.slice(1);
-const etiquetaValor = (valor: string) => etiquetasValor[valor] ?? valor.charAt(0).toUpperCase() + valor.slice(1);
+// Primera letra en mayúscula, salvo si ya lleva mayúsculas (ej. "iPad").
+const etiquetaValor = (valor: string) =>
+  etiquetasValor[valor] ?? (/[A-Z]/.test(valor) ? valor : valor.charAt(0).toUpperCase() + valor.slice(1));
 
 const especificaciones: Especificacion[] = producto.especificaciones ?? [];
 const parrafosDescripcion = (producto.descripcion_larga ?? '').split('\n\n').filter(Boolean);
