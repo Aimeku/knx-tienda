@@ -8,6 +8,7 @@ import { supabaseAdmin } from '../../lib/supabase';
 import type { Documento, Especificacion, Producto, ProductoVariante } from '../../lib/supabase';
 import { COMPRAS_ACTIVAS, conIva, formatoPrecio } from '../../lib/tienda';
 import { descuentoDeCuenta, conDescuento, type DescuentoCuenta } from '../../lib/pedidos';
+import { urlDocumento } from '../../lib/documentos';
 
 const { slug } = Astro.params;
 
@@ -245,7 +246,7 @@ const documentos: Documento[] =
       {documentos.length > 0 ? (
         <ul class="documentos">
           {documentos.map((d) => (
-            <li><a href={d.url} target="_blank" rel="noopener">{d.titulo}</a></li>
+            <li><a href={urlDocumento(d.url)} target="_blank" rel="noopener">{d.titulo}</a></li>
           ))}
         </ul>
       ) : (
