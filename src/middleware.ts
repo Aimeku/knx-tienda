@@ -37,6 +37,9 @@ export const onRequest = defineMiddleware(async (context, next) => {
   // Las páginas estáticas (home, proyectos, contacto, próximamente...) se
   // generan en el build y no usan locals.user: no hace falta Supabase.
   if (context.isPrerendered) return next();
+  // Los documentos de Vimar servidos desde avci.es tampoco usan la sesión. Además,
+  // si aquí se renovaran las cookies de sesión, Vercel no podría guardarlos en caché.
+  if (context.url.pathname.startsWith('/documentos/')) return next();
 
   const supabase = createServerSupabase(context.request, context.cookies);
   const { data } = await supabase.auth.getUser();
