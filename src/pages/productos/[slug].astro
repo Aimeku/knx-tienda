@@ -1,24 +1,24 @@
 ---
-// Se renderiza en cada visita (no se pregenera) para que los cambios en Supabase
-// (precio, stock, especificaciones...) se vean al instante sin tener que redesplegar.
+// Se renderiza en el servidor (no se pregenera) y Vercel la guarda en caché 1 hora:
+// los cambios en Supabase (nombre, fotos, especificaciones...) tardan como mucho
+// eso en verse, o nada si se vacía la caché o se despliega. La página es igual
+// para todo el mundo: los precios y el botón de compra de las cuentas aprobadas
+// se piden después desde el navegador a /api/precios (script de abajo).
 export const prerender = false;
 
 import Base from '../../layouts/Base.astro';
 import { supabaseAdmin } from '../../lib/supabase';
 import type { Documento, Especificacion, Producto, ProductoVariante } from '../../lib/supabase';
-import { COMPRAS_ACTIVAS, conIva, formatoPrecio } from '../../lib/tienda';
-import { descuentoDeCuenta, conDescuento, type DescuentoCuenta } from '../../lib/pedidos';
+import { COMPRAS_ACTIVAS } from '../../lib/tienda';
 import { urlDocumento } from '../../lib/documentos';
 
 const { slug } = Astro.params;
 
-// Se lee con el cliente de servidor porque los precios no son públicos (la
-// clave pública de Supabase no puede leer precio/precio_oferta/precio_extra).
-// Por eso el filtro "solo productos activos" va aquí a mano. Los precios solo
-// se pintan más abajo si la cuenta está aprobada.
+// Se lee con el cliente de servidor (como antes), por eso el filtro "solo
+// productos activos" va aquí a mano. Sin columnas de precio: no se pintan aquí.
 const { data: producto } = await supabaseAdmin
   .from('productos')
-  .select('*, producto_variantes(id, nombre, sku_variante, precio_extra, stock, atributos)')
+  .select('id, nombre, sku, marca, imagen_principal, descripcion_corta, descripcion_larga, especificaciones, info_adicional, documentos, datasheet_url, producto_variantes(id, nombre, sku_variante, atributos)')
   .eq('slug', slug)
   .eq('activo', true)
   .maybeSingle<Producto & { producto_variantes: ProductoVariante[] }>();
@@ -27,26 +27,8 @@ if (!producto) {
   return Astro.redirect('/404');
 }
 
-// El precio solo se manda al navegador (y solo se permite comprar) si la cuenta
-// está aprobada — comprobado en servidor, no basta con que Astro.locals.user exista.
-const usuario = Astro.locals.user;
-let aprobado = false;
-let descuento: DescuentoCuenta | null = null;
-// En modo solo catálogo no hay precios ni compra: ni siquiera consultamos el perfil.
-if (COMPRAS_ACTIVAS && usuario) {
-  const { data: perfil } = await supabaseAdmin.from('perfiles').select('estado, codigo_descuento').eq('id', usuario.id).single();
-  aprobado = perfil?.estado === 'aprobado';
-  if (aprobado) descuento = await descuentoDeCuenta(perfil?.codigo_descuento);
-}
-// Precio en Supabase sin IVA; en la web, con el 21 % incluido.
-const precioBase = producto.precio_oferta ?? producto.precio;
-const tienePrecio = Number(precioBase) > 0;
-const precioIva = tienePrecio ? conIva(Number(precioBase)) : 0;
-// Descuento de la cuenta: se enseña aquí; el carrito lo recalcula en servidor.
-const precioIvaDescuento = descuento ? conDescuento(precioIva, descuento.porcentaje) : null;
-// Lo que se muestra en grande: el precio neto (sin IVA), como en el catálogo.
-const precioNeto = tienePrecio ? Number(precioBase) : 0;
-const precioNetoDescuento = descuento ? conDescuento(precioNeto, descuento.porcentaje) : null;
+// En caché de Vercel 1 hora (y hasta 1 día más mientras se renueva por detrás).
+Astro.response.headers.set('Cache-Control', 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400');
 
 // Orden fijo de las variantes (Supabase no garantiza el orden de las anidadas):
 // por referencia, que agrupa cada modelo con sus acabados.
@@ -111,24 +93,21 @@ const documentos: Documento[] =
       <h1>{producto.nombre}</h1>
       {!COMPRAS_ACTIVAS ? (
         <p class="precio-oculto">Ref. {producto.sku} · Precio bajo consulta</p>
-      ) : aprobado && tienePrecio ? (
-        <div class="precio-bloque">
-          <p class="precio-real">
-            {precioNetoDescuento !== null ? (
-              <>
-                <s class="precio-antes">{formatoPrecio(precioNeto)}</s>
-                <span class="precio-rebajado">{formatoPrecio(precioNetoDescuento)}</span>
-              </>
-            ) : formatoPrecio(precioNeto)}
-            <span class="precio-iva">+ IVA</span>
-            {descuento && <span class="etiqueta-descuento">-{descuento.porcentaje.toLocaleString('es-ES')} %</span>}
-          </p>
-          <p class="precio-con-iva">{formatoPrecio(precioIvaDescuento ?? precioIva)} IVA incluido</p>
-        </div>
-      ) : aprobado ? (
-        <p class="precio-oculto">Ref. {producto.sku} · Precio bajo consulta</p>
       ) : (
-        <p class="precio-oculto precio-oculto--login">Inicia sesión para ver los precios</p>
+        <>
+          {/* Visible al cargar. El script lo cambia según la cuenta (ver /api/precios). */}
+          <p class="precio-oculto precio-oculto--login" data-zona="precio-login">Inicia sesión para ver los precios</p>
+          <div class="precio-bloque" data-zona="precio-aprobado" hidden>
+            <p class="precio-real">
+              <s class="precio-antes" data-campo="antes" hidden></s>
+              <span data-campo="importe"></span>
+              <span class="precio-iva">+ IVA</span>
+              <span class="etiqueta-descuento" data-campo="descuento" hidden></span>
+            </p>
+            <p class="precio-con-iva"><span data-campo="con-iva"></span> IVA incluido</p>
+          </div>
+          <p class="precio-oculto" data-zona="precio-consulta" hidden>Ref. {producto.sku} · Precio bajo consulta</p>
+        </>
       )}
       {producto.descripcion_corta && <p class="descripcion-corta">{producto.descripcion_corta}</p>}
 
@@ -159,7 +138,7 @@ const documentos: Documento[] =
       </div>
       )}
 
-      {!COMPRAS_ACTIVAS || (aprobado && !tienePrecio) ? (
+      {!COMPRAS_ACTIVAS ? (
         <div class="compra">
           <a
             href={`mailto:info@avci.es?subject=${encodeURIComponent(`Presupuesto ${producto.sku} - ${producto.nombre}`)}`}
@@ -168,23 +147,32 @@ const documentos: Documento[] =
             Solicitar presupuesto
           </a>
         </div>
-      ) : aprobado ? (
-        <div class="compra">
-          <input type="number" id="cantidad" value="1" min="1" />
-          <button
-            id="add-to-cart"
-            data-id={producto.id}
-            data-nombre={producto.nombre}
-            data-precio={precioIva}
-            data-variantes={JSON.stringify(variantes.map((v) => ({ ...v, precio_extra: conIva(Number(v.precio_extra) || 0) })))}
-          >
-            Añadir al carrito
-          </button>
-        </div>
       ) : (
-        <div class="compra">
-          <a href="/cuenta" class="cta-login">{usuario ? 'Tu cuenta está pendiente de aprobación' : 'Inicia sesión para comprar'}</a>
-        </div>
+        <>
+          <div class="compra" data-zona="compra-login">
+            <a href="/cuenta" class="cta-login" data-campo="texto-login">Inicia sesión para comprar</a>
+          </div>
+          <div class="compra" data-zona="compra-consulta" hidden>
+          <a
+            href={`mailto:info@avci.es?subject=${encodeURIComponent(`Presupuesto ${producto.sku} - ${producto.nombre}`)}`}
+            class="cta-login"
+          >
+            Solicitar presupuesto
+          </a>
+          </div>
+          <div class="compra" data-zona="compra-aprobado" hidden>
+            <input type="number" id="cantidad" value="1" min="1" />
+            {/* data-precio y el precio de cada variante los pone el script (/api/precios). */}
+            <button
+              id="add-to-cart"
+              data-id={producto.id}
+              data-nombre={producto.nombre}
+              data-variantes={JSON.stringify(variantes.map((v) => ({ id: v.id, nombre: v.nombre, atributos: v.atributos })))}
+            >
+              Añadir al carrito
+            </button>
+          </div>
+        </>
       )}
     </div>
   </div>
@@ -344,6 +332,7 @@ const documentos: Documento[] =
     .radio-opcion:disabled + label { display: none; }
 
     .compra { display: flex; gap: 1rem; margin-top: 1.5rem; }
+    [data-zona][hidden], [data-campo][hidden] { display: none !important; }
     .compra input[type='number'] {
       width: 4.5rem;
       padding: 0.75rem;
@@ -425,6 +414,46 @@ const documentos: Documento[] =
   </style>
 
   <script>
+    import { pedirPrecios } from '../../lib/precios-navegador';
+
+    // Precio y compra según la cuenta (la página llega igual para todos, desde la
+    // caché de Vercel). Sin sesión se queda como está: «Inicia sesión…».
+    const boton = document.getElementById('add-to-cart') as HTMLButtonElement | null;
+    const zona = (nombre: string) => document.querySelector<HTMLElement>(`[data-zona="${nombre}"]`);
+    const campo = (nombre: string) => document.querySelector<HTMLElement>(`[data-campo="${nombre}"]`);
+    if (boton?.dataset.id) {
+      pedirPrecios(`producto=${boton.dataset.id}`).then((r) => {
+        if (!r || r.estado === 'anonimo') return;
+        if (r.estado === 'pendiente') {
+          const texto = campo('texto-login');
+          if (texto) texto.textContent = 'Tu cuenta está pendiente de aprobación';
+          return;
+        }
+        const precio = r.precios[boton.dataset.id ?? ''];
+        zona('precio-login')!.hidden = true;
+        zona('compra-login')!.hidden = true;
+        if (!precio?.tienePrecio) {
+          zona('precio-consulta')!.hidden = false;
+          zona('compra-consulta')!.hidden = false;
+          return;
+        }
+        const antes = campo('antes')!;
+        const importe = campo('importe')!;
+        const descuento = campo('descuento')!;
+        antes.textContent = precio.antes ?? '';
+        antes.hidden = !precio.antes;
+        importe.textContent = precio.importe ?? '';
+        importe.classList.toggle('precio-rebajado', Boolean(precio.antes));
+        descuento.textContent = r.descuento ?? '';
+        descuento.hidden = !(precio.antes && r.descuento);
+        campo('con-iva')!.textContent = precio.conIva ?? '';
+        boton.dataset.precio = String(precio.precioIva ?? 0);
+        boton.dataset.preciosVariantes = JSON.stringify(r.variantes ?? {});
+        zona('precio-aprobado')!.hidden = false;
+        zona('compra-aprobado')!.hidden = false;
+      });
+    }
+
     // Pestañas de la ficha (Descripción / Información adicional / Valoraciones / Documentación).
     document.querySelectorAll<HTMLButtonElement>('.tab-boton').forEach((boton) => {
       boton.addEventListener('click', () => {
@@ -468,8 +497,12 @@ const documentos: Documento[] =
       const cantidadInput = document.getElementById('cantidad') as HTMLInputElement | null;
       const cantidad = Math.max(1, Number(cantidadInput?.value) || 1);
 
-      const variantes: Array<{ id: string; nombre: string; precio_extra: number; atributos: Record<string, string> | null }> =
+      // Sin precio todavía (no ha respondido /api/precios): no se añade nada.
+      if (!btn.dataset.precio) return;
+      const variantes: Array<{ id: string; nombre: string; atributos: Record<string, string> | null }> =
         JSON.parse(btn.dataset.variantes || '[]');
+      // Sobreprecio de cada variante, con IVA (lo pone el script de arriba desde /api/precios).
+      const preciosVariantes: Record<string, number> = JSON.parse(btn.dataset.preciosVariantes || '{}');
 
       let variante = null;
       if (variantes.length > 0) {
@@ -490,7 +523,7 @@ const documentos: Documento[] =
         productoId: btn.dataset.id,
         varianteId: variante?.id ?? null,
         nombre: variante ? `${btn.dataset.nombre} – ${variante.nombre}` : btn.dataset.nombre,
-        precio: Number(btn.dataset.precio) + (variante?.precio_extra ?? 0),
+        precio: Number(btn.dataset.precio) + (variante ? preciosVariantes[variante.id] ?? 0 : 0),
         cantidad,
       };
 

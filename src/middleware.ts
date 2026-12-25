@@ -40,6 +40,10 @@ export const onRequest = defineMiddleware(async (context, next) => {
   // Los documentos de Vimar servidos desde avci.es tampoco usan la sesión. Además,
   // si aquí se renovaran las cookies de sesión, Vercel no podría guardarlos en caché.
   if (context.url.pathname.startsWith('/documentos/')) return next();
+  // El catálogo y las fichas de producto son iguales para todos (los precios se
+  // piden aparte a /api/precios) y van en la caché de Vercel: sin sesión ni cookies.
+  const { pathname } = context.url;
+  if (pathname === '/productos' || pathname.startsWith('/productos/')) return next();
 
   const supabase = createServerSupabase(context.request, context.cookies);
   const { data } = await supabase.auth.getUser();

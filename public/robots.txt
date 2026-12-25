@@ -1,0 +1,40 @@
+# avci.es
+#
+# Buscadores (Google, Bing...): pueden ver toda la web y cada producto, pero no
+# recorrer combinaciones de filtros, órdenes ni búsquedas del catálogo (son
+# infinitas y cada una es una página nueva), ni zonas privadas o internas.
+User-agent: *
+Disallow: /api/
+Disallow: /admin
+Disallow: /cuenta
+Disallow: /carrito
+Disallow: /pedido-confirmado
+Disallow: /nueva-contrasena
+Disallow: /documentos/
+Disallow: /productos?*q=
+Disallow: /productos?*orden=
+Disallow: /productos?*marca=
+Disallow: /productos?*categoria=*categoria=
+
+# Robots que solo descargan la web para entrenar IA o para herramientas SEO:
+# no traen clientes y gastan mucho. Los buscadores de IA que enlazan a la web
+# (ChatGPT, Perplexity) siguen pudiendo entrar con las reglas de arriba.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: Amazonbot
+User-agent: Applebot-Extended
+User-agent: Google-Extended
+User-agent: PetalBot
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+User-agent: DataForSeoBot
+User-agent: Barkrowler
+User-agent: ImagesiftBot
+User-agent: Timpibot
+Disallow: /
