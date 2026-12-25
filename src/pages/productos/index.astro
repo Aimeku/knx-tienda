@@ -4,30 +4,16 @@
 export const prerender = false;
 
 import Base from '../../layouts/Base.astro';
-import { supabase, supabaseAdmin } from '../../lib/supabase';
-import { COMPRAS_ACTIVAS, formatoPrecio } from '../../lib/tienda';
-import { descuentoDeCuenta, conDescuento, type DescuentoCuenta } from '../../lib/pedidos';
+import { supabase } from '../../lib/supabase';
+import { COMPRAS_ACTIVAS } from '../../lib/tienda';
 
-// Los precios solo se pintan para cuentas aprobadas (comprobado en servidor).
-const usuario = Astro.locals.user;
-let aprobado = false;
-let descuento: DescuentoCuenta | null = null;
-if (COMPRAS_ACTIVAS && usuario) {
-  const { data: perfil } = await supabaseAdmin.from('perfiles').select('estado, codigo_descuento').eq('id', usuario.id).single();
-  aprobado = perfil?.estado === 'aprobado';
-  if (aprobado) descuento = await descuentoDeCuenta(perfil?.codigo_descuento);
-}
-// Precio de la tarjeta: el importe sin IVA (neto), o un texto si no se puede mostrar.
-const precioTarjeta = (p: { precio?: number | null; precio_oferta?: number | null }): { importe?: string; antes?: string; texto?: string } => {
-  if (!COMPRAS_ACTIVAS) return { texto: 'Precio bajo consulta' };
-  if (!aprobado) return { texto: 'Inicia sesión para ver precios' };
-  const base = Number(p.precio_oferta ?? p.precio);
-  if (!(base > 0)) return { texto: 'Precio bajo consulta' };
-  // Con descuento de cuenta: el precio normal tachado y el nuevo en rojo.
-  return descuento
-    ? { importe: formatoPrecio(conDescuento(base, descuento.porcentaje)), antes: formatoPrecio(base) }
-    : { importe: formatoPrecio(base) };
-};
+// La página es igual para todo el mundo (sin precios ni nada de la cuenta): así
+// Vercel la guarda en caché y no se consulta Supabase en cada visita (robots
+// incluidos). Los precios de las cuentas aprobadas se piden después desde el
+// navegador a /api/precios (script de abajo); mientras, la tarjeta dice «Inicia
+// sesión para ver precios» (o «Precio bajo consulta» sin compra online).
+// Si alguna consulta a Supabase falla, la página no se guarda en caché.
+let errorDatos = false;
 import { tiendaMenu, categorias as categoriasPlano, marcasBase, bloquesFiltro, nombreCorto, slugsEnBaseDeDatos } from '../../lib/categorias';
 
 const POR_PAGINA = 48;
@@ -46,7 +32,8 @@ const pagina = Math.max(1, parseInt(params.get('pagina') ?? '1', 10) || 1);
 const hayFiltrosActivos = categoriasSeleccionadas.length > 0 || marcasSeleccionadas.length > 0 || busqueda !== '';
 
 // Traducción slug -> id de categoría (pocas filas).
-const { data: categoriasDb } = await supabase.from('categorias').select('id, slug');
+const { data: categoriasDb, error: errorCategorias } = await supabase.from('categorias').select('id, slug');
+if (errorCategorias) errorDatos = true;
 const idPorSlug = new Map((categoriasDb ?? []).map((c) => [c.slug, c.id]));
 
 // Consulta de productos con los filtros de la URL aplicados.
@@ -96,7 +83,8 @@ if (orden === 'recomendado' && !busqueda) {
   // (mecanismo sin tecla + blanco, cáñamo y negro). Se monta la rejilla
   // completa y se corta en páginas de 48 casillas, así ninguna fila queda
   // partida entre dos páginas.
-  const { data: lista } = await consultaFiltrada('id, sku, categoria_id').range(0, 4999);
+  const { data: lista, error: errorLista } = await consultaFiltrada('id, sku, categoria_id').range(0, 4999);
+  if (errorLista) errorDatos = true;
   const filas = (lista ?? []) as unknown as { id: string; sku: string | null; categoria_id: string | null }[];
   total = filas.length;
   // El soporte Eikon 21603 (de Eikon · Mecanismos) se repite al principio de
@@ -135,9 +123,10 @@ if (orden === 'recomendado' && !busqueda) {
   totalPaginas = Math.max(1, Math.ceil(rejilla.length / POR_PAGINA));
   const trozo = rejilla.slice((pagina - 1) * POR_PAGINA, pagina * POR_PAGINA);
   const ids = [...new Set(trozo.filter((c): c is string => typeof c === 'string'))];
-  const { data: detalles } = ids.length
+  const { data: detalles, error: errorDetalles } = ids.length
     ? await supabase.from('productos').select(CAMPOS).in('id', ids)
-    : { data: [] };
+    : { data: [], error: null };
+  if (errorDetalles) errorDatos = true;
   const porId = new Map(((detalles ?? []) as Producto[]).map((p) => [p.id, p]));
   let inicio: number | undefined;
   for (const c of trozo) {
@@ -153,27 +142,18 @@ if (orden === 'recomendado' && !busqueda) {
   while (casillas.length > 0 && casillas[casillas.length - 1] === null) casillas.pop();
 } else {
   const desde = (pagina - 1) * POR_PAGINA;
-  const { data, count } = await consultaFiltrada(CAMPOS, { count: 'exact' }).range(desde, desde + POR_PAGINA - 1);
+  const { data, count, error: errorPagina } = await consultaFiltrada(CAMPOS, { count: 'exact' }).range(desde, desde + POR_PAGINA - 1);
+  if (errorPagina) errorDatos = true;
   casillas = ((data ?? []) as unknown as Producto[]).map((p) => ({ p }));
   total = count ?? 0;
   totalPaginas = Math.max(1, Math.ceil(total / POR_PAGINA));
 }
 
-// Precios de los productos de esta página (solo cuentas aprobadas).
-if (aprobado) {
-  const idsPagina = [...new Set(casillas.flatMap((c) => (c ? [c.p.id] : [])))];
-  if (idsPagina.length) {
-    const { data: precios } = await supabaseAdmin
-      .from('productos')
-      .select('id, precio, precio_oferta')
-      .in('id', idsPagina)
-      .eq('activo', true);
-    const precioPorId = new Map((precios ?? []).map((x) => [x.id, x]));
-    for (const c of casillas) {
-      const x = c && precioPorId.get(c.p.id);
-      if (c && x) Object.assign(c.p, { precio: x.precio, precio_oferta: x.precio_oferta });
-    }
-  }
+// En caché de Vercel 1 hora (y hasta 1 día más mientras se renueva por detrás).
+// Cada despliegue la vacía. Solo si Supabase ha respondido bien: una página vacía
+// por un fallo no debe quedarse guardada.
+if (!errorDatos) {
+  Astro.response.headers.set('Cache-Control', 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400');
 }
 
 // Rejilla de Vimar Linea · Mecanismos (y KNX · Mecanismos Linea) en filas de 4
@@ -522,18 +502,19 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
               </div>
               <h3>{c.p.nombre}</h3>
               <p class="card-meta">{[c.p.marca, c.p.sku && `Ref. ${c.p.sku}`].filter(Boolean).join(' · ')}</p>
-              {(() => {
-                const precio = precioTarjeta(c.p);
-                return precio.importe ? (
-                  <p class="card-precio">
-                    {precio.antes && <s class="precio-antes">{precio.antes}</s>}
-                    <span class:list={['precio-ahora', { 'precio-ahora--rebajado': precio.antes }]}>{precio.importe}</span>
+              {COMPRAS_ACTIVAS ? (
+                <>
+                  {/* Lo rellena el script con /api/precios si la cuenta está aprobada. */}
+                  <p class="card-precio card-precio--texto card-precio--login" data-precio-texto={c.p.id}>Inicia sesión para ver precios</p>
+                  <p class="card-precio" data-precio-importe={c.p.id} hidden>
+                    <s class="precio-antes" hidden></s>
+                    <span class="precio-ahora"></span>
                     <span class="precio-iva">+ IVA</span>
                   </p>
-                ) : (
-                  <p class:list={['card-precio', 'card-precio--texto', { 'card-precio--login': !aprobado && COMPRAS_ACTIVAS }]}>{precio.texto}</p>
-                );
-              })()}
+                </>
+              ) : (
+                <p class="card-precio card-precio--texto">Precio bajo consulta</p>
+              )}
             </a>
           ))}
         </div>
@@ -566,6 +547,36 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
   </div>
 
   <script>
+    import { pedirPrecios } from '../../lib/precios-navegador';
+
+    // Precios de las tarjetas que hay en pantalla (solo cuentas aprobadas; la
+    // página llega sin precios porque está en la caché de Vercel).
+    async function cargarPrecios() {
+      const textos = [...document.querySelectorAll<HTMLElement>('[data-precio-texto]')];
+      const ids = [...new Set(textos.map((t) => t.dataset.precioTexto ?? '').filter(Boolean))];
+      if (ids.length === 0) return;
+      const r = await pedirPrecios(`ids=${ids.join(',')}`);
+      if (!r || r.estado !== 'aprobado') return;
+      for (const texto of textos) {
+        const id = texto.dataset.precioTexto ?? '';
+        const precio = r.precios[id];
+        const importe = document.querySelector<HTMLElement>(`[data-precio-importe="${id}"]`);
+        if (precio?.tienePrecio && importe) {
+          const antes = importe.querySelector<HTMLElement>('.precio-antes');
+          const ahora = importe.querySelector<HTMLElement>('.precio-ahora');
+          if (antes) { antes.textContent = precio.antes ?? ''; antes.hidden = !precio.antes; }
+          if (ahora) { ahora.textContent = precio.importe ?? ''; ahora.classList.toggle('precio-ahora--rebajado', Boolean(precio.antes)); }
+          importe.hidden = false;
+          texto.hidden = true;
+        } else {
+          // Aprobada pero sin precio en la tienda (o producto que ya no está activo).
+          texto.textContent = 'Precio bajo consulta';
+          texto.classList.remove('card-precio--login');
+        }
+      }
+    }
+    cargarPrecios();
+
     // Catálogo sin recargar la página: al cambiar un filtro, el orden, la
     // búsqueda o la página, se pide la misma página al servidor y solo se
     // cambian los resultados (y los números del panel). El panel de filtros no
@@ -603,6 +614,7 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
 
         // Resultados nuevos.
         resultados.innerHTML = nuevos.innerHTML;
+        cargarPrecios();
         document.title = doc.title;
         if (historial) history.pushState({ catalogo: true }, '', url);
 
