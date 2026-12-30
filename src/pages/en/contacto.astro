@@ -49,10 +49,12 @@ import Base from '../../layouts/Base.astro';
         I have read and accept the <a href="/privacidad">privacy policy</a>
       </label>
 
-      <p class="confirmacion" hidden>
+      <div aria-hidden="true" style="position:absolute;left:-10000px"><label>Web <input type="text" name="web" tabindex="-1" autocomplete="off" /></label></div>
+      <p class="confirmacion" data-ok role="status" hidden>
         Thank you, we've received your message. We'll get back to you as soon as possible.
       </p>
 
+      <p data-error role="alert" style="color:#d0021b" hidden>Your message could not be sent. Please try again or email us at <a href="mailto:info@avci.es">info@avci.es</a>.</p>
       <button type="submit" class="enviar">
         Send
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 11L21 3L13 21L11 13L3 11Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
@@ -61,15 +63,8 @@ import Base from '../../layouts/Base.astro';
   </section>
 
   <script>
-    const form = document.getElementById('formulario-contacto') as HTMLFormElement | null;
-    const confirmacion = form?.querySelector('.confirmacion') as HTMLElement | null;
-
-    form?.addEventListener('submit', (e) => {
-      e.preventDefault();
-      // TODO: conectar con el servicio de envío (email/CRM) cuando esté definido.
-      if (confirmacion) confirmacion.hidden = false;
-      form.reset();
-    });
+    import { conectarFormulario } from '../../lib/contacto-navegador';
+    conectarFormulario(document.getElementById('formulario-contacto') as HTMLFormElement | null, 'contacto');
   </script>
 
   <style>

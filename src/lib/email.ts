@@ -8,16 +8,18 @@ type EnviarEmailParams = {
   to: string | string[];
   subject: string;
   html: string;
+  replyTo?: string; // a quién se contesta al pulsar «Responder»
   // Archivos adjuntos: contenido en base64 (Resend admite hasta 40 MB por email).
   attachments?: { filename: string; content: string }[];
 };
 
-export async function enviarEmail({ to, subject, html, attachments }: EnviarEmailParams) {
+// Devuelve true solo si Resend ha aceptado el email.
+export async function enviarEmail({ to, subject, html, replyTo, attachments }: EnviarEmailParams): Promise<boolean> {
   const apiKey = import.meta.env.RESEND_API_KEY;
 
   if (!apiKey) {
     console.warn(`[email] RESEND_API_KEY no configurada todavía: no se envía "${subject}" a ${to}`);
-    return;
+    return false;
   }
 
   try {
@@ -27,12 +29,14 @@ export async function enviarEmail({ to, subject, html, attachments }: EnviarEmai
         Authorization: `Bearer ${apiKey}`,
         'Content-Type': 'application/json',
       },
-      body: JSON.stringify({ from: FROM_EMAIL, to, subject, html, ...(attachments?.length ? { attachments } : {}) }),
+      body: JSON.stringify({ from: FROM_EMAIL, to, subject, html, ...(replyTo ? { reply_to: replyTo } : {}), ...(attachments?.length ? { attachments } : {}) }),
     });
     if (!res.ok) {
       console.error('[email] Error al enviar:', await res.text());
     }
+    return res.ok;
   } catch (err) {
     console.error('[email] Error al enviar:', err);
+    return false;
   }
 }

@@ -1,0 +1,99 @@
+---
+export const prerender = true;
+import Legal from '../layouts/Legal.astro';
+import { EMPRESA } from '../lib/empresa';
+---
+<Legal title="Desistir del contrato | AVCI Smart Homes" description="Devuelve tu compra en avci.es en los 14 días siguientes a recibirla.">
+  <h1>Desistir del contrato aquí</h1>
+  <p>
+    Si has comprado como consumidor, tienes <strong>14 días naturales</strong> desde que recibes el
+    pedido para devolverlo sin dar explicaciones. Las condiciones están en las{' '}
+    <a href="/condiciones-generales-compra#desistimiento">Condiciones Generales de Compra</a>.
+  </p>
+
+  <form id="form-desistimiento" class="desistir">
+    <div id="paso-datos">
+      <label>Nombre y apellidos <input name="nombre" required maxlength="100" autocomplete="name" /></label>
+      <label>Número de pedido <input name="pedido" required maxlength="30" placeholder="AVCI-00012" /></label>
+      <label>Correo donde quieres recibir la confirmación <input name="email" type="email" required maxlength="254" autocomplete="email" /></label>
+      <label>Productos que devuelves (opcional; vacío = todo el pedido) <textarea name="productos" rows="3" maxlength="500"></textarea></label>
+      <div class="trampa" aria-hidden="true"><label>Web <input name="web" tabindex="-1" autocomplete="off" /></label></div>
+      <button type="submit">Continuar</button>
+    </div>
+    <div id="paso-confirmar" hidden>
+      <p><strong>Vas a comunicarnos que desistes de esta compra:</strong></p>
+      <ul>
+        <li>Nombre: <span data-ver="nombre"></span></li>
+        <li>Pedido: <span data-ver="pedido"></span></li>
+        <li>Correo: <span data-ver="email"></span></li>
+        <li>Productos: <span data-ver="productos"></span></li>
+      </ul>
+      <button type="button" id="confirmar">Confirmar desistimiento</button>
+      <button type="button" id="corregir" class="borde">Corregir</button>
+    </div>
+    <p id="resultado" role="status" hidden></p>
+  </form>
+  <p>
+    También puedes escribirnos a <a href={`mailto:${EMPRESA.email}`}>{EMPRESA.email}</a>. Usaremos
+    estos datos solo para tramitar la devolución (<a href="/privacidad">Política de Privacidad</a>).
+  </p>
+
+  <script>
+    const form = document.getElementById('form-desistimiento') as HTMLFormElement;
+    const datosPaso = document.getElementById('paso-datos')!;
+    const confirmarPaso = document.getElementById('paso-confirmar')!;
+    const resultado = document.getElementById('resultado')!;
+    const confirmar = document.getElementById('confirmar') as HTMLButtonElement;
+    const leer = () => Object.fromEntries([...new FormData(form)].map(([k, v]) => [k, String(v).trim()]));
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (datosPaso.hidden) return;
+      const d = leer();
+      form.querySelectorAll<HTMLElement>('[data-ver]').forEach((s) => { s.textContent = d[s.dataset.ver!] || 'todo el pedido'; });
+      resultado.hidden = true;
+      datosPaso.hidden = true;
+      confirmarPaso.hidden = false;
+      confirmar.focus();
+    });
+    document.getElementById('corregir')!.addEventListener('click', () => {
+      resultado.hidden = true;
+      confirmarPaso.hidden = true;
+      datosPaso.hidden = false;
+    });
+    confirmar.addEventListener('click', async () => {
+      confirmar.disabled = true;
+      let mensaje = 'No se ha podido enviar. Inténtalo de nuevo o escríbenos por correo.';
+      try {
+        const res = await fetch('/api/desistimiento', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(leer()) });
+        const r = await res.json();
+        if (r.ok) {
+          confirmarPaso.hidden = true;
+          mensaje = `Hemos recibido tu desistimiento del pedido ${r.referencia} el ${r.cuando}. ` +
+            (r.acuse ? 'Te hemos enviado la confirmación por correo.' : 'No hemos podido enviarte la confirmación por correo: guarda una captura de esta página y escríbenos.');
+        } else if (r.error) mensaje = r.error;
+      } catch {}
+      resultado.textContent = mensaje;
+      resultado.hidden = false;
+      confirmar.disabled = false;
+    });
+  </script>
+
+  <style>
+    .desistir { border: 1px solid var(--color-border); border-radius: 12px; padding: 1.5rem; margin: 2rem 0; }
+    .desistir label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 1rem; }
+    .desistir input, .desistir textarea {
+      display: block; width: 100%; box-sizing: border-box; margin-top: 0.4rem; padding: 0.7rem 0.9rem;
+      border: 1px solid var(--color-border); border-radius: 6px; font: inherit; font-weight: 400;
+    }
+    .desistir button {
+      background: var(--color-primary); color: var(--color-primary-text); border: 1px solid var(--color-primary);
+      border-radius: 999px; padding: 0.8rem 1.8rem; font: inherit; font-weight: 700; cursor: pointer; margin: 0 0.5rem 0.5rem 0;
+    }
+    .desistir button.borde { background: #fff; color: var(--color-text); }
+    .desistir button:disabled { opacity: 0.6; }
+    .desistir span { overflow-wrap: anywhere; }
+    .trampa { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+    #resultado { margin: 1rem 0 0; font-weight: 600; }
+  </style>
+</Legal>
