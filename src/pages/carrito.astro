@@ -4,8 +4,10 @@ export const prerender = false;
 import Base from '../layouts/Base.astro';
 import { supabaseAdmin } from '../lib/supabase';
 import { ENVIO_BASE, ENVIO_GRATIS_DESDE } from '../lib/tienda';
+import { esAdmin } from '../lib/admin';
 
 const usuario = Astro.locals.user;
+const admin = esAdmin(usuario?.email);
 let aprobado = false;
 let direccionPerfil = '';
 if (usuario) {
@@ -25,6 +27,17 @@ if (usuario) {
 
     <div id="carrito-lleno" hidden>
       <ul id="lineas" class="lineas"></ul>
+
+      {admin && (
+        <div class="taurix">
+          <div>
+            <h2>Presupuesto para un cliente</h2>
+            <p>Se abre Taurix con estas líneas ya puestas, con los precios de tu catálogo de Taurix. No se crea ningún pedido.</p>
+            <p id="error-taurix" class="error" role="alert" hidden></p>
+          </div>
+          <button id="crear-presupuesto" type="button" class="boton">Crear presupuesto en Taurix</button>
+        </div>
+      )}
 
       {aprobado ? (
         <div class="pie">
@@ -233,6 +246,33 @@ if (usuario) {
       boton.textContent = 'Pedido con obligación de pago';
     });
 
+    // Solo admin: abre Taurix con un presupuesto nuevo relleno con este carrito.
+    $<HTMLButtonElement>('crear-presupuesto')?.addEventListener('click', async (e) => {
+      const boton = e.currentTarget as HTMLButtonElement;
+      const error = $('error-taurix')!;
+      error.hidden = true;
+      boton.disabled = true;
+      // La pestaña se abre ya, con el clic: después de esperar al servidor el navegador la bloquearía.
+      const pestana = window.open('', '_blank');
+      if (pestana) pestana.opener = null;
+      try {
+        const res = await fetch('/api/admin/presupuesto', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ items: leer() }),
+        });
+        const r = await res.json();
+        if (!res.ok || !r.url) throw new Error(r.error);
+        if (pestana) pestana.location.replace(r.url);
+        else window.location.href = r.url;
+      } catch (err) {
+        pestana?.close();
+        error.textContent = (err instanceof Error && !(err instanceof TypeError || err instanceof SyntaxError) && err.message) || 'No se pudo preparar el presupuesto. Inténtalo de nuevo.';
+        error.hidden = false;
+      }
+      boton.disabled = false;
+    });
+
     pintar();
   </script>
 
@@ -255,6 +295,12 @@ if (usuario) {
     :global(.linea .antes) { color: var(--color-muted); font-weight: 400; font-size: 0.85em; }
     :global(.linea .rebajado) { color: #d0021b; font-weight: 700; }
     :global(.linea .quitar) { border: none; background: none; font-size: 1.4rem; cursor: pointer; color: var(--color-muted); }
+
+    .taurix { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 1.5rem; padding: 1.25rem; background: #f5f5f5; border-radius: 8px; }
+    .taurix h2 { margin: 0 0 0.3rem; }
+    .taurix p { margin: 0; color: var(--color-muted); font-size: 0.92rem; }
+    .taurix .error { color: #b00020; margin-top: 0.4rem; }
+    .taurix .boton { flex-shrink: 0; }
 
     .pie { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2.5rem; margin-top: 1.5rem; }
     .codigo label { font-weight: 700; font-size: 0.9rem; }
@@ -297,6 +343,7 @@ if (usuario) {
     .vacio { text-align: center; padding: 3rem 0; }
 
     @media (max-width: 640px) {
+      .taurix { flex-direction: column; align-items: stretch; }
       :global(.linea) { grid-template-columns: 1fr 4rem 2rem; }
       :global(.linea .nombre) { grid-column: 1 / -1; }
       :global(.linea .unidad) { display: none; }
