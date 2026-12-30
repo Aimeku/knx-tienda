@@ -3,6 +3,7 @@
 export const prerender = false;
 
 import Base from '../layouts/Base.astro';
+import VerClave from '../components/VerClave.astro';
 import { supabaseAdmin } from '../lib/supabase';
 import { esAdmin } from '../lib/admin';
 import { EMPRESA } from '../lib/empresa';
@@ -82,7 +83,9 @@ if (user) {
 
         <form class="panel panel-login" data-panel="login" id="form-login">
           <input type="email" name="email" placeholder="Correo electrónico" aria-label="Correo electrónico" required />
-          <input type="password" name="password" placeholder="Contraseña" aria-label="Contraseña" required />
+          <VerClave>
+            <input type="password" name="password" placeholder="Contraseña" aria-label="Contraseña" required />
+          </VerClave>
           <p class="mensaje" hidden></p>
           <button type="submit" class="enviar">Iniciar sesión</button>
           <button type="button" class="enlace" id="ir-recuperar">¿Has olvidado tu contraseña?</button>
@@ -139,7 +142,9 @@ if (user) {
             </label>
             <label class="campo">
               <span>Contraseña <span class="req">*</span></span>
-              <input type="password" name="password" required minlength="8" maxlength="72" />
+              <VerClave>
+                <input type="password" name="password" required minlength="8" maxlength="72" aria-label="Contraseña" />
+              </VerClave>
             </label>
           </div>
 

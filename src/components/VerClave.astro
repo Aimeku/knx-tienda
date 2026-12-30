@@ -1,0 +1,61 @@
+---
+// Envuelve un <input type="password"> y le añade el ojo para ver lo escrito.
+// El input va dentro como contenido para conservar los estilos de cada página.
+---
+<span class="ver-clave">
+  <slot />
+  <button type="button" class="ojo" aria-label="Mostrar la contraseña" aria-pressed="false" title="Mostrar la contraseña">
+    <svg class="ojo-abierto" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z" /><circle cx="12" cy="12" r="3" />
+    </svg>
+    <svg class="ojo-tachado" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z" /><circle cx="12" cy="12" r="3" /><path d="M4 4l16 16" />
+    </svg>
+  </button>
+</span>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.ver-clave').forEach((caja) => {
+    const input = caja.querySelector('input')!;
+    const boton = caja.querySelector<HTMLButtonElement>('.ojo')!;
+    // Al verse pasa a ser un campo de texto: que el móvil no ponga mayúsculas ni corrija.
+    input.autocapitalize = 'off';
+    input.spellcheck = false;
+    const mostrar = (visible: boolean) => {
+      input.type = visible ? 'text' : 'password';
+      const texto = visible ? 'Ocultar la contraseña' : 'Mostrar la contraseña';
+      boton.setAttribute('aria-pressed', String(visible));
+      boton.setAttribute('aria-label', texto);
+      boton.title = texto;
+    };
+    boton.addEventListener('click', () => mostrar(input.type === 'password'));
+    // Al enviar se vuelve a ocultar (así el navegador también la reconoce y ofrece guardarla).
+    input.form?.addEventListener('submit', () => mostrar(false));
+  });
+</script>
+
+<style>
+  .ver-clave { position: relative; display: block; }
+  .ver-clave > :global(input) { width: 100% !important; padding-right: 3rem !important; }
+  /* Edge pone su propio ojo: con el nuestro saldrían dos. */
+  .ver-clave > :global(input::-ms-reveal) { display: none; }
+  .ojo {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 2.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    padding: 0;
+    color: var(--color-muted);
+    cursor: pointer;
+  }
+  .ojo:hover { color: var(--color-text); }
+  .ojo:focus-visible { outline: 2px solid var(--color-text); outline-offset: -6px; border-radius: 8px; }
+  .ojo-tachado, .ojo[aria-pressed='true'] .ojo-abierto { display: none; }
+  .ojo[aria-pressed='true'] .ojo-tachado { display: block; }
+</style>
