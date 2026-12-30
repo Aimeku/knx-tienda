@@ -1,0 +1,32 @@
+---
+// Va en el <head> del catálogo y de la ficha. La página sale de la caché igual para
+// todos, con «Inicia sesión para ver los precios». Si hay sesión, este script (antes de
+// pintar nada) marca la página y ese texto se ve como un hueco que está cargando hasta
+// que llegan los precios (terminarCarga() en lib/precios-navegador.ts).
+---
+<script is:inline>
+  // Misma comprobación que haySesion() en lib/precios-navegador.ts.
+  if (/(?:^|;\s*)sb-[^=;]+-auth-token/.test(document.cookie)) {
+    document.documentElement.dataset.precios = 'cargando';
+    // Por si el resto de la página no llegara a funcionar.
+    setTimeout(function () { delete document.documentElement.dataset.precios; }, 15000);
+  }
+</script>
+
+<style is:global>
+  html[data-precios='cargando'] :is([data-zona='precio-login'], [data-campo='texto-login'], [data-precio-texto]) {
+    color: transparent !important;
+    border-color: transparent !important;
+    background: #ececec !important;
+    border-radius: 6px;
+    pointer-events: none;
+    user-select: none;
+    animation: precios-cargando 1.1s ease-in-out infinite alternate;
+  }
+  html[data-precios='cargando'] [data-campo='texto-login'] { border-radius: 999px; }
+  html[data-precios='cargando'] [data-precio-texto] { width: fit-content; }
+  @keyframes precios-cargando { from { opacity: 1; } to { opacity: 0.5; } }
+  @media (prefers-reduced-motion: reduce) {
+    html[data-precios='cargando'] * { animation: none !important; }
+  }
+</style>
