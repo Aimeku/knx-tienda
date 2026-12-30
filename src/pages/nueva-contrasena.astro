@@ -6,6 +6,7 @@
 // los enlaces no lo gastan antes que el cliente.
 export const prerender = false;
 import Base from '../layouts/Base.astro';
+import VerClave from '../components/VerClave.astro';
 ---
 <Base title="Nueva contraseña | AVCI Smart Homes" description="Crea una contraseña nueva para tu cuenta.">
   <section class="nueva">
@@ -22,10 +23,14 @@ import Base from '../layouts/Base.astro';
       <form id="form-nueva" hidden>
         <p class="ayuda" id="fila-cuenta" hidden>Cuenta: <strong id="email-cuenta"></strong></p>
         <label>Contraseña nueva
-          <input type="password" name="password" minlength="8" required autocomplete="new-password" />
+          <VerClave>
+            <input type="password" name="password" minlength="8" required autocomplete="new-password" aria-label="Contraseña nueva" />
+          </VerClave>
         </label>
         <label>Repite la contraseña
-          <input type="password" name="repetir" minlength="8" required autocomplete="new-password" />
+          <VerClave>
+            <input type="password" name="repetir" minlength="8" required autocomplete="new-password" aria-label="Repite la contraseña" />
+          </VerClave>
         </label>
         <p class="nota">Mínimo 8 caracteres.</p>
         <p id="mensaje" class="mensaje" hidden></p>
