@@ -123,6 +123,7 @@ export const POST: APIRoute = async ({ request, cookies }) => {
         <p>Prepararemos el envío en cuanto recibamos el pago.</p>
         ${tabla}
         <p><strong>Envío a:</strong> ${e(direccion)}</p>
+        <p>Si compras como consumidor, tienes 14 días naturales desde que recibas el pedido para devolverlo sin dar explicaciones: <a href="https://avci.es/desistimiento">desistir del contrato aquí</a>. Los productos nuevos tienen 3 años de garantía legal. Más información en las <a href="https://avci.es/condiciones-generales-compra">condiciones de compra</a>.</p>
         <p>Gracias,<br>AVCI Smart Homes</p>`,
     }),
     enviarEmail({

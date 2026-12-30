@@ -27,6 +27,8 @@ const textos = {
     describe: 'Describe tu proyecto con tus palabras',
     placeholder: 'Ejemplo: Villa de obra nueva de 2 plantas y 350 m², con 4 dormitorios, salón, cocina, 3 baños, garaje y jardín. Quiero domótica KNX para luces y persianas, controlar el clima por habitaciones y manejarlo todo desde el móvil y una pantalla en el salón.',
     ayuda: 'Cuantos más detalles (plantas, estancias, persianas, clima, cámaras…), más ajustada será la estimación.',
+    avisoIa: 'Al pulsar «Analizar mi proyecto», una inteligencia artificial (Claude, de Anthropic) lee tu texto. No escribas datos personales.',
+    avisoIaEnlace: 'Más información',
     analizar: 'Analizar mi proyecto',
     saltar: 'Rellenar formulario',
     analizando: 'Analizando tu proyecto… puede tardar unos segundos.',
@@ -88,6 +90,8 @@ const textos = {
     describe: 'Describe your project in your own words',
     placeholder: 'Example: New-build villa on 2 floors, 350 m², with 4 bedrooms, living room, kitchen, 3 bathrooms, garage and garden. I want KNX home automation for lights and shutters, room-by-room climate control and to control everything from my phone and a touch screen in the living room.',
     ayuda: 'The more details you give (floors, rooms, shutters, climate, cameras…), the more accurate the estimate.',
+    avisoIa: 'When you click “Analyse my project”, an artificial intelligence (Claude, by Anthropic) reads your text. Please do not include personal data.',
+    avisoIaEnlace: 'More information',
     analizar: 'Analyse my project',
     saltar: 'Fill in the form',
     analizando: 'Analysing your project… this can take a few seconds.',
@@ -221,6 +225,7 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
       <label class="etiqueta" for="descripcion">{textos.describe}</label>
       <textarea id="descripcion" rows="7" maxlength={MAX_DESCRIPCION} placeholder={textos.placeholder}></textarea>
       <p class="ayuda">{textos.ayuda} <span class="contador"><span id="contador">0</span>/{MAX_DESCRIPCION}</span></p>
+      <p class="aviso-privacidad">{textos.avisoIa} <a href="/privacidad" target="_blank">{textos.avisoIaEnlace}</a></p>
       <div class="planos-paso1">
         <p class="etiqueta">{textos.planosLegend} <small>{textos.planosAyuda}</small></p>
         <div class="subir-planos">
@@ -701,6 +706,8 @@ const estOtras = ESTANCIAS.filter((k) => !PRINCIPALES.includes(k));
     textarea:focus, input:focus, select:focus { outline: none; border-color: var(--color-primary); }
     .ayuda { font-size: 0.85rem; color: var(--color-muted); display: flex; justify-content: space-between; gap: 1rem; margin: 0.5rem 0 0; }
     .contador { white-space: nowrap; }
+    .aviso-privacidad { font-size: 0.8rem; color: var(--color-muted); margin: 0.5rem 0 0; }
+    .aviso-privacidad a { color: var(--color-text); }
     .rango strong, .rango .iva { white-space: nowrap; }
 
     .acciones { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; margin-top: 1.75rem; }

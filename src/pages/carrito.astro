@@ -68,7 +68,7 @@ if (usuario) {
               <span>He leído y acepto las <a href="/condiciones-generales-compra" target="_blank">condiciones generales de compra</a>.</span>
             </label>
 
-            <button id="confirmar" type="submit" class="boton">Confirmar pedido</button>
+            <button id="confirmar" type="submit" class="boton">Pedido con obligación de pago</button>
             <p id="error" class="error" hidden></p>
           </form>
         </div>
@@ -230,7 +230,7 @@ if (usuario) {
       }
       error.hidden = false;
       boton.disabled = false;
-      boton.textContent = 'Confirmar pedido';
+      boton.textContent = 'Pedido con obligación de pago';
     });
 
     pintar();

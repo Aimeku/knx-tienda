@@ -252,7 +252,8 @@ const hrefProyecto = (slug: string) => (lang === 'en' ? `/en/proyectos/${slug}` 
             <input type="checkbox" name="privacidad" required />
             {t('footer.privacidadPre')} <a href="/privacidad">{t('footer.privacidadLink')}</a>
           </label>
-          <p class="footer-newsletter-ok" hidden>{t('footer.graciasSuscribirte')}</p>
+          <p class="footer-newsletter-ok" data-ok role="status" hidden>{t('footer.graciasSuscribirte')}</p>
+          <p class="footer-newsletter-error" data-error role="alert" hidden>{t('footer.errorSuscribirte')}</p>
           <button type="submit">{t('footer.enviar')}</button>
         </form>
       </div>
@@ -273,9 +274,11 @@ const hrefProyecto = (slug: string) => (lang === 'en' ? `/en/proyectos/${slug}` 
 
     <div class="footer-legal">
       <a href="/aviso-legal">{t('footer.avisoLegal')}</a>
+      <a href="/terminos-de-uso">{t('footer.terminosUso')}</a>
       <a href="/privacidad">{t('footer.politicaPrivacidad')}</a>
       <a href="/cookies">{t('footer.politicaCookies')}</a>
       <a href="/condiciones-generales-compra">{t('footer.condicionesCompra')}</a>
+      <a href="/desistimiento">{t('footer.desistir')}</a>
     </div>
 
     <p class="footer-copy">&copy; {new Date().getFullYear()}. AVCI. {t('footer.derechos')}</p>
@@ -304,14 +307,9 @@ const hrefProyecto = (slug: string) => (lang === 'en' ? `/en/proyectos/${slug}` 
   </script>
 
   <script>
-    // Newsletter: solo la interfaz por ahora, sin conectar a ningún servicio de envío.
-    const newsletterForm = document.getElementById('newsletter-form') as HTMLFormElement | null;
-    newsletterForm?.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const ok = newsletterForm.querySelector('.footer-newsletter-ok') as HTMLElement | null;
-      if (ok) ok.hidden = false;
-      newsletterForm.reset();
-    });
+    // Newsletter: el correo llega a info@avci.es (src/pages/api/contacto.ts).
+    import { conectarFormulario } from '../lib/contacto-navegador';
+    conectarFormulario(document.getElementById('newsletter-form') as HTMLFormElement | null, 'newsletter');
   </script>
 
   <script>
@@ -968,6 +966,7 @@ const hrefProyecto = (slug: string) => (lang === 'en' ? `/en/proyectos/${slug}` 
     }
     .footer-checkbox input { accent-color: var(--color-primary); margin-top: 0.2rem; }
     .footer-checkbox a { color: #ccc; padding: 0; display: inline; }
+    .footer-newsletter-error { color: #ff8a8a; font-size: 0.85rem; margin: 0; }
     .footer-newsletter-ok { color: #7fd88a; font-size: 0.85rem; margin: 0; }
     .footer-newsletter button {
       background: #fff;
