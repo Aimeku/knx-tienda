@@ -38,9 +38,6 @@ export const GET: APIRoute = async ({ url, locals }) => {
   const usuario = locals.user;
   if (!COMPRAS_ACTIVAS || !usuario) return responder({ estado: 'anonimo' });
 
-  const { data: perfil } = await supabaseAdmin.from('perfiles').select('estado, codigo_descuento').eq('id', usuario.id).maybeSingle();
-  if (perfil?.estado !== 'aprobado') return responder({ estado: 'pendiente' });
-
   const productoId = url.searchParams.get('producto');
   const ids = productoId
     ? [productoId]
@@ -49,13 +46,17 @@ export const GET: APIRoute = async ({ url, locals }) => {
     return responder({ error: 'Petición no válida' }, 400);
   }
 
-  const descuento = await descuentoDeCuenta(perfil.codigo_descuento);
-  const { data: filas, error } = await supabaseAdmin
-    .from('productos')
-    .select('id, precio, precio_oferta')
-    .in('id', ids)
-    .eq('activo', true);
+  // Todo a la vez para que el precio salga cuanto antes (nada sale de aquí si la
+  // cuenta no está aprobada).
+  const [{ data: perfil }, { data: filas, error }, resVariantes] = await Promise.all([
+    supabaseAdmin.from('perfiles').select('estado, codigo_descuento').eq('id', usuario.id).maybeSingle(),
+    supabaseAdmin.from('productos').select('id, precio, precio_oferta').in('id', ids).eq('activo', true),
+    productoId ? supabaseAdmin.from('producto_variantes').select('id, precio_extra').eq('producto_id', productoId) : null,
+  ]);
+  if (perfil?.estado !== 'aprobado') return responder({ estado: 'pendiente' });
   if (error) return responder({ error: 'No se pudieron cargar los precios' }, 500);
+
+  const descuento = await descuentoDeCuenta(perfil.codigo_descuento);
 
   const precios: Record<string, PrecioProducto> = {};
   for (const f of filas ?? []) {
@@ -79,11 +80,7 @@ export const GET: APIRoute = async ({ url, locals }) => {
   // En la ficha: sobreprecio de cada variante, con IVA (como lo guardaba antes el botón del carrito).
   let variantes: Record<string, number> | undefined;
   if (productoId) {
-    const { data: filasVariantes } = await supabaseAdmin
-      .from('producto_variantes')
-      .select('id, precio_extra')
-      .eq('producto_id', productoId);
-    variantes = Object.fromEntries((filasVariantes ?? []).map((v) => [v.id, conIva(Number(v.precio_extra) || 0)]));
+    variantes = Object.fromEntries((resVariantes?.data ?? []).map((v) => [v.id, conIva(Number(v.precio_extra) || 0)]));
   }
 
   return responder({

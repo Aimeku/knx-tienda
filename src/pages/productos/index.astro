@@ -4,6 +4,7 @@
 export const prerender = false;
 
 import Base from '../../layouts/Base.astro';
+import PreciosCargando from '../../components/PreciosCargando.astro';
 import { supabase } from '../../lib/supabase';
 import { COMPRAS_ACTIVAS } from '../../lib/tienda';
 
@@ -338,6 +339,7 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
   title={`${titulo} | AVCI Smart Homes`}
   description="Catálogo de productos KNX, mecanismos, iluminación y sonido de AVCI Smart Homes."
 >
+  {COMPRAS_ACTIVAS && <PreciosCargando slot="head" />}
   <div class="catalogo">
     <aside class="filtros" id="panel-filtros">
       <div class="filtros-cabecera">
@@ -547,19 +549,29 @@ const paginasVisibles = [...new Set([1, pagina - 1, pagina, pagina + 1, totalPag
   </div>
 
   <script>
-    import { pedirPrecios } from '../../lib/precios-navegador';
+    import { pedirPrecios, empezarCarga, terminarCarga } from '../../lib/precios-navegador';
+
+    import type { PrecioProducto } from '../api/precios';
 
     // Precios de las tarjetas que hay en pantalla (solo cuentas aprobadas; la
     // página llega sin precios porque está en la caché de Vercel).
     async function cargarPrecios() {
       const textos = [...document.querySelectorAll<HTMLElement>('[data-precio-texto]')];
       const ids = [...new Set(textos.map((t) => t.dataset.precioTexto ?? '').filter(Boolean))];
-      if (ids.length === 0) return;
-      const r = await pedirPrecios(`ids=${ids.join(',')}`);
-      if (!r || r.estado !== 'aprobado') return;
+      const carga = empezarCarga();
+      const r = ids.length ? await pedirPrecios(`ids=${ids.join(',')}`) : null;
+      if (r?.estado === 'aprobado') pintarPrecios(textos, r.precios);
+      else if (ids.length && r?.estado !== 'anonimo') {
+        // Con sesión, pero sin precios: no tiene sentido decirle que inicie sesión.
+        for (const texto of textos) texto.textContent = r ? 'Cuenta pendiente de aprobación' : 'Precio no disponible ahora';
+      }
+      terminarCarga(carga);
+    }
+
+    function pintarPrecios(textos: HTMLElement[], precios: Record<string, PrecioProducto>) {
       for (const texto of textos) {
         const id = texto.dataset.precioTexto ?? '';
-        const precio = r.precios[id];
+        const precio = precios[id];
         const importe = document.querySelector<HTMLElement>(`[data-precio-importe="${id}"]`);
         if (precio?.tienePrecio && importe) {
           const antes = importe.querySelector<HTMLElement>('.precio-antes');

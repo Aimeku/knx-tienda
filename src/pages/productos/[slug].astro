@@ -7,6 +7,7 @@
 export const prerender = false;
 
 import Base from '../../layouts/Base.astro';
+import PreciosCargando from '../../components/PreciosCargando.astro';
 import { supabaseAdmin } from '../../lib/supabase';
 import type { Documento, Especificacion, Producto, ProductoVariante } from '../../lib/supabase';
 import { COMPRAS_ACTIVAS } from '../../lib/tienda';
@@ -75,6 +76,7 @@ const documentos: Documento[] =
       : [];
 ---
 <Base title={`${producto.nombre} | AVCI Smart Homes`} description={producto.descripcion_corta ?? undefined}>
+  {COMPRAS_ACTIVAS && <PreciosCargando slot="head" />}
   <div class="ficha">
     <div class="imagenes">
       {producto.imagen_principal ? (
@@ -414,7 +416,7 @@ const documentos: Documento[] =
   </style>
 
   <script>
-    import { pedirPrecios } from '../../lib/precios-navegador';
+    import { pedirPrecios, empezarCarga, terminarCarga } from '../../lib/precios-navegador';
 
     // Precio y compra según la cuenta (la página llega igual para todos, desde la
     // caché de Vercel). Sin sesión se queda como está: «Inicia sesión…».
@@ -422,11 +424,15 @@ const documentos: Documento[] =
     const zona = (nombre: string) => document.querySelector<HTMLElement>(`[data-zona="${nombre}"]`);
     const campo = (nombre: string) => document.querySelector<HTMLElement>(`[data-campo="${nombre}"]`);
     if (boton?.dataset.id) {
+      const carga = empezarCarga();
       pedirPrecios(`producto=${boton.dataset.id}`).then((r) => {
-        if (!r || r.estado === 'anonimo') return;
-        if (r.estado === 'pendiente') {
-          const texto = campo('texto-login');
-          if (texto) texto.textContent = 'Tu cuenta está pendiente de aprobación';
+        if (r?.estado === 'anonimo') return;
+        if (!r || r.estado === 'pendiente') {
+          // Con sesión, pero sin precios: no tiene sentido decirle que inicie sesión.
+          zona('precio-login')!.textContent = r
+            ? 'Verás los precios cuando aprobemos tu cuenta'
+            : 'No se ha podido cargar el precio. Recarga la página.';
+          campo('texto-login')!.textContent = r ? 'Tu cuenta está pendiente de aprobación' : 'Ir a mi cuenta';
           return;
         }
         const precio = r.precios[boton.dataset.id ?? ''];
@@ -451,7 +457,7 @@ const documentos: Documento[] =
         boton.dataset.preciosVariantes = JSON.stringify(r.variantes ?? {});
         zona('precio-aprobado')!.hidden = false;
         zona('compra-aprobado')!.hidden = false;
-      });
+      }).finally(() => terminarCarga(carga));
     }
 
     // Pestañas de la ficha (Descripción / Información adicional / Valoraciones / Documentación).
