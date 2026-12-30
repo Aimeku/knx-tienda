@@ -1,119 +1,163 @@
 ---
 export const prerender = true;
 import Legal from '../layouts/Legal.astro';
+import { EMPRESA, FECHA_LEGAL } from '../lib/empresa';
+import { ENVIO_BASE, ENVIO_GRATIS_DESDE, conIva, formatoPrecio } from '../lib/tienda';
 ---
-<Legal title="Condiciones Generales de Compra | AVCI Smart Homes" description="Condiciones generales de contratación de avci.es.">
+<Legal title="Condiciones Generales de Compra | AVCI Smart Homes" description="Pedidos, precios, envíos, devoluciones y garantía en avci.es.">
   <h1>Condiciones Generales de Compra</h1>
-  <p class="updated">Actualización: marzo 2025</p>
+  <p class="updated">Última actualización: {FECHA_LEGAL}</p>
 
-  <h2>1. Objeto y Aceptación</h2>
+  <h2>1. Quién vende</h2>
   <p>
-    Este documento contractual regirá la contratación de productos y servicios a través del
-    sitio web https://avci.es/, propiedad de Clever Integration SL, en adelante PRESTADOR.
+    El vendedor es {EMPRESA.razonSocial} ({EMPRESA.marca}), NIF {EMPRESA.nif}, con domicilio en{' '}
+    {EMPRESA.direccion}. Puedes contactar con nosotros en{' '}
+    <a href={`mailto:${EMPRESA.email}`}>{EMPRESA.email}</a> o en el {EMPRESA.telefonos}.
   </p>
-  <p>La aceptación de este documento conlleva que el USUARIO:</p>
+  <p>
+    Estas condiciones se aplican a todas las compras hechas en avci.es. Los apartados que hablan de{' '}
+    <strong>consumidores</strong> se aplican a quien compra para un uso ajeno a su actividad
+    profesional o empresarial.
+  </p>
+
+  <h2>2. Cómo se compra</h2>
+  <ol>
+    <li>Crea una cuenta y espera a que la aprobemos.</li>
+    <li>Añade productos al carrito y revisa las cantidades, el envío y el total. Ahí puedes corregir cualquier error.</li>
+    <li>Indica la dirección de envío y el teléfono, acepta estas condiciones y confirma el pedido.</li>
+    <li>Recibirás un correo con el resumen del pedido y los datos para pagar.</li>
+  </ol>
+  <p>
+    Al confirmar el pedido te comprometes a pagarlo. Guardamos los datos de cada pedido y puedes
+    pedirnos una copia. El contrato se hace en español.
+  </p>
+  <p>
+    Si un producto deja de estar disponible o hay un error evidente en el precio, te avisaremos lo
+    antes posible para que decidas si quieres una alternativa o anular el pedido. Si lo anulas, te
+    devolveremos lo que hayas pagado.
+  </p>
+
+  <h2>3. Precios</h2>
+  <p>
+    Los precios están en euros. En el catálogo se muestran <strong>sin IVA</strong> («+ IVA»); en la
+    ficha de cada producto verás también el precio con IVA. En el carrito y en el total del pedido
+    el <strong>IVA ya está incluido</strong>. El precio válido es el que aparece al confirmar el
+    pedido.
+  </p>
+
+  <h2>4. Gastos de envío</h2>
+  <p>
+    El envío cuesta {formatoPrecio(ENVIO_BASE)} + IVA ({formatoPrecio(conIva(ENVIO_BASE))} con IVA) por
+    pedido. Es gratis si los productos, después de aplicar los descuentos, suman{' '}
+    {formatoPrecio(ENVIO_GRATIS_DESDE)} + IVA ({formatoPrecio(conIva(ENVIO_GRATIS_DESDE))} con IVA) o
+    más. El importe exacto aparece en el carrito antes de confirmar.
+  </p>
+
+  <h2>5. Pago</h2>
+  <p>
+    El pago se hace por transferencia bancaria. Al confirmar el pedido te mostramos, y te enviamos
+    por correo, el importe, el IBAN y el concepto que debes poner. Empezamos a preparar el pedido
+    cuando recibimos el pago.
+  </p>
+
+  <h2>6. Entrega</h2>
+  <p>
+    Enviamos el pedido a la dirección que indiques. Lo entregaremos sin demora indebida y, salvo que
+    acordemos otra cosa contigo, en un plazo máximo de 30 días naturales desde que confirmas el
+    pedido, siempre que hayamos recibido el pago. Si no podemos cumplirlo, te avisaremos. Si eres
+    consumidor y tampoco lo entregamos en el plazo adicional que nos des, podrás anular el pedido y
+    te devolveremos el dinero.
+  </p>
+  <p>
+    Revisa el paquete al recibirlo. Si llega dañado o falta algo, avísanos cuanto antes con fotos
+    para gestionarlo con el transportista. Avisar más tarde no te hace perder la garantía legal.
+  </p>
+
+  <h2 id="desistimiento">7. Derecho de desistimiento (devoluciones en 14 días)</h2>
+  <p>
+    Si eres consumidor, puedes devolver tu compra <strong>sin dar ningún motivo</strong> en los{' '}
+    <strong>14 días naturales</strong> siguientes al día en que tú, o quien hayas indicado, recibáis
+    el producto. Si el pedido llega en varias entregas, el plazo cuenta desde la última.
+  </p>
+  <h3>Cómo hacerlo</h3>
+  <p>
+    Comunícanoslo de forma clara antes de que acabe el plazo, por correo a{' '}
+    <a href={`mailto:${EMPRESA.email}?subject=Desistimiento%20del%20pedido`}>{EMPRESA.email}</a> o por
+    carta a nuestra dirección. Puedes usar el modelo del final de esta página, aunque no es
+    obligatorio.
+  </p>
+  <h3>Qué pasa después</h3>
   <ul>
-    <li>Ha leído, entiende y comprende lo aquí expuesto.</li>
-    <li>Es una persona con capacidad suficiente para contratar.</li>
-    <li>Asume todas las obligaciones aquí dispuestas.</li>
+    <li>
+      <strong>Reembolso:</strong> te devolveremos todo lo pagado, incluido el envío normal de ida, en
+      un máximo de 14 días naturales desde que nos avises. Usaremos el mismo medio de pago, salvo que
+      acordemos otro. Podemos esperar a recibir los productos o la prueba de que los has enviado.
+    </li>
+    <li><strong>Devolución:</strong> envíanos los productos en un máximo de 14 días naturales desde que nos avises.</li>
+    <li><strong>Gastos de devolución:</strong> el coste directo de devolver los productos corre de tu cuenta.</li>
+    <li>
+      <strong>Estado del producto:</strong> puedes probarlo como lo harías en una tienda. Si pierde
+      valor por usarlo más allá de lo necesario para comprobar cómo es y cómo funciona (por ejemplo,
+      por haberlo instalado), podremos descontar esa pérdida de valor.
+    </li>
   </ul>
+  <h3>Cuándo no se aplica</h3>
   <p>
-    Estas condiciones tendrán un periodo de validez indefinido y serán aplicables a todas las
-    contrataciones realizadas a través del sitio web del PRESTADOR.
-  </p>
-  <p>
-    El PRESTADOR informa que el comercio es responsable y conoce la legislación vigente de los
-    países a los que envía los productos y se reserva el derecho de modificar unilateralmente las
-    condiciones, sin que ello pueda afectar a los bienes o promociones que fueron adquiridos
-    previamente a la modificación.
+    No hay derecho de desistimiento en los productos hechos a medida o claramente personalizados, ni
+    en los demás casos del artículo 103 de la Ley General para la Defensa de los Consumidores y
+    Usuarios. Tampoco en las compras hechas como empresa o profesional.
   </p>
 
-  <h2>2. Identidad de las Partes Contratantes</h2>
+  <h2>8. Garantía legal</h2>
   <p>
-    Por un lado, el proveedor de los bienes o servicios contratados por el USUARIO es Clever
-    Integration SL, con domicilio social en Centro Comercial, Av. Petunias, 32, Local 3, CP
-    29697, San Pedro de Alcántara (Málaga), NIF B05425343 y con teléfono de atención al
-    cliente/USUARIO 639 701 521 / 648 443 012.
+    Si eres consumidor, los productos nuevos tienen una garantía legal de <strong>3 años</strong>{' '}
+    desde la entrega. Si un producto es defectuoso o no es lo que compraste, puedes elegir entre la
+    reparación o la sustitución, gratis, salvo que una de ellas sea imposible o desproporcionada. Si
+    eso no lo soluciona, puedes pedir una rebaja del precio o anular la compra según marca la ley.
   </p>
   <p>
-    Y de otra, el USUARIO, registrado en el sitio web mediante un nombre de usuario y contraseña,
-    sobre los que tiene responsabilidad plena de uso y custodia, y es responsable de la veracidad
-    de los datos personales facilitados al PRESTADOR.
+    La garantía no cubre los daños por una instalación incorrecta que no hayamos hecho nosotros, un
+    mal uso o el desgaste normal. En las compras de empresas y profesionales se aplican las garantías
+    del Código Civil y del Código de Comercio, además de la que ofrezca el fabricante.
+  </p>
+  <p>Para usarla, escríbenos a <a href={`mailto:${EMPRESA.email}`}>{EMPRESA.email}</a> con el número de pedido y una descripción del problema.</p>
+
+  <h2>9. Atención al cliente y reclamaciones</h2>
+  <p>
+    Puedes enviarnos cualquier reclamación por correo, por teléfono o en nuestra dirección. Tenemos
+    hojas de quejas y reclamaciones a tu disposición. Si eres consumidor, también puedes acudir a la
+    oficina de consumo de tu municipio o comunidad autónoma.
   </p>
 
-  <h2>3. Objeto del Contrato</h2>
+  <h2>10. Protección de datos</h2>
   <p>
-    El presente contrato tiene por objeto regular la relación contractual de compraventa nacida
-    entre el PRESTADOR y el USUARIO en el momento en que éste acepta durante el proceso de
-    contratación en línea la casilla correspondiente. La relación contractual de compraventa
-    conlleva la entrega, a cambio de un precio determinado y públicamente expuesto a través del
-    sitio web, de un producto o servicio concreto.
+    Usamos tus datos para gestionar el pedido, como explica la{' '}
+    <a href="/privacidad">Política de Privacidad</a>.
   </p>
 
-  <h2>4. Procedimiento de Contratación</h2>
+  <h2>11. Ley aplicable y tribunales</h2>
   <p>
-    El USUARIO, para poder acceder a los servicios o productos ofrecidos por el PRESTADOR,
-    deberá darse de alta a través del sitio web mediante la creación de una cuenta de usuario.
-    Por ello, el USUARIO deberá proporcionar de manera libre y voluntaria los datos personales
-    que le serán requeridos, los cuales se tratarán de conformidad con lo dispuesto en las
-    normativas vigentes en protección de datos personales, el Reglamento (UE) 2016/679 de 27 de
-    abril de 2016 (GDPR) relativo a la protección de las personas físicas en lo que respecta al
-    tratamiento de datos personales y a la libre circulación de estos datos y detallado en el
-    <a href="/aviso-legal">Aviso Legal</a> y la <a href="/privacidad">Política de Privacidad</a>
-    de este sitio web.
+    Se aplica la ley española. Si eres consumidor, puedes acudir a los tribunales de tu domicilio y
+    conservas la protección de las normas de consumo de tu país de residencia. Si compras como
+    empresa o profesional, las partes se someten a los tribunales del domicilio de{' '}
+    {EMPRESA.razonSocial}.
+  </p>
+  <p>
+    Las condiciones que valen para cada pedido son las publicadas en el momento de confirmarlo. Los
+    cambios posteriores no le afectan.
   </p>
 
-  <h2>5. Precio y Plazo de Validez de la Oferta</h2>
-  <p>
-    Los precios indicados en el sitio web incluyen el Impuesto sobre el Valor Añadido (IVA) y
-    cualquier otro impuesto que fuera de aplicación y son expresados en euro (€). Estos precios,
-    salvo que se indique lo contrario, no incluyen los costos de envío o cualquier otro servicio
-    adicional.
-  </p>
-
-  <h2>6. Gastos de Transporte</h2>
-  <p>
-    Los costes de envío serán añadidos al total del importe de los productos seleccionados antes
-    de confirmar la compra y completar el proceso de pago. El PRESTADOR informará al USUARIO
-    sobre estos costos, que dependen del peso de los productos y la dirección de entrega.
-  </p>
-
-  <h2>7. Forma de Pago y Ejecución de la Orden</h2>
-  <p>
-    El pago se realizará por transferencia bancaria, a la cuenta y con el concepto (número de
-    pedido) que se indican al confirmar el pedido y en el email de confirmación. Una vez recibido el pago, el PRESTADOR procederá a la preparación y envío del
-    pedido según los términos especificados en la confirmación de compra.
-  </p>
-
-  <h2>8. Envío de Pedidos</h2>
-  <p>
-    Los pedidos serán enviados a la dirección de entrega que el USUARIO haya indicado durante el
-    proceso de compra. Los tiempos de entrega pueden variar dependiendo del destino y la
-    modalidad de envío seleccionada.
-  </p>
-
-  <h2>9. Derecho de Desistimiento</h2>
-  <p>
-    El USUARIO tiene derecho a desistir del contrato en un plazo de 14 días naturales sin
-    necesidad de justificación. Este plazo expirará a los 14 días naturales del día que el
-    USUARIO o un tercero indicado por el USUARIO, distinto del transportista, adquirió la
-    posesión material de los bienes.
-  </p>
-
-  <h2>10. Garantías y Devoluciones</h2>
-  <p>
-    Todos los productos vendidos a través de este sitio web cuentan con una garantía legal de dos
-    años conforme al Real Decreto Legislativo 1/2007, de 16 de noviembre. Si el producto
-    entregado es defectuoso o no corresponde con lo solicitado, el USUARIO podrá optar por la
-    sustitución del producto, la reducción del precio o la resolución del contrato.
-  </p>
-
-  <h2>11. Ley Aplicable y Jurisdicción</h2>
-  <p>
-    Estas condiciones se regirán o interpretarán conforme a la legislación española en aquello
-    que no esté expresamente establecido. El PRESTADOR y el USUARIO acuerdan someter cualquier
-    controversia que pudiera suscitarse de la prestación de los productos o servicios objeto de
-    estas Condiciones, a los juzgados y tribunales del domicilio del PRESTADOR, renunciando
-    expresamente a cualquier otro fuero que pudiera corresponderles.
-  </p>
+  <h2>Modelo de formulario de desistimiento</h2>
+  <p>Solo tienes que rellenarlo y enviarlo si quieres desistir del contrato.</p>
+  <div class="modelo">
+    <p>A la atención de {EMPRESA.razonSocial}, {EMPRESA.direccion}, {EMPRESA.email}:</p>
+    <p>Por la presente le comunico/comunicamos (*) que desisto de mi/desistimos de nuestro (*) contrato de venta del siguiente bien/prestación del siguiente servicio (*):</p>
+    <p>Número de pedido:</p>
+    <p>Pedido el/recibido el (*):</p>
+    <p>Nombre del consumidor y usuario o de los consumidores y usuarios:</p>
+    <p>Domicilio del consumidor y usuario o de los consumidores y usuarios:</p>
+    <p>Firma del consumidor y usuario o de los consumidores y usuarios (solo si el formulario se presenta en papel):</p>
+    <p>Fecha:</p>
+    <p>(*) Táchese lo que no proceda.</p>
+  </div>
 </Legal>

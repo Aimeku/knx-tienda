@@ -12,7 +12,7 @@ const { title, description } = Astro.props;
     <slot />
   </article>
 
-  <style>
+  <style is:global>
     .legal { max-width: 820px; margin: 0 auto; padding: 4rem 2rem 6rem; line-height: 1.7; }
     .legal h1 { font-size: 2rem; margin: 0 0 2.5rem; }
     .legal h2 { font-size: 1.25rem; margin: 2.5rem 0 1rem; }
@@ -22,8 +22,13 @@ const { title, description } = Astro.props;
     .legal li { margin-bottom: 0.5rem; }
     .legal a { color: var(--color-text); text-decoration: underline; }
     .legal .updated { color: var(--color-muted); font-size: 0.85rem; margin: -1.5rem 0 2.5rem; }
+    .legal ol { margin: 0 0 1rem; padding-left: 1.4rem; color: #333; }
+    .legal .tabla { overflow-x: auto; margin: 1rem 0 2rem; }
+    .legal .tabla table { min-width: 640px; margin: 0; }
+    .legal .modelo { border: 1px solid var(--color-border); border-radius: 8px; padding: 1.25rem 1.5rem; }
+    .legal .modelo p:last-child { margin-bottom: 0; }
     .legal table { width: 100%; border-collapse: collapse; margin: 1rem 0 2rem; font-size: 0.9rem; }
     .legal table th,
-    .legal table td { text-align: left; padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--color-border); }
+    .legal table td { text-align: left; vertical-align: top; padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--color-border); }
   </style>
 </Base>

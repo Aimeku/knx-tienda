@@ -5,6 +5,7 @@ import { supabaseAdmin } from '../../lib/supabase';
 import { enviarEmail } from '../../lib/email';
 import { ADMIN_EMAILS } from '../../lib/admin';
 import { escaparHtml as e } from '../../lib/pedidos';
+import { VERSION_LEGAL } from '../../lib/empresa';
 
 const json = (cuerpo: unknown, status: number) =>
   new Response(JSON.stringify(cuerpo), { status, headers: { 'Content-Type': 'application/json' } });
@@ -49,6 +50,9 @@ export const POST: APIRoute = async ({ request }) => {
   if (password.length < 8) return json({ error: 'La contraseña debe tener al menos 8 caracteres.' }, 400);
   if (password.length > 72) return json({ error: 'La contraseña no puede tener más de 72 caracteres.' }, 400);
 
+  // La casilla es obligatoria también aquí, no solo en el formulario.
+  if (body.terminos !== true) return json({ error: 'Tienes que aceptar los términos de uso para crear la cuenta.' }, 400);
+
   // Creamos el usuario ya confirmado (email_confirm: true): no hace falta
   // que confirme su email, porque de todas formas no podrá entrar hasta
   // que aprobemos su perfil manualmente.
@@ -56,6 +60,9 @@ export const POST: APIRoute = async ({ request }) => {
     email,
     password,
     email_confirm: true,
+    // Prueba de la aceptación: qué versión de los textos y cuándo. Va en
+    // app_metadata, que el usuario no puede cambiar (se ve en Supabase > Authentication).
+    app_metadata: { terminos_version: VERSION_LEGAL, terminos_aceptados: new Date().toISOString() },
   });
 
   if (userError || !userData.user) {

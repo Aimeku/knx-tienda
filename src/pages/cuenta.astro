@@ -5,6 +5,7 @@ export const prerender = false;
 import Base from '../layouts/Base.astro';
 import { supabaseAdmin } from '../lib/supabase';
 import { esAdmin } from '../lib/admin';
+import { EMPRESA } from '../lib/empresa';
 
 const tiposProfesional = [
   { value: 'integrador-pro', label: 'Integradores PRO' },
@@ -148,9 +149,22 @@ if (user) {
           </div>
 
           <label class="privacidad">
-            <input type="checkbox" name="privacidad" required />
-            He leído y acepto la <a href="/privacidad">política de privacidad</a>
+            <input type="checkbox" name="terminos" required />
+            <span>
+              Acepto los <a href="/terminos-de-uso" target="_blank">términos de uso</a> y he leído la{' '}
+              <a href="/privacidad" target="_blank">política de privacidad</a>. <span class="req">*</span>
+            </span>
           </label>
+
+          <!-- Información básica de protección de datos (art. 11 LOPDGDD). -->
+          <div class="info-datos">
+            <p><strong>Información básica sobre tus datos</strong></p>
+            <p><strong>Responsable:</strong> {EMPRESA.razonSocial}.</p>
+            <p><strong>Para qué:</strong> revisar tu solicitud y gestionar tu cuenta y tus pedidos.</p>
+            <p><strong>Base legal:</strong> el contrato y los pasos previos que nos pides.</p>
+            <p><strong>Quién los recibe:</strong> nuestros proveedores técnicos, algunos fuera de la UE con garantías adecuadas. No los vendemos.</p>
+            <p><strong>Tus derechos:</strong> acceder, rectificar, suprimir y otros, escribiendo a <a href={`mailto:${EMPRESA.email}`}>{EMPRESA.email}</a>. Más información en la <a href="/privacidad" target="_blank">política de privacidad</a>.</p>
+          </div>
 
           <p class="mensaje" hidden></p>
           <button type="submit" class="enviar">Registrarse</button>
@@ -293,6 +307,7 @@ if (user) {
           direccion: datos.get('direccion'),
           email: datos.get('email'),
           password: datos.get('password'),
+          terminos: datos.get('terminos') === 'on',
           web: datos.get('web'),
           abierto: formularioAbierto,
         }),
@@ -401,6 +416,17 @@ if (user) {
     }
     .privacidad input { accent-color: var(--color-primary); margin-top: 0.2rem; }
     .privacidad a { color: var(--color-text); }
+    .info-datos {
+      background: #f7f7f7;
+      border-radius: 8px;
+      padding: 0.9rem 1rem;
+      font-size: 0.78rem;
+      line-height: 1.5;
+      color: var(--color-muted);
+    }
+    .info-datos p { margin: 0 0 0.25rem; }
+    .info-datos p:last-child { margin-bottom: 0; }
+    .info-datos a { color: var(--color-text); }
 
     .enlace {
       align-self: flex-start;

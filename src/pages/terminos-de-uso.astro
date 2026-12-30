@@ -1,0 +1,100 @@
+---
+export const prerender = true;
+import Legal from '../layouts/Legal.astro';
+import { EMPRESA, FECHA_LEGAL } from '../lib/empresa';
+---
+<Legal title="Términos de Uso | AVCI Smart Homes" description="Normas de uso de avci.es y de las cuentas de usuario.">
+  <h1>Términos de Uso</h1>
+  <p class="updated">Última actualización: {FECHA_LEGAL}</p>
+
+  <h2>1. A qué se aplican</h2>
+  <p>
+    Estos términos regulan el uso de avci.es y de las cuentas de usuario. La web es de{' '}
+    {EMPRESA.razonSocial} (sus datos completos están en el <a href="/aviso-legal">Aviso Legal</a>).
+    Al crear una cuenta te pedimos que los aceptes. Las compras se rigen además por las{' '}
+    <a href="/condiciones-generales-compra">Condiciones Generales de Compra</a>.
+  </p>
+
+  <h2>2. Tu cuenta</h2>
+  <ul>
+    <li>Para crear una cuenta tienes que ser mayor de edad. Si lo haces en nombre de una empresa, debes poder representarla.</li>
+    <li>Los datos que nos des tienen que ser verdaderos y estar al día.</li>
+    <li>
+      Revisamos cada solicitud a mano antes de activarla. Hasta entonces no podrás ver precios ni
+      comprar. Te avisaremos por correo tanto si la aprobamos como si no.
+    </li>
+    <li>La cuenta es personal. Guarda bien tu contraseña y avísanos si crees que alguien la está usando sin tu permiso.</li>
+    <li>
+      Los precios y descuentos que ves con tu cuenta son para ti o tu empresa. No los publiques ni
+      los compartas con terceros sin nuestro permiso.
+    </li>
+  </ul>
+
+  <h2>3. Cerrar o suspender la cuenta</h2>
+  <p>
+    Puedes pedirnos que cerremos tu cuenta cuando quieras escribiendo a{' '}
+    <a href={`mailto:${EMPRESA.email}`}>{EMPRESA.email}</a>.
+  </p>
+  <p>
+    Podemos suspenderla o cerrarla si incumples estos términos, si los datos son falsos o si hay
+    indicios de fraude o de un uso que ponga en riesgo la web. Te explicaremos el motivo, salvo que
+    la ley nos lo impida, y podrás responder a esa misma dirección. Los pedidos en curso y tus
+    derechos sobre las compras ya hechas se mantienen.
+  </p>
+
+  <h2>4. Uso correcto de la web</h2>
+  <p>No está permitido:</p>
+  <ul>
+    <li>Usar la web para actividades ilícitas o que perjudiquen a otras personas.</li>
+    <li>Entrar o intentar entrar en cuentas, datos o sistemas ajenos, o introducir virus o programas dañinos.</li>
+    <li>Saturar la web o descargar de forma masiva y automatizada el catálogo o los precios.</li>
+    <li>Subir archivos que no tengas derecho a compartir.</li>
+  </ul>
+
+  <h2>5. Configurador AVCI</h2>
+  <p>
+    El <a href="/configurador">configurador</a> usa inteligencia artificial para leer la
+    descripción de tu proyecto y rellenar un formulario, que puedes revisar y corregir. La IA puede
+    equivocarse. El importe se calcula con nuestras tarifas a partir de ese formulario.
+  </p>
+  <p>
+    El resultado es una <strong>estimación orientativa</strong>: no es un presupuesto ni una oferta
+    que nos obligue a ti o a nosotros. El precio final depende de la visita técnica y de las
+    calidades elegidas.
+  </p>
+  <p>
+    Los planos y textos que envíes siguen siendo tuyos. Solo los usamos para preparar tu estimación
+    y atenderte.
+  </p>
+
+  <h2>6. Información del catálogo</h2>
+  <p>
+    Intentamos que las fichas, fotos y datos técnicos sean correctos, pero puede haber errores o
+    cambios del fabricante. La instalación de los productos debe hacerla personal cualificado
+    cuando la normativa lo exija.
+  </p>
+
+  <h2>7. Responsabilidad</h2>
+  <p>
+    Trabajamos para que la web funcione bien, pero no podemos garantizar que esté siempre
+    disponible ni libre de errores. No respondemos de los daños que cause un uso contrario a estos
+    términos ni de los fallos ajenos a nosotros. Nada de lo que dicen estos términos limita los
+    derechos que la ley reconoce a los consumidores ni la responsabilidad que no se puede excluir
+    legalmente.
+  </p>
+
+  <h2>8. Cambios en estos términos</h2>
+  <p>
+    Si los modificamos, publicaremos aquí la nueva versión con su fecha. Si el cambio es importante
+    y afecta a tu cuenta, te avisaremos por correo antes de que se aplique. Si no estás de acuerdo,
+    puedes cerrar la cuenta.
+  </p>
+
+  <h2>9. Ley aplicable y tribunales</h2>
+  <p>
+    Se aplica la ley española. Si eres consumidor, puedes acudir a los tribunales de tu domicilio y
+    conservas la protección de las normas de consumo de tu país de residencia. Si actúas como
+    empresa o profesional, las partes se someten a los tribunales del domicilio de{' '}
+    {EMPRESA.razonSocial}.
+  </p>
+</Legal>
